@@ -232,9 +232,14 @@ export async function syncRemoteDecks(): Promise<number> {
         for (const rc of rd.cards) {
           if (!rc?.id || rc.q == null) continue;
           const c = d.cards.find(x => x.id === rc.id);
-          if (c) { c.front = String(rc.q); c.back = String(rc.a ?? ''); }
+          if (c) { c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; }
           else { d.cards.push(newCard(deck.id, String(rc.q), String(rc.a ?? ''), { id: rc.id, tags: rc.tags ?? [] })); added++; }
         }
+        // Retire les cartes publiées qui ne sont plus dans decks.json.
+        // Les cartes créées dans l'app n'ont pas ce préfixe : elles ne sont jamais supprimées.
+        const keep = new Set(rd.cards.map(rc => rc.id));
+        const prefix = `${rd.id}-`;
+        d.cards = d.cards.filter(c => !(c.id.startsWith(prefix) && !keep.has(c.id)));
       }
     });
     return added;
