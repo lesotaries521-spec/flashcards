@@ -173,15 +173,15 @@ export function Study({ route }: { route: Route }) {
   return (
     <div className="mx-auto flex max-w-2xl flex-col">
       <div className="mb-4 flex items-center gap-3">
-        <button onClick={quit} aria-label="Quitter" className="grid h-10 w-10 place-items-center rounded-xl hover:bg-lav-100 dark:hover:bg-night-800"><X size={22} /></button>
-        <div className="flex-1">
-          <div className="mb-1.5 flex justify-between text-xs font-semibold text-night-600/60 dark:text-lav-200/50">
-            <span className="truncate">{deck?.name ?? 'Tous les paquets'}</span>
-            <span>{queue.length} restante{queue.length > 1 ? 's' : ''}</span>
+        <button onClick={quit} aria-label="Quitter" className="grid h-10 w-10 shrink-0 place-items-center rounded-xl hover:bg-lav-100 dark:hover:bg-night-800"><X size={22} /></button>
+        <div className="min-w-0 flex-1">
+          <div className="mb-1.5 flex justify-between gap-2 text-xs font-semibold text-night-600/60 dark:text-lav-200/50">
+            <span className="min-w-0 truncate">{deck?.name ?? 'Tous les paquets'}</span>
+            <span className="shrink-0">{queue.length} restante{queue.length > 1 ? 's' : ''}</span>
           </div>
           <Progress value={progress} />
         </div>
-        <div className={cx('flex items-center gap-1 rounded-xl px-2.5 py-1.5 text-sm font-bold tabular-nums',
+        <div className={cx('flex shrink-0 items-center gap-1 rounded-xl px-2.5 py-1.5 text-sm font-bold tabular-nums',
           mode === 'timed' && remaining < 30 ? 'bg-rose-100 text-rose-600 dark:bg-rose-500/20 dark:text-rose-300' : 'bg-lav-100 text-lav-700 dark:bg-night-800 dark:text-lav-200')}>
           <Timer size={15} />{formatClock(mode === 'timed' ? remaining : elapsed)}
         </div>
