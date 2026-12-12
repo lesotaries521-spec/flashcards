@@ -248,6 +248,255 @@
           ]
         }
       ]
+    },
+    {
+      "id": "crimino-ch2",
+      "name": "Chapitre 2 – Indicateurs de la criminalité",
+      "subject": "Criminologie",
+      "category": "Chapitre 2",
+      "description": "30 cartes en mots-clés : fiabilité et validité, statistiques judiciaires, pénitentiaires et policières, sondages, dénominateur.",
+      "cards": [
+        {
+          "id": "crimino-ch2-001",
+          "q": "Pourquoi utiliser des indicateurs de la criminalité ?",
+          "a": "• Variable dépendante = souvent la délinquance\n• Pas observable directement\n• → opérationnalisation par des indicateurs : plaintes, condamnations, détenus, sondages\n• Suppose une covariance entre la variable et l'indicateur",
+          "tags": [
+            "2.1 indicateurs"
+          ]
+        },
+        {
+          "id": "crimino-ch2-002",
+          "q": "Indicateur fiable ?",
+          "a": "• Mesure intersubjective et reproductible\n• Mesures répétées → même résultat\n• Indépendant de la personne qui mesure\n• Ex. mètre, thermomètre ✓ / main dans l'eau ✗",
+          "tags": [
+            "2.1 indicateurs"
+          ]
+        },
+        {
+          "id": "crimino-ch2-003",
+          "q": "Indicateur valide ?",
+          "a": "• Mesure bien ce qu'il doit mesurer\n• Condition nécessaire (pas suffisante) : être fiable\n• Valide → forcément fiable\n• Fiable → pas forcément valide",
+          "tags": [
+            "2.1 indicateurs"
+          ]
+        },
+        {
+          "id": "crimino-ch2-004",
+          "q": "Pourquoi la validité est-elle compliquée ?",
+          "a": "• Aucun indicateur parfaitement valide ni totalement invalide\n• Ex. infractions ↔ condamnations : corrélées, mais loin d'être parfaitement\n• Dépend aussi de : reportabilité, police, parquet (légalité / opportunité des poursuites), tribunaux",
+          "tags": [
+            "2.1 indicateurs"
+          ]
+        },
+        {
+          "id": "crimino-ch2-005",
+          "q": "Validité interne / externe / différentielle ?",
+          "a": "• Interne : x a vraiment un effet sur y (pas de causalité inverse ni de variable tierce)\n• Externe : résultats valables ailleurs = généralisabilité\n• Différentielle : validité qui varie selon les groupes (ex. ethnie, âge)",
+          "tags": [
+            "2.1 indicateurs"
+          ]
+        },
+        {
+          "id": "crimino-ch2-006",
+          "q": "Validité de contenu / pragmatique / de construction ?",
+          "a": "• Contenu : couvre bien les comportements visés (apparente, logique)\n• Pragmatique : état présent (concourante) ou futur (prédictive)\n• Construction : résultats ↔ théorie ; théorie non corroborée → théorie fausse ou indicateurs inadéquats ?",
+          "tags": [
+            "2.1 indicateurs"
+          ]
+        },
+        {
+          "id": "crimino-ch2-007",
+          "q": "Que comptent vraiment les statistiques de la criminalité ?",
+          "a": "• Pas le crime, mais des réactions : plainte, suspect identifié, condamnation, incarcération\n• Réaction sociale = passoire\n• Suisse 2018 : 62 % des affaires sans suspect identifié\n• 2012 : 2,1 % des affaires des procureurs → tribunal",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-008",
+          "q": "Statistiques judiciaires ?",
+          "a": "• Comptent les condamnations (dernière phase de la procédure)\n• Unité de compte : la condamnation\n• Condamné 2× dans l'année = compté 2×\n• Suisse : depuis 1946 (OFS)\n• Fiables (même Code pénal pour tous) mais peu valides",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-009",
+          "q": "Pourquoi les statistiques judiciaires sont-elles peu valides ?",
+          "a": "• Stade avancé de la procédure : + c'est loin du début, − c'est valide (Sellin 1931)\n• Comptent les condamnés, pas les délits\n• = compter les pommiers au lieu des pommes (prévalence ≠ incidence)",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-010",
+          "q": "Atout des statistiques judiciaires ?",
+          "a": "• Seules données pour l'évolution à très long terme (Suède dès 1750, Angleterre dès 1805)\n• Informent sur la politique criminelle (sévérité des sanctions)\n• Suisse : frontières stables → longues séries possibles",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-011",
+          "q": "Statistiques pénitentiaires : quels indicateurs ?",
+          "a": "• Stock : détenus à un jour donné\n• Flux d'entrées / de sorties sur l'année\n• Suisse : abandonnée en 1942, reprise dans les années 1980\n• SPACE (Europe) : chaque État compte différemment",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-012",
+          "q": "Statistique policière : 4 règles de comptage qui varient ?",
+          "a": "1. Moment : à la plainte (input) ou fin d'enquête (output)\n2. Infractions multiples : la principale ou toutes\n3. Série d'infractions : 1 ou plusieurs affaires\n4. Plusieurs auteurs : 1 ou plusieurs infractions",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-013",
+          "q": "Statistiques de police et comparaisons internationales ?",
+          "a": "• Peu utiles : règles de comptage différentes\n• Pays « input » → taux + élevés (Aebi)\n• Ex. Angleterre : 145× + de cambriolages que la Macédoine ; sondages : 3×\n• Mieux pour un même pays dans le temps",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-014",
+          "q": "Influence politique sur les statistiques policières ?",
+          "a": "• La police peut « dramatiser » ou « dédramatiser »\n• Buts : budgets, prouver une amélioration\n• Ex. Washington D.C. (Nixon), COMPSTAT New York (1994)\n• Pays de l'Est : manipulation courante",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-015",
+          "q": "Fiabilité et validité de la statistique policière ?",
+          "a": "• Fiabilité : dépend de la façon dont les policiers classent les incidents (ex. Tucson)\n• Validité : douteuse tant qu'on ignore\n – pourquoi les victimes dénoncent\n – l'ampleur du chiffre noir",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-016",
+          "q": "Chiffre noir ?",
+          "a": "• Infractions inconnues de la police\n• 2 causes :\n – pratiques d'enregistrement (recording by the police)\n – dépendance aux dénonciations (reporting to the police)\n• Estimé par les sondages",
+          "tags": [
+            "2.2 statistiques"
+          ]
+        },
+        {
+          "id": "crimino-ch2-017",
+          "q": "Les 2 types de sondages et leurs atouts ?",
+          "a": "• Délinquance autoreportée : délits commis\n• Victimisation : délits subis\n+ Mesurent le chiffre noir\n+ Profil des auteurs et victimes plus complet\n+ Comparaisons internationales (questionnaire commun)",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-018",
+          "q": "Origines des sondages de délinquance autoreportée ?",
+          "a": "• Short & Nye (1957) : élèves, liste d'actes commis\n• Échelle de Guttman (gravité)\n• Constat : presque tous commettent des infractions → criminalité « normale » (Durkheim)\n• Mais surtout des actes banals",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-019",
+          "q": "Limites des sondages de délinquance autoreportée ?",
+          "a": "• Surtout des ados, à l'école\n• Adultes : réponses peu valides + faible participation\n• Ratent les âges où la criminalité grave culmine\n• Les + délinquants coopèrent moins\n• Actes graves rares → très grands échantillons",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-020",
+          "q": "Prévalence vs incidence ?",
+          "a": "• Prévalence : % de personnes concernées\n• Incidence : nombre de délits\n• Incidence − fiable (mémoire)\n• Ex. 6 % des garçons → ~50 % des délits (Wolfgang 1972)",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-021",
+          "q": "Sondages de délinquance ↔ statistiques : quand concordent-ils ?",
+          "a": "• Sans les actes banals\n• Pour les auteurs de délits nombreux et variés\n• Mieux pour la prévalence que l'incidence\n• → « nouvelle » vs « ancienne » criminologie = problème de méthode",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-022",
+          "q": "Utilité des sondages de délinquance autoreportée ?",
+          "a": "• Délinquance en continu (« gris ») vs stats (noir/blanc)\n• Évaluer des programmes, indépendamment de la police\n• Biographie des jeunes délinquants et « sans histoire »\n• ISRD : 1992 (13 pays), ISRD-2 2005–06 (31), ISRD-3 2013",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-023",
+          "q": "Sondage de victimisation : définition et origines ?",
+          "a": "• Mesure : nb de victimes, nature des infractions subies, conséquences (souvent 12 mois)\n• USA : Président Johnson → National Crime Survey annuel dès 1973\n• Europe : pays scandinaves, années 1970\n• Mesure indirecte du chiffre noir",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-024",
+          "q": "Méthodes d'interview des sondages de victimisation ?",
+          "a": "• Face à face : explications, mais coûteux (4 à 5×) et − anonyme\n• Postal (PAPI) : bon taux, pas d'explications\n• Téléphone (CATI) : questions filtrées ; mobiles → taux ↓\n• CAPI : ordinateur en face à face\n• Internet (CAWI) : taux décevants",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-025",
+          "q": "Télescopage ?",
+          "a": "• Signaler des incidents d'avant la période de référence\n• USA : > 30 % hors période → surestimation\n• Solutions :\n – bounding (panel NCVS)\n – demander sur 5 ans, puis situer dans les 12 derniers mois",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-026",
+          "q": "Reportabilité : qu'est-ce qui pousse à dénoncer ?",
+          "a": "• N° 1 : gravité des conséquences\n• Avantages : assurance (vols > 500 CHF : 79 % dénoncés ; < 100 CHF : 21 %)\n• Inconvénients : honte, auteur connu\n• Image de la police\n• Taux stables dans le temps",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-027",
+          "q": "Que montrent les sondages de victimisation sur les statistiques policières ?",
+          "a": "• En général, sondages et stats de police coïncident\n• Stats de police valides pour les suspects de délits graves\n• Stats de police → analyses dans le temps\n• Sondages → comparaisons internationales (ICVS, 78 pays)",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-028",
+          "q": "Critiques des sondages de victimisation et « social harm » ?",
+          "a": "• Ne mesurent pas tous les crimes (sans victime, économiques)\n• Mesurent le sentiment d'avoir été victime\n• Wilkins : cette subjectivité = social harm, le préjudice tel qu'il est ressenti\n• → montrent la réalité sociale du crime vécue",
+          "tags": [
+            "2.3 sondages"
+          ]
+        },
+        {
+          "id": "crimino-ch2-029",
+          "q": "Validité du dénominateur ?",
+          "a": "• Taux = infractions (numérateur) / population (dénominateur)\n• Problème : « risque naturel » ≠ nb d'habitants\n• Ex. vols de voitures pour 1000 voitures\n• Vol à l'étalage : + de femmes car + présentes en magasin",
+          "tags": [
+            "2.4 dénominateur"
+          ]
+        },
+        {
+          "id": "crimino-ch2-030",
+          "q": "Message du résumé du chapitre 2 ?",
+          "a": "• Tous les indicateurs ont des défauts (fiabilité, validité)\n• Pas propre à la criminologie (PIB, chômage…)\n• Ni acceptation naïve, ni critique destructive\n• Sans indicateurs → impossible de tester des hypothèses (Popper)",
+          "tags": [
+            "2.4 dénominateur"
+          ]
+        }
+      ]
     }
   ]
 }
