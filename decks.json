@@ -746,6 +746,555 @@
           ]
         }
       ]
+    },
+    {
+      "id": "crimino-vf",
+      "name": "Vrai ou faux – Examen",
+      "subject": "Criminologie",
+      "category": "Vrai ou faux",
+      "description": "Affirmations type examen (moitié vraies, moitié fausses), chapitres 1 à 3. Verso : réponse + correction.",
+      "cards": [
+        {
+          "id": "crimino-vf-ch1-13",
+          "q": "Vrai ou faux ?\n\nEn sciences sociales, un résultat est généralement considéré comme significatif si le risque d'erreur est inférieur ou égal à 5 %.",
+          "a": "✅ VRAI\n• p ≤ .05",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-06",
+          "q": "Vrai ou faux ?\n\nEn Suisse, les homicides de femmes ont fortement diminué au cours du XXe siècle.",
+          "a": "❌ FAUX\n• Restés constants\n• Les femmes n'ont pas profité du processus de civilisation",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-11",
+          "q": "Vrai ou faux ?\n\nDans un échantillon aléatoire, chaque membre de la population a la même chance d'être sélectionné.",
+          "a": "✅ VRAI\n• → représentatif, indépendant du choix du chercheur",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-01",
+          "q": "Vrai ou faux ?\n\nSelon Gurr, la baisse des condamnations à Londres, Stockholm et Sydney entre 1830 et 1930 reflète plutôt une évolution réelle de la criminalité.",
+          "a": "✅ VRAI\n• Et non la réaction sociale (3 arguments)",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-11",
+          "q": "Vrai ou faux ?\n\nSelon Caneppele & Aebi, environ la moitié de la délinquance contemporaine (hors infractions routières) aurait lieu online.",
+          "a": "✅ VRAI\n• Délinquance online, hybride, offline",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-14",
+          "q": "Vrai ou faux ?\n\nAebi & Linde montrent que le PIB et le taux de chômage sont fortement corrélés avec l'évolution des homicides entre 1960 et 2010.",
+          "a": "❌ FAUX\n• PIB, % de jeunes, chômage : PAS corrélés",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-11",
+          "q": "Vrai ou faux ?\n\nLe responsable de la police dispose d'une marge d'appréciation qui lui permet de « dramatiser » ou de « dédramatiser » les statistiques.",
+          "a": "✅ VRAI\n• → influence politique (budgets, prouver une amélioration)",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-17",
+          "q": "Vrai ou faux ?\n\nUne recherche transversale ne permet en principe pas de savoir laquelle de deux variables corrélées est la cause.",
+          "a": "✅ VRAI\n• Un seul moment de mesure\n• Il faut une recherche longitudinale",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-01",
+          "q": "Vrai ou faux ?\n\nSelon Popper, une théorie peut être prouvée vraie si elle est confirmée par un grand nombre d'expériences.",
+          "a": "❌ FAUX\n• On ne peut jamais prouver qu'une théorie est vraie\n• On sait seulement ce qui est faux (réfutation)",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-20",
+          "q": "Vrai ou faux ?\n\nDans une régression logistique, un odds ratio de 0,5 signifie que le risque double.",
+          "a": "❌ FAUX\n• 0,5 = risque réduit de moitié\n• 2,0 = risque double ; 1,0 = pas d'effet",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-05",
+          "q": "Vrai ou faux ?\n\nDans les statistiques judiciaires, une personne condamnée deux fois dans la même année figure deux fois.",
+          "a": "✅ VRAI\n• Unité de compte : la condamnation",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-12",
+          "q": "Vrai ou faux ?\n\nUn résultat « significatif » est forcément un résultat important.",
+          "a": "❌ FAUX\n• Significatif = généralisable avec un risque d'erreur limité (≤ 5 %)\n• ≠ important",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-09",
+          "q": "Vrai ou faux ?\n\nOpérationnaliser une variable signifie lui assigner un ou plusieurs indicateurs pour la rendre mesurable.",
+          "a": "✅ VRAI\n• Ex. nombre d'amendes → stationnement illicite",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-10",
+          "q": "Vrai ou faux ?\n\nLe chiffre noir s'explique notamment par la dépendance de la police aux dénonciations des victimes.",
+          "a": "✅ VRAI\n• 2 causes : recording by the police + reporting to the police",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-20",
+          "q": "Vrai ou faux ?\n\nLa traite d'êtres humains est le plus souvent le fait d'organisations criminelles hiérarchisées.",
+          "a": "❌ FAUX\n• Plus souvent des individus agissant ponctuellement, par opportunité",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-12",
+          "q": "Vrai ou faux ?\n\nLa fin de l'épidémie de crack explique de manière satisfaisante l'évolution récente de la délinquance en Europe.",
+          "a": "❌ FAUX\n• Explications états-uniennes ✗ en Europe\n• Le crack n'y a jamais été un problème significatif",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-02",
+          "q": "Vrai ou faux ?\n\nOn dit qu'un indicateur est valide lorsqu'il donne le même résultat lors de mesures répétées.",
+          "a": "❌ FAUX\n• C'est la définition de la FIABILITÉ\n• Valide = mesure bien ce qu'il doit mesurer",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-20",
+          "q": "Vrai ou faux ?\n\nPour les vols de voitures, le dénominateur le plus valide est le nombre d'habitants.",
+          "a": "❌ FAUX\n• Le nombre de voitures (risque « naturel »)\n• Ex. vols pour 1000 voitures immatriculées",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-03",
+          "q": "Vrai ou faux ?\n\nLa validité interne cherche à savoir si les résultats d'une recherche sont valables dans d'autres contextes.",
+          "a": "❌ FAUX\n• C'est la validité EXTERNE (généralisabilité)\n• Interne : x a vraiment un effet sur y",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-08",
+          "q": "Vrai ou faux ?\n\nDepuis les années 1990, lésions corporelles et homicides évoluent de manière parallèle en Europe occidentale.",
+          "a": "❌ FAUX\n• Lésions ↑ jusqu'au milieu des années 2000, homicides stables ou ↓\n• + de chances de survie",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-19",
+          "q": "Vrai ou faux ?\n\nEn criminologie, l'erreur de deuxième espèce est plus fréquente que l'erreur de première espèce.",
+          "a": "✅ VRAI\n• 2e espèce : croire une hypothèse réfutée à tort (Votey 1984)",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-12",
+          "q": "Vrai ou faux ?\n\nLes premiers sondages de délinquance autoreportée portaient surtout sur des délits graves.",
+          "a": "❌ FAUX\n• Surtout des actes banals et des comportements problématiques d'ados",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-09",
+          "q": "Vrai ou faux ?\n\nLes pays qui enregistrent les affaires à la fin de l'enquête policière (output) présentent en moyenne des taux de délinquance plus élevés.",
+          "a": "❌ FAUX\n• Ce sont les pays « input » (enregistrement à la plainte) qui ont des taux + élevés (Aebi)",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-03",
+          "q": "Vrai ou faux ?\n\nEn Suisse, la recrudescence des condamnations est intervenue plus tard que dans les métropoles étudiées par Gurr.",
+          "a": "✅ VRAI\n• Fin des années 1960 (et non avant 1939)",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-07",
+          "q": "Vrai ou faux ?\n\nLa diminution comparable des homicides et des suicides infirme l'hypothèse d'une corrélation négative entre les deux.",
+          "a": "✅ VRAI\n• ✗ Morselli & Ferri\n• ✓ Tarde",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-19",
+          "q": "Vrai ou faux ?\n\nLes études au niveau individuel montrent un effet du chômage sur le crime, contrairement à la plupart des études au niveau macro.",
+          "a": "✅ VRAI\n• Macro : corrélations rarement significatives et consistantes",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-17",
+          "q": "Vrai ou faux ?\n\nLes commerces subissent des taux de criminalité nettement plus élevés que les particuliers.",
+          "a": "✅ VRAI\n• Cambriolages : 13–47 %/an vs 1–3 % des ménages",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-10",
+          "q": "Vrai ou faux ?\n\nSelon l'ICVS, la hausse des lésions corporelles enregistrées par la police s'explique surtout par une forte hausse des dénonciations.",
+          "a": "❌ FAUX\n• Taux de dénonciation quasi stable (34–37 %)\n• → hausse réelle",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-18",
+          "q": "Vrai ou faux ?\n\nDans la méthode expérimentale, les participants choisissent eux-mêmes leur groupe (expérimental ou contrôle).",
+          "a": "❌ FAUX\n• Répartition par randomisation (tirage au hasard)",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-02",
+          "q": "Vrai ou faux ?\n\nUne théorie scientifique doit être falsifiable, c'est-à-dire pouvoir être réfutée par la recherche empirique.",
+          "a": "✅ VRAI\n• Condition logique de Popper\n• Ni contradictoire, ni tautologique",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-19",
+          "q": "Vrai ou faux ?\n\nDans la majorité des pays, les données des sondages de victimisation et des statistiques policières coïncident.",
+          "a": "✅ VRAI\n• Résultat jugé plutôt surprenant",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-14",
+          "q": "Vrai ou faux ?\n\nDans les sondages de délinquance autoreportée, les taux d'incidence sont plus fiables que les taux de prévalence.",
+          "a": "❌ FAUX\n• Prévalence + fiable (mémoire du nombre de délits difficile)",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-18",
+          "q": "Vrai ou faux ?\n\nL'exemple de Winterthur montre que l'anonymat urbain explique mieux la répartition de la criminalité que la structure des occasions.",
+          "a": "❌ FAUX\n• L'inverse : structure des occasions > anonymat (contre Durkheim)",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-17",
+          "q": "Vrai ou faux ?\n\nUn entretien face à face coûte environ quatre à cinq fois plus cher qu'un entretien téléphonique.",
+          "a": "✅ VRAI\n• → échantillon + petit à budget égal",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-15",
+          "q": "Vrai ou faux ?\n\nIl est plus facile de prouver la non-causalité que la causalité.",
+          "a": "✅ VRAI\n• Réfuter 1 des 3 conditions suffit\n• Prouver la causalité : corroborer les 3",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-08",
+          "q": "Vrai ou faux ?\n\nUn indicateur fiable est forcément valide.",
+          "a": "❌ FAUX\n• Valide → forcément fiable\n• Fiable → pas forcément valide",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-09",
+          "q": "Vrai ou faux ?\n\nNorbert Elias a postulé l'existence d'un processus de civilisation tendant à la diminution séculaire de la violence criminelle.",
+          "a": "✅ VRAI\n• + brutalité ↓ envers les condamnés",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-04",
+          "q": "Vrai ou faux ?\n\nSelon Durkheim, la société moderne se fonde sur la solidarité mécanique.",
+          "a": "❌ FAUX\n• Moderne : solidarité ORGANIQUE\n• Traditionnelle : mécanique",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-16",
+          "q": "Vrai ou faux ?\n\nLe télescopage conduit à une sous-estimation du nombre de victimisations.",
+          "a": "❌ FAUX\n• Surestimation : incidents d'avant la période de référence signalés",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-05",
+          "q": "Vrai ou faux ?\n\nLa forte baisse des infanticides s'explique sans doute par l'avènement de moyens contraceptifs et de l'avortement.",
+          "a": "✅ VRAI\n• En Suisse : liés à l'illégitimité de la naissance",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-16",
+          "q": "Vrai ou faux ?\n\nLe fait que certains maris alcooliques ne soient pas violents suffit à réfuter le lien entre alcool et violence conjugale.",
+          "a": "❌ FAUX\n• Faux critère : imperfection de la corrélation\n• Hypothèse probabiliste ≠ déterministe",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-15",
+          "q": "Vrai ou faux ?\n\nEn Europe occidentale, les femmes tuées par leur partenaire intime représentent entre un tiers et la moitié des victimes d'homicide.",
+          "a": "✅ VRAI\n• Car les homicides dans l'espace public (hommes) ont diminué",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-07",
+          "q": "Vrai ou faux ?\n\nLes statistiques judiciaires sont les seules données qui permettent d'analyser l'évolution de la criminalité sur le très long terme.",
+          "a": "✅ VRAI\n• Ex. Suède dès 1750, Angleterre dès 1805",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-08",
+          "q": "Vrai ou faux ?\n\nLe stock de détenus correspond au nombre de personnes entrées en prison au cours d'une année.",
+          "a": "❌ FAUX\n• Stock = détenus à un jour donné\n• Entrées sur l'année = flux d'entrées",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-06",
+          "q": "Vrai ou faux ?\n\nLes auteurs écartent les hypothèses issues du paradigme du conflit.",
+          "a": "❌ FAUX\n• Aucun paradigme écarté : libre arbitre, déterminisme, conflit\n• Seules les données tranchent",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-03",
+          "q": "Vrai ou faux ?\n\nLe terme « criminologie » a été popularisé par l'ouvrage de Garofalo paru en 1885.",
+          "a": "✅ VRAI\n• Garofalo, « Criminologia », 1885",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-14",
+          "q": "Vrai ou faux ?\n\nUn coefficient de corrélation de −1 indique l'absence de corrélation.",
+          "a": "❌ FAUX\n• −1 = corrélation négative parfaite\n• 0 = aucune corrélation",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-13",
+          "q": "Vrai ou faux ?\n\nLa plupart des sondages de délinquance autoreportée ne tiennent pas compte des classes d'âge où la criminalité grave atteint son apogée.",
+          "a": "✅ VRAI\n• Surtout des ados à l'école\n• Adultes : validité et participation faibles",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-16",
+          "q": "Vrai ou faux ?\n\nLes statistiques d'Interpol sont la source la plus fiable pour comparer la criminalité entre pays.",
+          "a": "❌ FAUX\n• Abandonnées (erreurs)\n• + fiable : OMS (causes de décès), homicides seulement",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-18",
+          "q": "Vrai ou faux ?\n\nLes victimes dénoncent plus facilement une infraction lorsque l'auteur est une personne qu'elles connaissent.",
+          "a": "❌ FAUX\n• Auteur connu → plainte = ultime recours\n• Facteur n° 1 : gravité des conséquences",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-04",
+          "q": "Vrai ou faux ?\n\nLes sondages de délinquance autoreportée n'ont pas le même degré de validité selon les groupes ethniques ou les classes d'âge.",
+          "a": "✅ VRAI\n• = problème de validité différentielle",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-07",
+          "q": "Vrai ou faux ?\n\nLa criminalité traditionnelle a augmenté après 1945 dans les pays industrialisés, malgré l'amélioration des conditions socio-économiques.",
+          "a": "✅ VRAI\n• Hausse jusqu'au milieu des années 1990\n• Hausse réelle, pas une simple « panique morale »",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-15",
+          "q": "Vrai ou faux ?\n\nLa concordance entre sondages et statistiques officielles est meilleure lorsqu'on écarte les actes banals.",
+          "a": "✅ VRAI\n• + quand on se concentre sur les auteurs de délits nombreux et variés",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-13",
+          "q": "Vrai ou faux ?\n\nSelon Aebi & Linde, l'approche situationnelle est la seule qui explique de manière convaincante l'évolution de la criminalité depuis 1960.",
+          "a": "✅ VRAI\n• Style de vie + activités routinières",
+          "tags": [
+            "vrai-faux 3",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-05",
+          "q": "Vrai ou faux ?\n\nLes auteurs excluent les approches qui cherchent l'origine du crime uniquement au niveau clinique, psychiatrique ou médico-biologique.",
+          "a": "✅ VRAI\n• Elles se prêtent mal à des interventions (éthique, variables peu influençables)",
+          "tags": [
+            "vrai-faux 1",
+            "vrai"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-04",
+          "q": "Vrai ou faux ?\n\nLes auteurs du livre considèrent la criminologie comme une science auxiliaire du droit pénal.",
+          "a": "❌ FAUX\n• Droit pénal et criminologie sont complémentaires\n• « Science auxiliaire » : critique des pénalistes des années 1970",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch3-02",
+          "q": "Vrai ou faux ?\n\nSelon Gurr, la baisse des condamnations au XIXe siècle s'explique par une diminution des effectifs de police.",
+          "a": "❌ FAUX\n• Les effectifs de police ont AUGMENTÉ\n• On aurait donc attendu une hausse",
+          "tags": [
+            "vrai-faux 3",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-06",
+          "q": "Vrai ou faux ?\n\nSelon Sellin, un indicateur est d'autant plus valide qu'il se réfère à une phase avancée de la procédure pénale.",
+          "a": "❌ FAUX\n• L'inverse : + c'est proche des phases initiales, + c'est valide",
+          "tags": [
+            "vrai-faux 2",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch1-10",
+          "q": "Vrai ou faux ?\n\nL'observation participante est surtout utile pour réfuter des hypothèses.",
+          "a": "❌ FAUX\n• Surtout utile pour TROUVER des hypothèses\n• Situations ambiguës, difficiles à interpréter",
+          "tags": [
+            "vrai-faux 1",
+            "faux"
+          ]
+        },
+        {
+          "id": "crimino-vf-ch2-01",
+          "q": "Vrai ou faux ?\n\nUn indicateur valide est forcément fiable.",
+          "a": "✅ VRAI\n• Fiabilité = condition nécessaire de la validité",
+          "tags": [
+            "vrai-faux 2",
+            "vrai"
+          ]
+        }
+      ]
     }
   ]
 }
