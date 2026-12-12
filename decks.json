@@ -5,108 +5,108 @@
       "name": "Chapitre 1 – Conceptions et méthodes",
       "subject": "Criminologie",
       "category": "Chapitre 1",
-      "description": "30 cartes sur le chapitre 1 : conceptions de la criminologie, hypothèses et théories, méthodes, interprétation des résultats.",
+      "description": "30 cartes en mots-clés : conceptions de la criminologie, hypothèses et théories, méthodes, interprétation des résultats.",
       "cards": [
         {
           "id": "crimino-ch1-003",
-          "q": "Qui a donné son nom à la criminologie, et en quelle année ?",
-          "a": "Raffaele Garofalo, avec son ouvrage du même nom, en 1885.",
+          "q": "Qui a nommé la criminologie ?",
+          "a": "Raffaele Garofalo\n1885 — ouvrage « Criminologia »",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-004",
-          "q": "Définition de la criminologie selon le livre ?",
-          "a": "Une science sociale qui étudie le comportement antisocial et la réaction sociale à ce comportement :\n• les comportements qu'une société donnée, à un moment donné, considère comme des crimes\n• leurs auteurs et leurs victimes\n• la réaction de la société\nElle formule des hypothèses pour les expliquer, puis vérifie si les données empiriques les corroborent ou les réfutent.",
+          "q": "Définition de la criminologie ?",
+          "a": "• Science sociale\n• Objet : comportement antisocial + réaction sociale\n• = crimes (selon la société et l'époque), auteurs, victimes, réaction de la société\n• Méthode : hypothèses → testées par les données empiriques",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-006",
-          "q": "Qu'est-ce que la politique criminelle ?",
-          "a": "L'ensemble des stratégies pour endiguer la criminalité et les excès du contrôle social (Zipf 1980, Szabo 1978).\nElle a besoin de recherches qui vérifient le fondement empirique des théories qui l'inspirent : le sens commun ne suffit pas pour une politique « rationnelle ».\nSes moyens : surtout (pas seulement) le droit pénal, le droit de l'exécution des peines et la procédure pénale.",
+          "q": "Politique criminelle ?",
+          "a": "• Stratégies contre la criminalité et les excès du contrôle social\n• Doit reposer sur la recherche empirique, pas le sens commun\n• Moyens : droit pénal, exécution des peines, procédure pénale",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-007",
-          "q": "Quel rapport y a-t-il entre droit pénal et criminologie ?",
-          "a": "Ils sont complémentaires, pas concurrents.\nLe droit pénal dit ce qu'on peut faire juridiquement avec l'accusé ; il ne peut pas dire si les peines possibles réduiront la récidive. C'est la criminologie qui teste empiriquement les théories implicites du droit pénal.\nMême logique : droit constitutionnel ↔ sciences politiques, droit économique ↔ sciences économiques. Criminologie et criminalistique sont aussi complémentaires.",
+          "q": "Droit pénal ↔ criminologie ?",
+          "a": "• Complémentaires, pas concurrents\n• Droit pénal : ce qui est juridiquement possible\n• Criminologie : est-ce efficace ? (ex. récidive)\n• → teste les théories implicites du droit pénal",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-010",
-          "q": "Comment la criminalité a-t-elle évolué après la Seconde Guerre mondiale dans les pays industrialisés ?",
-          "a": "Contre toute attente, malgré l'amélioration des conditions socio-économiques, la criminalité traditionnelle (vols et violences) a augmenté dans tous ces pays jusqu'au milieu des années 1990.\nLe crime est devenu un sujet politique. Certains y ont vu une « panique morale » sans fondement (Cohen 1972), mais les données empiriques montrent une hausse réelle.",
+          "q": "Criminalité après 1945 ?",
+          "a": "• Hausse : vols + violences\n• Tous les pays industrialisés\n• Jusqu'au milieu des années 1990\n• Paradoxe : malgré de meilleures conditions socio-économiques\n• Pas une « panique morale » (Cohen 1972) : hausse réelle",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-011",
-          "q": "Quelle est l'explication la plus plausible de cette hausse de la criminalité ?",
-          "a": "• Plus d'objets de valeur de petite taille, faciles à voler\n• Changement des styles de vie et des activités quotidiennes :\n – plus d'activités hors du domicile → plus de victimes potentielles d'infractions contre la personne\n – plus de logements laissés sans surveillance → plus de cibles pour les infractions contre le patrimoine\n• Plus tard : la délinquance liée aux nouvelles technologies",
+          "q": "Explication de cette hausse ?",
+          "a": "• + objets de valeur petits → faciles à voler\n• Styles de vie : + activités hors du domicile → + victimes\n• + logements sans surveillance → + cambriolages\n• Puis : nouvelles technologies",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-012",
-          "q": "Qu'est-ce que la « culture du contrôle » (Garland 2001) ?",
-          "a": "Les sociétés riches se sont habituées à vivre avec une délinquance quotidienne : elles multiplient les mesures de prévention, recourent à la sécurité privée et à des mesures personnelles de protection.\nElles ont aussi fait appel à la criminologie pour expliquer cette conséquence inattendue de leur réussite économique.",
+          "q": "Culture du contrôle ?",
+          "a": "• Garland 2001\n• Sociétés riches habituées à la délinquance\n• + prévention, sécurité privée, protection personnelle\n• Appel à la criminologie pour comprendre",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-018",
-          "q": "Pourquoi les auteurs choisissent-ils une criminologie issue des sciences sociales ?",
-          "a": "Parce qu'elle répond à la forte demande de recherches qui évaluent des stratégies de politique criminelle (policy making).\nLa criminologie est une science sociale en raison de la nature des questions que la pratique et la société lui posent (proches de la sociologie du droit), et non par préférence arbitraire.",
+          "q": "Pourquoi une criminologie « science sociale » ?",
+          "a": "• À cause des questions posées par la pratique et la société\n• But : évaluer la politique criminelle (policy making)\n• Proche de la sociologie du droit\n• Pas un choix arbitraire",
           "tags": [
             "1.1 conceptions"
           ]
         },
         {
           "id": "crimino-ch1-021",
-          "q": "Qu'est-ce qu'une hypothèse ?",
-          "a": "Une proposition qui postule que le résultat y :\n• se produira si les conditions x1…xn sont réalisées → hypothèse déterministe\n• ou aura davantage de chances (ou de risques) de se produire si elles sont réalisées → hypothèse probabiliste\nLa criminologie, comme les sciences sociales, utilise des hypothèses probabilistes.",
+          "q": "Hypothèse ?",
+          "a": "• Proposition : si x1…xn → résultat y\n• Déterministe : y se produit\n• Probabiliste : y a + de chances\n• Criminologie = probabiliste",
           "tags": [
             "1.2 hypothèses"
           ]
         },
         {
           "id": "crimino-ch1-024",
-          "q": "Que dit Popper sur la façon dont progressent nos connaissances ?",
-          "a": "Toutes nos connaissances résultent de la réfutation (« falsification ») d'hypothèses précédentes.\nOn ne peut jamais prouver qu'une théorie est vraie, même avec beaucoup d'expériences qui la confirment. Les théories sont des règles provisoires, gardées jusqu'à ce qu'une expérience les infirme. On sait avec certitude seulement ce qui est faux.",
+          "q": "Popper : comment progresse la connaissance ?",
+          "a": "• Par la réfutation (falsification)\n• Impossible de prouver qu'une théorie est vraie\n• Théories = provisoires\n• On sait seulement ce qui est faux\n• Ex. l'avalanche de Sumvitg (1984)",
           "tags": [
             "1.2 hypothèses"
           ]
         },
         {
           "id": "crimino-ch1-027",
-          "q": "Quelles sont les deux conditions logiques indispensables d'une théorie (Popper) ?",
-          "a": "1. Préciser les conditions antécédentes, appelées variables indépendantes ou explicatives (causes, facteurs x1…xn), qui produisent un résultat sur la variable dépendante ou expliquée (y).\n2. Être falsifiable : pouvoir être réfutée par la recherche empirique. Elle ne doit donc être ni contradictoire, ni tautologique.",
+          "q": "2 conditions d'une théorie (Popper) ?",
+          "a": "1. Préciser les variables\n – x = cause (indépendante)\n – y = résultat (dépendante)\n2. Être falsifiable\n – ni contradictoire\n – ni tautologique",
           "tags": [
             "1.2 hypothèses"
           ]
         },
         {
           "id": "crimino-ch1-030",
-          "q": "Qu'est-ce qu'une théorie déterministe ? Donne un exemple.",
-          "a": "Elle postule un rapport fixe : y se produit chaque fois que (et uniquement si) les conditions x sont réalisées.\nEx. : l'eau s'évapore à 100 °C.\nElle est absolue : une seule expérience contraire suffit à la réfuter. Fréquente en sciences naturelles, rarissime en sciences humaines.",
+          "q": "Théorie déterministe ?",
+          "a": "• Rapport fixe : x → toujours y\n• Ex. l'eau bout à 100 °C\n• 1 seul cas contraire = réfutée\n• Sciences naturelles",
           "tags": [
             "1.2 hypothèses"
           ]
         },
         {
           "id": "crimino-ch1-031",
-          "q": "Qu'est-ce qu'une théorie probabiliste ?",
-          "a": "Elle postule seulement une tendance : y sera plus (ou moins) élevé quand x sera plus (ou moins) élevé. Elle prédit une corrélation : y est fonction de x.\nC'est le cas de la plupart des théories en sciences sociales, à cause de la grande variabilité des êtres humains.",
+          "q": "Théorie probabiliste ?",
+          "a": "• Tendance : x ↑ → y ↑ (ou ↓)\n• = corrélation\n• Sciences sociales (variabilité humaine)\n• Ex. délits ↔ contacts avec la police (Aebi 2006)",
           "tags": [
             "1.2 hypothèses"
           ]
@@ -114,135 +114,135 @@
         {
           "id": "crimino-ch1-033",
           "q": "Quand une hypothèse probabiliste est-elle réfutée ?",
-          "a": "Pas par quelques cas contraires, mais seulement si la tendance statistique prévue ne se produit pas (l'hypothèse nulle ou contraire est corroborée).\nElle ne peut pas être réfutée par des observations non systématiques ou l'expérience quotidienne : seule une recherche systématique permet les tests statistiques nécessaires.",
+          "a": "• PAS par quelques cas contraires\n• Si la tendance statistique n'apparaît pas\n• Seulement par une recherche systématique + tests statistiques\n• Pas par l'expérience quotidienne",
           "tags": [
             "1.2 hypothèses"
           ]
         },
         {
           "id": "crimino-ch1-035",
-          "q": "Théorie, hypothèse, modèle : quelle différence ?",
-          "a": "• Théorie : ensemble cohérent d'hypothèses générales (ex. les gens évitent les conséquences désagréables de leurs actes)\n• Hypothèse : proposition plus précise, intégrée dans une théorie (ex. augmenter les amendes réduit le stationnement illicite)\n• Modèle : ensemble d'hypothèses (ou de théories) utilisé pour expliquer un événement ponctuel (ex. un accident) ou un phénomène comme les taux de détention selon les pays",
+          "q": "Théorie / hypothèse / modèle ?",
+          "a": "• Théorie : ensemble cohérent d'hypothèses générales\n• Hypothèse : proposition précise, testable\n• Modèle : hypothèses combinées pour expliquer un événement précis (ex. un accident)",
           "tags": [
             "1.2 hypothèses"
           ]
         },
         {
           "id": "crimino-ch1-036",
-          "q": "Quelles sont les étapes d'une recherche criminologique ?",
-          "a": "1. Poser une question de recherche précise\n2. Chercher des réponses possibles (à partir des connaissances existantes) et les formuler en hypothèses « si…, alors… »\n3. Tester ces hypothèses avec des techniques : sondages, entretiens (semi-directifs ou non-directifs), observation, expérimentation, analyse statistique\nCes techniques servent à relever les variables contenues dans les hypothèses.",
+          "q": "Étapes d'une recherche ?",
+          "a": "1. Question de recherche précise\n2. Hypothèses « si…, alors… »\n3. Test : sondages, entretiens, observation, expérimentation, statistiques",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-038",
-          "q": "Que signifie « opérationnaliser » une variable ?",
-          "a": "La rendre mesurable, en lui assignant un indicateur observable.\nEx. : pour mesurer la fréquence du stationnement illicite, on peut utiliser le nombre d'amendes infligées par les agents (archives ou statistiques).",
+          "q": "Opérationnaliser ?",
+          "a": "• Rendre une variable mesurable\n• = lui donner un indicateur observable\n• Ex. nombre d'amendes → stationnement illicite",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-039",
-          "q": "Fiabilité et validité d'un indicateur : quelle différence ?",
-          "a": "• Fiabilité : l'indicateur est-il mesuré correctement et complètement ? (ex. la statistique compte-t-elle tous les bulletins d'amende ?)\n• Validité : l'indicateur mesure-t-il vraiment la variable ? (ex. la baisse des amendes reflète-t-elle moins de stationnement illicite, ou juste moins de contrôles ?)\nCes problèmes sont centraux en criminologie, surtout pour mesurer la criminalité (chapitre 2).",
+          "q": "Fiabilité vs validité ?",
+          "a": "• Fiabilité : mesure exacte et complète ?\n• Validité : mesure la bonne chose ?\n• Ex. − d'amendes = − d'infractions… ou − de contrôles ?",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-042",
-          "q": "Qu'est-ce que l'observation participante ? Avantages et inconvénients ?",
-          "a": "Le chercheur prend un rôle accepté dans un groupe pour observer les interactions sans trop s'impliquer (ex. cliniques, Goffman 1961 ; prisons, Sykes 1971 ; trafiquants de drogue, Zaitch 2002).\n+ Étudie des contextes difficiles d'accès ; révèle des aspects inattendus ; excellente pour développer des hypothèses\n− Dilemme déontologique : observer des gens qui ignorent son rôle ? Le dévoiler change les interactions\n− Risque de mal comprendre des interactions peu familières, situations ambiguës\n→ Sert plus à trouver des hypothèses qu'à les réfuter.",
+          "q": "Observation participante ?",
+          "a": "• Rôle accepté dans un groupe\n• Ex. prisons (Sykes), cliniques (Goffman)\n+ Milieux difficiles d'accès\n+ Trouver des hypothèses\n− Dilemme éthique : se dévoiler ?\n− Interprétation ambiguë",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-044",
-          "q": "Qu'est-ce qu'un sondage par interview ? Pourquoi un échantillon aléatoire ?",
-          "a": "Questions fermées, entretien directif → très standardisé, prise d'information systématique.\nOn sélectionne un échantillon aléatoire dans un univers défini (ex. chaque 100e personne d'une liste d'habitants).\nAléatoire = chaque membre a la même chance d'être choisi → l'échantillon est en principe représentatif, et la sélection ne dépend pas du chercheur.",
+          "q": "Sondage par interview ?",
+          "a": "• Questions fermées, entretien directif\n• Très standardisé\n• Échantillon aléatoire : chacun a la même chance d'être choisi\n• → représentatif, indépendant du chercheur",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-047",
-          "q": "Qu'est-ce qu'un coefficient de corrélation ? Corrélation positive ou négative ?",
-          "a": "Un nombre qui indique si le rapport postulé entre x et y existe :\n• 0 = aucune corrélation\n• 1 (ou −1) = corrélation parfaite (y entièrement déterminée par x)\n• entre les deux dans les autres cas\nPositive : y augmente quand x augmente. Négative : y varie inversement.\nEx. : r de Bravais-Pearson, rho de Spearman.",
+          "q": "Coefficient de corrélation ?",
+          "a": "• 0 = aucun lien\n• 1 ou −1 = lien parfait\n• Positive : x ↑ → y ↑\n• Négative : x ↑ → y ↓",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-051",
-          "q": "Que signifie « significatif au seuil de 1 % » ou « de 5 % » ?",
-          "a": "• p ≤ .01 : 1 risque sur 100 de se tromper en généralisant le résultat à toute la population (le résultat serait dû au hasard)\n• En sciences sociales, on considère un résultat significatif si ce risque est inférieur ou égal à 5 % (p ≤ .05)\n⚠️ « Significatif » ≠ « important » : cela veut dire que le résultat peut être généralisé avec un risque d'erreur d'au plus 5 %.",
+          "q": "« Significatif » ?",
+          "a": "• Généralisable à toute la population\n• p ≤ .05 : risque d'erreur ≤ 5 % (norme en sciences sociales)\n• p ≤ .01 : risque ≤ 1 %\n• ⚠️ Significatif ≠ important",
           "tags": [
             "1.2 méthodes"
           ]
         },
         {
           "id": "crimino-ch1-053",
-          "q": "Une corrélation entre deux variables prouve-t-elle une causalité ?",
-          "a": "Non. Une corrélation n'est jamais synonyme de causalité.\nEx. : corrélation entre délits avoués et contacts avec la police. Peut-être que :\n• les délits causent les contacts avec la police\n• la causalité est inversée (ceux qui ont eu affaire à la police sont moins gênés d'avouer, ou les contacts avec la police augmentent la délinquance future)\n• une variable tierce agit (gravité ou diversité des délits)",
+          "q": "Corrélation = causalité ?",
+          "a": "• NON\n• Causalité inversée possible\n• Variable tierce possible\n• Ex. délits ↔ contacts avec la police",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-055",
-          "q": "Quelles sont les trois conditions pour établir une causalité entre x et y ?",
-          "a": "1. Il existe une corrélation entre x et y\n2. x précède y dans le temps (il faut suivre l'évolution des variables)\n3. La corrélation n'est pas « artificielle », c'est-à-dire pas due à une variable tierce z qui influence x et y\n(Hirschi & Selvin 1975)",
+          "q": "3 conditions de la causalité ?",
+          "a": "1. Corrélation x–y\n2. x avant y dans le temps\n3. Pas de variable tierce (corrélation non « artificielle »)\n• Hirschi & Selvin 1975\n• Prouver la non-causalité : réfuter 1 condition suffit",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-057",
-          "q": "Faux critère de non-causalité n° 1 : invoquer une variable tierce. Explique.",
-          "a": "On prétend que la corrélation x-y est artificielle, due à une variable z.\nEx. : « ce ne sont pas les armes qui causent les homicides, c'est la société violente ».\nMais les variables tierces sont innombrables : on ne prouverait jamais aucune causalité (stratégie de l'industrie du tabac et du lobby des armes).\nIl faut donc exiger que la critique soit plausible : citer des recherches montrant l'impact de z sur x et y.",
+          "q": "Faux critère de non-causalité n° 1 ?",
+          "a": "• Invoquer une variable tierce sans preuve\n• Ex. « pas les armes, la société violente »\n• Variables tierces = innombrables\n• → exiger la plausibilité (recherches à l'appui)",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-060",
-          "q": "Faux critère de non-causalité n° 2 : l'imperfection de la corrélation. Explique.",
-          "a": "On insiste sur le fait que la corrélation n'est pas parfaite (ex. « certains maris alcooliques ne sont pas violents »).\nC'est transformer une hypothèse probabiliste en hypothèse déterministe. Or une hypothèse probabiliste postule un risque accru, pas une issue certaine : des cas isolés ne la réfutent pas.\nLes corrélations parfaites n'existent pratiquement pas en sciences sociales.",
+          "q": "Faux critère de non-causalité n° 2 ?",
+          "a": "• Insister sur l'imperfection de la corrélation\n• = traiter une hypothèse probabiliste comme déterministe\n• Ex. « certains alcooliques ne sont pas violents »\n• Cas isolés ≠ réfutation",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-065",
-          "q": "Recherche longitudinale et recherche transversale : quelle différence ?",
-          "a": "• Longitudinale (chronologique, diachronique) : suit les variables dans le temps → en principe nécessaire pour savoir laquelle dépend de l'autre\n• Transversale (synchronique) : mesure à un seul moment → ne permet pas de répondre, sauf si on recueille le passé de façon rétrospective\nL'auteur d'une étude transversale doit toujours signaler qu'une autre interprétation causale est possible.",
+          "q": "Recherche longitudinale vs transversale ?",
+          "a": "• Longitudinale (diachronique) : suit dans le temps → montre l'ordre causal\n• Transversale (synchronique) : un seul moment → ordre causal inconnu\n• Panel : mêmes personnes interrogées plusieurs fois",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-067",
-          "q": "Qu'est-ce que la méthode expérimentale ?",
-          "a": "La méthode scientifique par excellence pour établir une causalité.\nDans une population homogène, on forme deux groupes par randomisation (tirage au hasard) :\n• groupe expérimental : reçoit le traitement\n• groupe contrôle (témoin) : ne le reçoit pas\nSi les groupes diffèrent ensuite, on peut conclure à la causalité et écarter les variables tierces. C'est la méthode utilisée pour tester un médicament.",
+          "q": "Méthode expérimentale ?",
+          "a": "• Méthode par excellence pour la causalité\n• Randomisation\n• Groupe expérimental : reçoit le traitement\n• Groupe contrôle (témoin) : ne le reçoit pas\n• Écarte les variables tierces",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-071",
-          "q": "Erreur de première espèce et erreur de deuxième espèce : quelle différence ?",
-          "a": "• 1re espèce : considérer une hypothèse comme corroborée alors qu'elle ne l'est pas (ex. croire un résultat significatif alors qu'il ne l'est pas)\n• 2e espèce : considérer une hypothèse comme réfutée alors que les données ne permettent pas cette conclusion\nEn criminologie, l'erreur de 2e espèce est la plus fréquente (Votey 1984).",
+          "q": "Erreurs de 1re / 2e espèce ?",
+          "a": "• 1re : croire une hypothèse corroborée à tort\n• 2e : croire une hypothèse réfutée à tort\n• La + fréquente en criminologie : 2e (Votey 1984)\n• Causes : petit échantillon, mauvais indicateurs…",
           "tags": [
             "1.2.3 interprétation"
           ]
         },
         {
           "id": "crimino-ch1-079",
-          "q": "Quelles hypothèses ne sont pas admissibles ? Donne un exemple.",
-          "a": "Celles qui ne peuvent pas être testées empiriquement :\n• contradictoires : postulent à la fois que y augmentera et diminuera en fonction de x\n• tautologiques : la variable dépendante réapparaît dans la définition de la variable indépendante\nLes tautologies apparaissent surtout lors de l'opérationnalisation. Ex. : définir l'appartenance à une sous-culture violente par la délinquance de l'individu, puis « expliquer » sa délinquance par cette sous-culture.",
+          "q": "Hypothèses non admissibles ?",
+          "a": "• Contradictoire : y ↑ et ↓ à la fois\n• Tautologique : y se retrouve dans la définition de x\n• Ex. sous-culture violente définie par la délinquance",
           "tags": [
             "1.3 grille de lecture"
           ]
