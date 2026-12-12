@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Lavande / violet pastel */
+  --color-lav-50: #f7f5ff;
+  --color-lav-100: #efeaff;
+  --color-lav-200: #e0d7ff;
+  --color-lav-300: #c9b8ff;
+  --color-lav-400: #ab8ffb;
+  --color-lav-500: #8f6cf0;
+  --color-lav-600: #7651db;
+  --color-lav-700: #613fb8;
+  --color-lav-800: #4f3496;
+  --color-lav-900: #3f2b77;
+
+  /* Bleu nuit */
+  --color-night-500: #4a5294;
+  --color-night-600: #363e7e;
+  --color-night-700: #262d66;
+  --color-night-800: #1a2050;
+  --color-night-900: #11163a;
+  --color-night-950: #0b0f26;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  background: var(--color-lav-50);
+  color: var(--color-night-900);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+.dark body { background: var(--color-night-950); color: var(--color-lav-50); }
+.dark { color-scheme: dark; }
+
+/* Retournement 3D des cartes */
+.flip-scene { perspective: 1400px; }
+.flip-card { transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.75,.2,1); }
+.flip-card.is-flipped { transform: rotateY(180deg); }
+.flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.animate-rise { animation: rise .4s cubic-bezier(.2,.75,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-card, .animate-rise { transition: none; animation: none; }
+}

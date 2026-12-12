@@ -1,54 +1,33 @@
-# Flashcards – Révisions
+# Flashly – Flashcards intelligentes
 
-Petite application de flashcards pour réviser, hébergée gratuitement sur GitHub Pages.
+Application de flashcards pour réviser efficacement, en ligne sur GitHub Pages :
+**https://lesotaries521-spec.github.io/flashcards/**
 
-- Plusieurs paquets (un par chapitre, par exemple)
-- Ajout et modification des cartes directement dans l'app, ou import de plusieurs cartes d'un coup
-- Révision : touche la carte pour la retourner, puis « Je savais » ou « À revoir ». Les cartes ratées reviennent plus loin dans la même séance, et tu peux ensuite ne réviser que celles-là.
-- Fonctionne hors ligne et s'installe sur l'écran d'accueil du téléphone
+## Fonctions
 
-## Mettre l'app en ligne avec GitHub Pages
+- **Tableau de bord** : cartes à réviser aujourd'hui, objectif quotidien, série de jours, temps de révision, progression de la semaine, derniers paquets consultés.
+- **Bibliothèque** : matières (dossiers) avec couleurs, catégories, favoris, recherche (paquets, cartes, tags) et filtres.
+- **Création** : recto, verso, image, tags ; import de plusieurs cartes d'un coup (`question | réponse`, ou copier-coller depuis un tableur).
+- **Révision** : retournement 3D, « À revoir » ou « Je connais » (Difficile / Moyen / Facile), barre de progression, cartes restantes, mélange, mode chrono, résumé de fin de séance, revoir les cartes ratées.
+- **Répétition espacée** : chaque carte revient selon ton niveau de maîtrise (Difficile = bientôt, Facile = beaucoup plus tard).
+- **Statistiques** : cartes apprises, réussite, temps, évolution, calendrier, matières les mieux maîtrisées, historique des séances.
+- **Profil** : prénom, thème clair / sombre / auto, objectif, rappels, export / import de sauvegarde.
+- Fonctionne hors ligne et s'installe sur l'écran d'accueil.
 
-1. Crée un compte sur github.com si tu n'en as pas.
-2. Clique sur **New repository**, donne-lui un nom (ex. `flashcards`), laisse-le **Public**, puis **Create repository**.
-3. Clique sur **uploading an existing file** (ou **Add file → Upload files**) et ajoute les 6 fichiers :
-   `index.html`, `sw.js`, `manifest.json`, `icon.svg`, `icon-512.png`, `README.md`.
-   Clique sur **Commit changes**.
-4. Va dans **Settings → Pages**. Sous « Build and deployment », choisis **Deploy from a branch**, branche **main**, dossier **/ (root)**, puis **Save**.
-5. Après une minute environ, ton app est en ligne à l'adresse :
-   `https://TON-PSEUDO.github.io/flashcards/`
+## Où sont mes données ?
 
-## L'installer sur ton téléphone
-
-- **iPhone (Safari)** : ouvre l'adresse → bouton Partager → « Sur l'écran d'accueil ».
-- **Android (Chrome)** : ouvre l'adresse → menu ⋮ → « Installer l'application » ou « Ajouter à l'écran d'accueil ».
-
-Ouvre l'app une fois avec internet ; elle marchera ensuite hors ligne.
-
-## Où sont mes cartes ?
-
-Tes cartes sont enregistrées **dans le navigateur de l'appareil**, pas sur GitHub. Donc :
-
-- Elles ne passent pas automatiquement de ton téléphone à ton ordinateur.
-- Si tu effaces les données du navigateur, elles disparaissent.
-
-Pense à utiliser **⋯ → Exporter** sur l'écran d'accueil de l'app pour garder une sauvegarde (.json), et **Importer** pour la récupérer sur un autre appareil.
-
-## Ajouter beaucoup de cartes d'un coup
-
-Dans un paquet : **⋯ → Importer du texte**, puis une carte par ligne :
-
-```
-Qui a écrit Outsiders ? | Howard Becker (1963)
-Les 4 éléments du lien social (Hirschi) ? | Attachement, engagement, implication, croyance
-```
-
-Tu peux aussi copier deux colonnes depuis Excel ou Google Sheets (question / réponse) et les coller directement.
-
-## Modifier l'app
-
-Tout le code est dans `index.html`. Après une modification sur GitHub, le site se met à jour en une minute environ.
+Dans le navigateur de l'appareil (sauvegarde automatique). Pour changer d'appareil : Profil → Exporter, puis Importer sur l'autre appareil.
 
 ## Recevoir des cartes préparées par Claude
 
-Le fichier `decks.json` contient des paquets publiés dans le dépôt. À chaque ouverture (avec internet), l'app les ajoute automatiquement : nouvelles cartes ajoutées, textes mis à jour, progression conservée.
+Le fichier `decks.json` peut contenir des paquets. À chaque ouverture (avec internet), l'app les ajoute automatiquement, sans toucher à ta progression. Format :
+
+```json
+{ "decks": [ { "id": "ch1", "name": "Chapitre 1", "subject": "Criminologie", "category": "Théories",
+  "cards": [ { "id": "ch1-1", "q": "Question", "a": "Réponse", "tags": ["auteur"] } ] } ] }
+```
+
+## Code
+
+- Code source : dossier `app-src/` (React, TypeScript, Tailwind CSS, Vite).
+- Publication : `app-src/publish.sh` construit l'app et copie le résultat (`index.html`, `assets/`) à la racine du dépôt, servie par GitHub Pages.
