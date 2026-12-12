@@ -497,6 +497,255 @@
           ]
         }
       ]
+    },
+    {
+      "id": "crimino-ch3",
+      "name": "Chapitre 3 – Le crime selon les sociétés",
+      "subject": "Criminologie",
+      "category": "Chapitre 3",
+      "description": "30 cartes en mots-clés : évolution de la criminalité dans le temps, répartition spatiale, conditions économiques, économie parallèle, corruption, criminalité organisée.",
+      "cards": [
+        {
+          "id": "crimino-ch3-001",
+          "q": "Méthode comparative vs historico-comparative ?",
+          "a": "• Comparative : sociétés différentes (transversal)\n• Historico-comparative : même société à différentes époques (longitudinal)\n• Peu de sociétés → fausse généralisation\n• Idéal : combiner les deux",
+          "tags": [
+            "3.1 introduction"
+          ]
+        },
+        {
+          "id": "crimino-ch3-002",
+          "q": "Anomie selon Durkheim ?",
+          "a": "• Anomie = absence de normes (a-nomos)\n• Traditionnelle : solidarité mécanique\n• Moderne : solidarité organique\n• Modernisation → désirs > biens disponibles → anomie → + crime\n• Crise économique : désirs s'adaptent avec retard",
+          "tags": [
+            "3.1 introduction"
+          ]
+        },
+        {
+          "id": "crimino-ch3-003",
+          "q": "Gurr (1830–1970) : criminalité ou réaction sociale ?",
+          "a": "• Londres, Stockholm, Sydney : forte baisse 1830–1930, puis hausse\n• Gurr → vraie évolution de la criminalité :\n1. Baisse alors que la police ↑\n2. Hausse sans police + efficace\n3. Parallélisme → causes communes (fin de la misère)",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-004",
+          "q": "Évolution en Suisse et théorie de l'anomie ?",
+          "a": "• Genève, Vaud, Zurich : baisse 1853–1900, jusqu'aux années 1960\n• Hausse + tardive (fin des années 1960)\n• Anomie de Durkheim non confirmée\n• Modernisation + urbanisation → baisse, pas hausse",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-005",
+          "q": "Homicides d'enfants : évolution et cause ?",
+          "a": "• Forte baisse, surtout les infanticides (< 1 an)\n• Suisse : liés à l'illégitimité de la naissance\n• Baisse → contraception + avortement\n• France : 15 % des homicides (1820) → ~2 % aujourd'hui",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-006",
+          "q": "Pourquoi les homicides d'hommes ont-ils baissé ?",
+          "a": "• − bagarres : − alcool (Suède : eaux-de-vie)\n• Réprobation sociale de la violence\n• Duels disparus, honneur − important\n• Progrès de la médecine\n• Agressions ↓ aussi → baisse réelle de la violence",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-007",
+          "q": "Lésions corporelles vs homicides depuis 1990 ?",
+          "a": "• Corrélation affaiblie (Europe occidentale)\n• Lésions ↑ jusqu'au milieu des années 2000\n• Homicides stables ou ↓\n• → + de chances de survie (urgences, portables, hélicoptères)",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-008",
+          "q": "Homicides et suicides : quel lien ?",
+          "a": "• Baisse comparable des deux\n• ✗ Morselli & Ferri : corrélation négative\n• ✓ Tarde : violence contre soi et contre autrui vont ensemble\n• Personnes violentes → + de tentatives de suicide",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-009",
+          "q": "Baisse séculaire et processus de civilisation ?",
+          "a": "• Homicides ↓ de 1850 à 2000 ; très élevés avant 1500\n• Moyen Âge : honneur, vengeance privée, pas d'État protecteur\n• Baisse ↔ police + « peur du gendarme »\n• Elias : processus de civilisation\n• Ne pas idéaliser le passé",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-010",
+          "q": "Les femmes et le processus de civilisation ?",
+          "a": "• Homicides de femmes : pas de baisse\n• Les femmes n'ont pas profité du processus de civilisation\n• Baisse depuis 1990 : accès + difficile aux armes à feu ?\n• Homicide ≠ catégorie homogène",
+          "tags": [
+            "3.2 évolution long terme"
+          ]
+        },
+        {
+          "id": "crimino-ch3-011",
+          "q": "Tendances récentes en Europe occidentale ?",
+          "a": "• Début 1990 : hausse générale (police + condamnés)\n• Stupéfiants : hausse continue\n• Violence non létale : ↑ jusqu'au milieu des années 2000\n• Biens + homicides : ↓ dès le milieu des années 1990\n• USA : « crime drop » dès 1990",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-012",
+          "q": "Que montrent les sondages ICVS (1988–2004/5) ?",
+          "a": "• Lésions : prévalence +85 %, incidence +70 %\n• Vols avec violence : prévalence +68 %\n• Cambriolages : ↓ dès le milieu des années 1990\n• Dénonciation stable (34–37 %) → hausse réelle, pas + de plaintes",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-013",
+          "q": "Cybercriminalité ?",
+          "a": "• Online : impossible sans Internet (hacking, virus)\n• Hybride : online ou offline (harcèlement)\n• Offline : traditionnelle\n• CSEW : 14 % des fraudes dénoncées ; délits +1/3\n• ~ moitié de la délinquance = online",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-014",
+          "q": "Explications du crime drop aux USA ? Limite ?",
+          "a": "• − jeunes hommes (− naissances après 1970)\n• Avortement légalisé (Donohue & Levitt)\n• + incarcération, + policiers\n• Fin de l'épidémie de crack\n• ✗ N'expliquent pas les tendances inverses en Europe",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-015",
+          "q": "Approche situationnelle (Aebi & Linde) ?",
+          "a": "• Seule explication convaincante depuis 1960\n• Style de vie (Hindelang 1978) + activités routinières (Cohen & Felson 1979)\n• Prédicteur n° 1 : temps dans l'espace public la nuit\n• PIB, % de jeunes, chômage : pas corrélés",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-016",
+          "q": "Années 1960 : pourquoi un tournant ?",
+          "a": "• Nouveau style de vie (≠ « dé-civilisation » de Pinker)\n• Révoltes étudiantes, rock, bandes (mods, rockers)\n• Pilule → femmes au travail\n• Styles de vie H/F + proches → victimisation parallèle\n• → + de violence et d'homicides",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-017",
+          "q": "Années 1990 : pourquoi un tournant ?",
+          "a": "• Espaces mi-publics surveillés (centres commerciaux, discothèques)\n• Internet, smartphones → + de temps à la maison\n• → homicides ↓\n• Biens : pic à l'ouverture des frontières, puis ↓ grâce à la sécurité",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-018",
+          "q": "Victimes d'homicide en Europe occidentale ?",
+          "a": "• Agressions : jeunes hommes < 30 ans\n• Homicides : H et F de 30 à 44 ans\n• 2 hommes pour 1 femme\n• Taux parmi les + bas du monde\n• Femmes tuées par un partenaire : 1/3 à 1/2 des victimes",
+          "tags": [
+            "3.2.2 évolution récente"
+          ]
+        },
+        {
+          "id": "crimino-ch3-019",
+          "q": "Comparaisons internationales : difficultés et solutions ?",
+          "a": "• Définitions et procédures différentes\n• Interpol (1953–2006) : abandonnée\n• OMS (causes de décès) : + fiable, mais homicides seulement\n• Sondages standardisés (ICVS, 1989)\n• → tester des théories sur les sociétés",
+          "tags": [
+            "3.3 répartition spatiale"
+          ]
+        },
+        {
+          "id": "crimino-ch3-020",
+          "q": "Répartition géographique des homicides ?",
+          "a": "• Élevés : Amérique latine, USA, Russie, Afrique\n• Bas : Europe occidentale\n• Russie / ex-bloc soviétique : ↑ dès 1989 → armes à feu + alcools forts\n• Amérique latine : « culture » = aveu d'incompréhension",
+          "tags": [
+            "3.3 répartition spatiale"
+          ]
+        },
+        {
+          "id": "crimino-ch3-021",
+          "q": "Répartition des vols et de la violence ?",
+          "a": "• Vols : disponibilité des biens (vols de voitures ↔ nb de voitures)\n• Violence : pays pauvres, jeunes hommes au chômage\n• Commerces : 13–47 % cambriolés/an vs 1–3 % des ménages\n• Asie : taux bas (conséquences pour la famille)",
+          "tags": [
+            "3.3 répartition spatiale"
+          ]
+        },
+        {
+          "id": "crimino-ch3-022",
+          "q": "Ville et criminalité ?",
+          "a": "• Pas le nb d'habitants, mais la position de centre\n• Carrefour : commerce, culture, nuit, prostitution\n• Structure des occasions > anonymat (contre Durkheim)\n• Suisse : urbanisation décentralisée → − crime\n• Ville = théâtre, pas cause du crime",
+          "tags": [
+            "3.3 répartition spatiale"
+          ]
+        },
+        {
+          "id": "crimino-ch3-023",
+          "q": "Écart ville / campagne et entre quartiers ?",
+          "a": "• Dénominateur : population flottante → taux urbains surestimés\n• Zurich : police 3,5 : 1 ; sondages 3 : 2\n• Quartiers « chauds » : 2× + ; vs résidentiels : 1 pour 10\n• Surnombre d'auteurs potentiels\n• Mesures ciblées (drogue) → écarts ↓ dès 2001",
+          "tags": [
+            "3.3 répartition spatiale"
+          ]
+        },
+        {
+          "id": "crimino-ch3-024",
+          "q": "Banlieues françaises : 4 facteurs ?",
+          "a": "• Rupture de la continuité de l'espace public\n1. Homogénéité ethnique et religieuse\n2. Concentration extrême\n3. Culture de l'honneur du pays d'origine\n4. Exclusion du marché du travail",
+          "tags": [
+            "3.3 répartition spatiale"
+          ]
+        },
+        {
+          "id": "crimino-ch3-025",
+          "q": "Conditions économiques et vols ?",
+          "a": "• XIXe : prix des aliments ↔ vols\n• Lien estompé fin XIXe : − misère (croissance, politique sociale)\n• XXe : vols ↑ avec jeunes hommes (15–20 ans) + stock de biens\n• Aide aux familles → − traumatismes, meilleur milieu éducatif",
+          "tags": [
+            "3.4 transformations sociales"
+          ]
+        },
+        {
+          "id": "crimino-ch3-026",
+          "q": "Chômage et criminalité ?",
+          "a": "• Niveau individuel : effet du chômage sur le crime\n• Niveau collectif : corrélations rarement significatives\n• Pourquoi : chômeurs de longue durée, qui est touché, + de temps à la maison, indicateurs discutables\n• Pas de corrélation ≠ pas de lien",
+          "tags": [
+            "3.4 transformations sociales"
+          ]
+        },
+        {
+          "id": "crimino-ch3-027",
+          "q": "Inégalités sociales et criminalité ?",
+          "a": "• Mesure : coefficient de Gini\n• Piège : erreur écologique (collectif → individu)\n• Lien avec la violence dans certaines recherches\n• PISA : écoles qui négligent les faibles → + délinquance juvénile",
+          "tags": [
+            "3.4 transformations sociales"
+          ]
+        },
+        {
+          "id": "crimino-ch3-028",
+          "q": "Économie parallèle ?",
+          "a": "• = transferts monétaires non déclarés (travail au noir, fraude fiscale)\n• Estimée via les paiements en liquide\n• Suisse : faible (impôts modérés, chômage bas)\n• Élevée : pays méditerranéens, impôts élevés",
+          "tags": [
+            "3.4 transformations sociales"
+          ]
+        },
+        {
+          "id": "crimino-ch3-029",
+          "q": "Corruption ?",
+          "a": "• ICVS : Grèce 13,5 %, Mexique 13,3 %, Suisse 0,5 %\n• Corrélée à Transparency International (> 0,82)\n• Seuil de 5 % → pratiques acceptées\n• Suisse : réseaux de copains, trafic d'influence\n• Cause : administration qui ne sert pas le public",
+          "tags": [
+            "3.4 transformations sociales"
+          ]
+        },
+        {
+          "id": "crimino-ch3-030",
+          "q": "Criminalité « organisée » ?",
+          "a": "• Mondialisation → division du travail, réseaux d'acteurs\n• ≠ stéréotype des mafias italiennes\n• Gains modestes, sauf au sommet\n• Coopération : pas d'alternative légale, ascension rapide, avantages symboliques\n• Sommes « faramineuses » infondées",
+          "tags": [
+            "3.4 transformations sociales"
+          ]
+        }
+      ]
     }
   ]
 }
