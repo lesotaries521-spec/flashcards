@@ -407,8 +407,39 @@ function renderSummary(d){
   $('#back').onclick = () => showDeck(d.id);
 }
 
+/* ---------- Paquets publiés dans le dépôt (decks.json) ---------- */
+// Les paquets du fichier decks.json sont ajoutés automatiquement.
+// Les nouvelles cartes sont ajoutées, le texte des cartes existantes est mis à jour,
+// et ta progression (sue / à revoir) est conservée.
+async function syncRemoteDecks(){
+  try {
+    const res = await fetch('decks.json', { cache: 'no-store' });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (!data || !Array.isArray(data.decks)) return;
+    let newCards = 0;
+    data.decks.forEach(rd => {
+      if (!rd || !rd.id || !Array.isArray(rd.cards)) return;
+      let d = deckById(rd.id);
+      if (!d){ d = { id: rd.id, name: String(rd.name || 'Paquet'), cards: [] }; db.decks.push(d); }
+      else d.name = String(rd.name || d.name);
+      rd.cards.forEach(rc => {
+        if (!rc || !rc.id || rc.q == null) return;
+        const c = d.cards.find(x => x.id === rc.id);
+        if (c){ c.q = String(rc.q); c.a = String(rc.a ?? ''); }
+        else { d.cards.push({ id: rc.id, q: String(rc.q), a: String(rc.a ?? ''), status: null }); newCards++; }
+      });
+    });
+    save();
+    if (state.view === 'home') showHome();
+    else if (state.view === 'deck') showDeck(state.id);
+    if (newCards) toast(`${newCards} nouvelle(s) carte(s) reçue(s)`);
+  } catch(e){ /* hors ligne : on garde ce qu'on a */ }
+}
+
 /* ---------- Démarrage ---------- */
 showHome();
+syncRemoteDecks();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')){
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

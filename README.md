@@ -48,3 +48,7 @@ Tu peux aussi copier deux colonnes depuis Excel ou Google Sheets (question / ré
 ## Modifier l'app
 
 Tout le code est dans `index.html`. Après une modification sur GitHub, le site se met à jour en une minute environ.
+
+## Recevoir des cartes préparées par Claude
+
+Le fichier `decks.json` contient des paquets publiés dans le dépôt. À chaque ouverture (avec internet), l'app les ajoute automatiquement : nouvelles cartes ajoutées, textes mis à jour, progression conservée.

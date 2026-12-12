@@ -1,8 +1,8 @@
 // Service worker : permet d'utiliser l'app hors ligne.
 // Stratégie « réseau d'abord » : la dernière version est prise si tu es connecté,
 // sinon la copie enregistrée est utilisée.
-const CACHE = 'flashcards-v1';
-const FILES = ['./', './index.html', './manifest.json', './icon.svg', './icon-512.png'];
+const CACHE = 'flashcards-v2';
+const FILES = ['./', './index.html', './manifest.json', './icon.svg', './icon-512.png', './decks.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
