@@ -10,6 +10,7 @@ export function CardEditor({ open, onClose, deckId, card }: { open: boolean; onC
   const [front, setFront] = useState('');
   const [back, setBack] = useState('');
   const [image, setImage] = useState<string | null>(null);
+  const [source, setSource] = useState('');
   const [tags, setTags] = useState<string[]>([]);
   const [tagInput, setTagInput] = useState('');
   const [count, setCount] = useState(0);
@@ -18,7 +19,7 @@ export function CardEditor({ open, onClose, deckId, card }: { open: boolean; onC
 
   useEffect(() => {
     if (!open) return;
-    setFront(card?.front ?? ''); setBack(card?.back ?? ''); setImage(card?.image ?? null);
+    setFront(card?.front ?? ''); setBack(card?.back ?? ''); setImage(card?.image ?? null); setSource(card?.source ?? '');
     setTags(card?.tags ?? []); setTagInput(''); setCount(0);
   }, [open, card]);
 
@@ -41,11 +42,11 @@ export function CardEditor({ open, onClose, deckId, card }: { open: boolean; onC
     if (!front.trim()) return;
     const finalTags = tagInput.trim() ? [...new Set([...tags, tagInput.trim().toLowerCase()])] : tags;
     if (card) {
-      actions.updateCard(card.id, { front: front.trim(), back: back.trim(), image, tags: finalTags });
+      actions.updateCard(card.id, { front: front.trim(), back: back.trim(), image, tags: finalTags, source: source.trim() || undefined });
       toast('Carte enregistrée');
       onClose();
     } else {
-      actions.addCards([newCard(deckId, front.trim(), back.trim(), { image, tags: finalTags })]);
+      actions.addCards([newCard(deckId, front.trim(), back.trim(), { image, tags: finalTags, source: source.trim() || undefined })]);
       setCount(n => n + 1);
       toast('Carte ajoutée');
       setFront(''); setBack(''); setImage(null); setTagInput('');
@@ -72,6 +73,9 @@ export function CardEditor({ open, onClose, deckId, card }: { open: boolean; onC
         </Field>
         <Field label="Verso — réponse">
           <textarea className={cx(inputCls, 'min-h-32')} value={back} onChange={e => setBack(e.target.value)} placeholder="La réponse…" />
+        </Field>
+        <Field label="Page ou source (facultatif)">
+          <input className={inputCls} value={source} onChange={e => setSource(e.target.value)} placeholder="ex. p. 73" />
         </Field>
 
         <div>

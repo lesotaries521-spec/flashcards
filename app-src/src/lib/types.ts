@@ -28,6 +28,8 @@ export interface Card {
   back: string;
   image: string | null;
   tags: string[];
+  /** Où trouver la réponse (ex. « p. 73 »). */
+  source?: string;
   createdAt: number;
   // Répétition espacée
   due: number;

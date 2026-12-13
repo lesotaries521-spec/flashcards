@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, Star, Pencil, Plus, ListPlus, RotateCcw, Trash2, Play, Timer, Search, ImageIcon, Layers, Shuffle } from 'lucide-react';
+import { ArrowLeft, Star, Pencil, Plus, ListPlus, RotateCcw, Trash2, Play, Timer, Search, ImageIcon, Layers, Shuffle, BookOpen } from 'lucide-react';
 import { actions, useData } from '../lib/store';
 import { isDue, level, LEVEL_LABEL } from '../lib/srs';
 import { relativeDay } from '../lib/utils';
@@ -38,7 +38,7 @@ export function DeckPage({ id }: { id: string }) {
   const hard = cards.filter(c => c.lapses > 0 && level(c) !== 'mastered').length;
   const tags = [...new Set(cards.flatMap(c => c.tags))].sort();
   const s = q.trim().toLowerCase();
-  const shown = cards.filter(c => (!tag || c.tags.includes(tag)) && (!s || c.front.toLowerCase().includes(s) || c.back.toLowerCase().includes(s)));
+  const shown = cards.filter(c => (!tag || c.tags.includes(tag)) && (!s || c.front.toLowerCase().includes(s) || c.back.toLowerCase().includes(s) || (c.source ?? '').toLowerCase().includes(s)));
 
   async function deleteDeck() {
     if (await confirmAction({ title: `Supprimer « ${deck!.name} » ?`, message: `Le paquet et ses ${cards.length} cartes seront supprimés définitivement.`, confirmLabel: 'Supprimer', danger: true })) {
@@ -131,6 +131,7 @@ export function DeckPage({ id }: { id: string }) {
                 </div>
                 <div className="mt-3 flex flex-wrap items-center gap-1.5 text-xs">
                   <span className={cx('rounded-full px-2 py-0.5 font-bold', LEVEL_STYLE[lv])}>{LEVEL_LABEL[lv]}</span>
+                  {c.source && <span className="flex items-center gap-1 rounded-full bg-lav-100 px-2 py-0.5 font-semibold text-lav-700 dark:bg-night-700 dark:text-lav-100"><BookOpen size={11} />{c.source}</span>}
                   {lv !== 'new' && <span className="text-night-600/50 dark:text-lav-200/40">Prochaine : {relativeDay(c.due)}</span>}
                   {c.tags.map(t => <span key={t} className="text-lav-600 dark:text-lav-300">#{t}</span>)}
                 </div>

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { X, Timer, Trophy, RotateCcw, Play, PartyPopper, Hand } from 'lucide-react';
+import { X, Timer, Trophy, RotateCcw, Play, PartyPopper, Hand, BookOpen } from 'lucide-react';
 import { actions, getData } from '../lib/store';
 import { isDue, previewLabel } from '../lib/srs';
 import { formatClock, formatDuration, shuffle } from '../lib/utils';
@@ -199,7 +199,14 @@ export function Study({ route }: { route: Route }) {
                 <span className="flex items-center justify-center gap-1.5 text-sm text-night-600/50 dark:text-lav-200/40"><Hand size={15} /> Touche pour voir la réponse</span>
               </div>
               <div className="flip-face flip-back absolute inset-0 flex flex-col rounded-[30px] bg-gradient-to-br from-lav-50 to-white p-6 shadow-[0_20px_50px_-24px_rgba(63,43,119,.45)] ring-1 ring-lav-200 dark:from-night-800 dark:to-night-900 dark:ring-night-600">
-                <span className="text-xs font-bold uppercase tracking-widest text-lav-500">Réponse</span>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-xs font-bold uppercase tracking-widest text-lav-500">Réponse</span>
+                  {card.source && (
+                    <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-lav-100 px-3 py-1 text-[13px] font-bold text-lav-700 dark:bg-night-700 dark:text-lav-100" title="Où trouver la réponse dans le livre">
+                      <BookOpen size={14} />{card.source}
+                    </span>
+                  )}
+                </div>
                 <div className="flex flex-1 flex-col justify-center gap-4 overflow-y-auto py-4">
                   {card.image && <img src={card.image} alt="" className="mx-auto max-h-48 rounded-2xl" />}
                   <p className="text-[18px] leading-relaxed whitespace-pre-wrap">{card.back || '—'}</p>

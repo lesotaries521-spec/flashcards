@@ -752,7 +752,7 @@
       "name": "Vrai ou faux – Examen",
       "subject": "Criminologie",
       "category": "Vrai ou faux",
-      "description": "Affirmations type examen (moitié vraies, moitié fausses), chapitres 1 à 3. Verso : réponse + correction.",
+      "description": "Affirmations type examen (moitié vraies, moitié fausses), chapitres 1 à 3. Verso : réponse + correction. La page du livre est indiquée sur la réponse.",
       "cards": [
         {
           "id": "crimino-vf-ch1-13",
@@ -761,7 +761,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 17"
         },
         {
           "id": "crimino-vf-ch3-06",
@@ -770,7 +771,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 97"
         },
         {
           "id": "crimino-vf-ch1-11",
@@ -779,7 +781,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 15"
         },
         {
           "id": "crimino-vf-ch3-01",
@@ -788,7 +791,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 92-93"
         },
         {
           "id": "crimino-vf-ch3-11",
@@ -797,7 +801,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 109"
         },
         {
           "id": "crimino-vf-ch3-14",
@@ -806,7 +811,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 111"
         },
         {
           "id": "crimino-vf-ch2-11",
@@ -815,7 +821,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 49"
         },
         {
           "id": "crimino-vf-ch1-17",
@@ -824,7 +831,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 22-23"
         },
         {
           "id": "crimino-vf-ch1-01",
@@ -833,7 +841,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 9"
         },
         {
           "id": "crimino-vf-ch1-20",
@@ -842,7 +851,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 22"
         },
         {
           "id": "crimino-vf-ch2-05",
@@ -851,7 +861,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 40"
         },
         {
           "id": "crimino-vf-ch1-12",
@@ -860,7 +871,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 17"
         },
         {
           "id": "crimino-vf-ch1-09",
@@ -869,7 +881,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 13"
         },
         {
           "id": "crimino-vf-ch2-10",
@@ -878,7 +891,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 55"
         },
         {
           "id": "crimino-vf-ch3-20",
@@ -887,7 +901,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 137"
         },
         {
           "id": "crimino-vf-ch3-12",
@@ -896,7 +911,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 110"
         },
         {
           "id": "crimino-vf-ch2-02",
@@ -905,7 +921,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 35"
         },
         {
           "id": "crimino-vf-ch2-20",
@@ -914,7 +931,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 84"
         },
         {
           "id": "crimino-vf-ch2-03",
@@ -923,7 +941,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 37"
         },
         {
           "id": "crimino-vf-ch3-08",
@@ -932,7 +951,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 98"
         },
         {
           "id": "crimino-vf-ch1-19",
@@ -941,7 +961,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 25"
         },
         {
           "id": "crimino-vf-ch2-12",
@@ -950,7 +971,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 57"
         },
         {
           "id": "crimino-vf-ch2-09",
@@ -959,7 +981,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 47"
         },
         {
           "id": "crimino-vf-ch3-03",
@@ -968,7 +991,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 94"
         },
         {
           "id": "crimino-vf-ch3-07",
@@ -977,7 +1001,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 98"
         },
         {
           "id": "crimino-vf-ch3-19",
@@ -986,7 +1011,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 129"
         },
         {
           "id": "crimino-vf-ch3-17",
@@ -995,7 +1021,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 119"
         },
         {
           "id": "crimino-vf-ch3-10",
@@ -1004,7 +1031,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 107"
         },
         {
           "id": "crimino-vf-ch1-18",
@@ -1013,7 +1041,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 23"
         },
         {
           "id": "crimino-vf-ch1-02",
@@ -1022,7 +1051,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 10"
         },
         {
           "id": "crimino-vf-ch2-19",
@@ -1031,7 +1061,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 79"
         },
         {
           "id": "crimino-vf-ch2-14",
@@ -1040,7 +1071,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 63"
         },
         {
           "id": "crimino-vf-ch3-18",
@@ -1049,7 +1081,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 123"
         },
         {
           "id": "crimino-vf-ch2-17",
@@ -1058,7 +1091,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 67"
         },
         {
           "id": "crimino-vf-ch1-15",
@@ -1067,7 +1101,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 19"
         },
         {
           "id": "crimino-vf-ch1-08",
@@ -1076,7 +1111,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 35"
         },
         {
           "id": "crimino-vf-ch3-09",
@@ -1085,7 +1121,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 101"
         },
         {
           "id": "crimino-vf-ch3-04",
@@ -1094,7 +1131,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 90"
         },
         {
           "id": "crimino-vf-ch2-16",
@@ -1103,7 +1141,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 73"
         },
         {
           "id": "crimino-vf-ch3-05",
@@ -1112,7 +1151,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 101"
         },
         {
           "id": "crimino-vf-ch1-16",
@@ -1121,7 +1161,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 21"
         },
         {
           "id": "crimino-vf-ch3-15",
@@ -1130,7 +1171,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 113"
         },
         {
           "id": "crimino-vf-ch2-07",
@@ -1139,7 +1181,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 42"
         },
         {
           "id": "crimino-vf-ch2-08",
@@ -1148,7 +1191,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 44"
         },
         {
           "id": "crimino-vf-ch1-06",
@@ -1157,7 +1201,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 7"
         },
         {
           "id": "crimino-vf-ch1-03",
@@ -1166,7 +1211,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 1"
         },
         {
           "id": "crimino-vf-ch1-14",
@@ -1175,7 +1221,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 16"
         },
         {
           "id": "crimino-vf-ch2-13",
@@ -1184,7 +1231,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 58"
         },
         {
           "id": "crimino-vf-ch3-16",
@@ -1193,7 +1241,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 114-115"
         },
         {
           "id": "crimino-vf-ch2-18",
@@ -1202,7 +1251,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 77-78"
         },
         {
           "id": "crimino-vf-ch2-04",
@@ -1211,7 +1261,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 37"
         },
         {
           "id": "crimino-vf-ch1-07",
@@ -1220,7 +1271,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 3"
         },
         {
           "id": "crimino-vf-ch2-15",
@@ -1229,7 +1281,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 64"
         },
         {
           "id": "crimino-vf-ch3-13",
@@ -1238,7 +1291,8 @@
           "tags": [
             "vrai-faux 3",
             "vrai"
-          ]
+          ],
+          "source": "p. 111"
         },
         {
           "id": "crimino-vf-ch1-05",
@@ -1247,7 +1301,8 @@
           "tags": [
             "vrai-faux 1",
             "vrai"
-          ]
+          ],
+          "source": "p. 7"
         },
         {
           "id": "crimino-vf-ch1-04",
@@ -1256,7 +1311,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 3 et 5"
         },
         {
           "id": "crimino-vf-ch3-02",
@@ -1265,7 +1321,8 @@
           "tags": [
             "vrai-faux 3",
             "faux"
-          ]
+          ],
+          "source": "p. 92"
         },
         {
           "id": "crimino-vf-ch2-06",
@@ -1274,7 +1331,8 @@
           "tags": [
             "vrai-faux 2",
             "faux"
-          ]
+          ],
+          "source": "p. 42"
         },
         {
           "id": "crimino-vf-ch1-10",
@@ -1283,7 +1341,8 @@
           "tags": [
             "vrai-faux 1",
             "faux"
-          ]
+          ],
+          "source": "p. 14"
         },
         {
           "id": "crimino-vf-ch2-01",
@@ -1292,7 +1351,8 @@
           "tags": [
             "vrai-faux 2",
             "vrai"
-          ]
+          ],
+          "source": "p. 35"
         }
       ]
     }

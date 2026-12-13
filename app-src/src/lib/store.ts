@@ -203,7 +203,7 @@ export function parseImport(text: string): AppData {
 }
 
 /* ---------- Paquets publiés dans le dépôt GitHub (decks.json) ---------- */
-interface RemoteDeck { id: string; name: string; subject?: string; category?: string; description?: string; cards: { id: string; q: string; a: string; tags?: string[] }[] }
+interface RemoteDeck { id: string; name: string; subject?: string; category?: string; description?: string; cards: { id: string; q: string; a: string; tags?: string[]; source?: string }[] }
 
 export async function syncRemoteDecks(): Promise<number> {
   try {
@@ -232,8 +232,8 @@ export async function syncRemoteDecks(): Promise<number> {
         for (const rc of rd.cards) {
           if (!rc?.id || rc.q == null) continue;
           const c = d.cards.find(x => x.id === rc.id);
-          if (c) { c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; }
-          else { d.cards.push(newCard(deck.id, String(rc.q), String(rc.a ?? ''), { id: rc.id, tags: rc.tags ?? [] })); added++; }
+          if (c) { c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; c.source = rc.source ? String(rc.source) : undefined; }
+          else { d.cards.push(newCard(deck.id, String(rc.q), String(rc.a ?? ''), { id: rc.id, tags: rc.tags ?? [], source: rc.source ? String(rc.source) : undefined })); added++; }
         }
         // Retire les cartes publiées qui ne sont plus dans decks.json.
         // Les cartes créées dans l'app n'ont pas ce préfixe : elles ne sont jamais supprimées.
