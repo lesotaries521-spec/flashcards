@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import type { AppData, Card, Deck, DayStat, Profile, Rating, Session, Subject } from './types';
+import type { AppData, Card, Deck, DayStat, Folder, Profile, Rating, Session, Subject } from './types';
 import { schedule } from './srs';
 import { DAY, SUBJECT_COLORS, dayKey, startOfDay, uid } from './utils';
 
@@ -42,7 +42,7 @@ function emptyData(): AppData {
   return {
     version: 1,
     profile: { name: '', theme: 'system', dailyGoal: 20, notifications: false, lastNotified: null },
-    subjects: [], decks: [], cards: [], sessions: [], days: {},
+    subjects: [], folders: [], remoteSeen: [], decks: [], cards: [], sessions: [], days: {},
   };
 }
 
@@ -137,7 +137,23 @@ export const actions = {
   deleteSubject(id: string) {
     update(d => {
       d.subjects = d.subjects.filter(s => s.id !== id);
-      d.decks.forEach(dk => { if (dk.subjectId === id) dk.subjectId = null; });
+      const gone = new Set(d.folders.filter(f => f.subjectId === id).map(f => f.id));
+      d.folders = d.folders.filter(f => f.subjectId !== id);
+      d.decks.forEach(dk => { if (dk.subjectId === id) dk.subjectId = null; if (dk.folderId && gone.has(dk.folderId)) dk.folderId = null; });
+    });
+  },
+
+  addFolder(name: string, subjectId: string): Folder {
+    const order = Math.max(0, ...data.folders.filter(f => f.subjectId === subjectId).map(f => f.order)) + 1;
+    const f: Folder = { id: uid(), name, subjectId, order, createdAt: Date.now() };
+    update(d => { d.folders.push(f); });
+    return f;
+  },
+  updateFolder(id: string, p: Partial<Folder>) { update(d => { const f = d.folders.find(x => x.id === id); if (f) Object.assign(f, p); }); },
+  deleteFolder(id: string) {
+    update(d => {
+      d.folders = d.folders.filter(f => f.id !== id);
+      d.decks.forEach(dk => { if (dk.folderId === id) dk.folderId = null; }); // les paquets restent dans la matière
     });
   },
 
@@ -203,31 +219,41 @@ export function parseImport(text: string): AppData {
 }
 
 /* ---------- Paquets publiés dans le dépôt GitHub (decks.json) ---------- */
-interface RemoteDeck { id: string; name: string; subject?: string; category?: string; description?: string; cards: { id: string; q: string; a: string; tags?: string[]; source?: string }[] }
+interface RemoteFolder { id: string; name: string; subject: string; order?: number }
+interface RemoteDeck { id: string; name: string; subject?: string; folder?: string; category?: string; description?: string; cards: { id: string; q: string; a: string; tags?: string[]; source?: string }[] }
 
 export async function syncRemoteDecks(): Promise<number> {
   try {
     const res = await fetch('decks.json', { cache: 'no-store' });
     if (!res.ok) return 0;
-    const remote = (await res.json()) as { decks?: RemoteDeck[] };
-    if (!remote?.decks?.length) return 0;
+    const remote = (await res.json()) as { folders?: RemoteFolder[]; decks?: RemoteDeck[] };
+    if (!remote?.decks?.length && !remote?.folders?.length) return 0;
     let added = 0;
     update(d => {
-      for (const rd of remote.decks!) {
-        if (!rd?.id || !Array.isArray(rd.cards)) continue;
-        let subjectId: string | null = null;
-        if (rd.subject) {
-          let s = d.subjects.find(x => x.name.toLowerCase() === rd.subject!.toLowerCase());
-          if (!s) {
-            s = { id: uid(), name: rd.subject, color: SUBJECT_COLORS[d.subjects.length % SUBJECT_COLORS.length], createdAt: Date.now() };
-            d.subjects.push(s);
-          }
-          subjectId = s.id;
+      const subjectFor = (name: string) => {
+        let s = d.subjects.find(x => x.name.toLowerCase() === name.toLowerCase());
+        if (!s) {
+          s = { id: uid(), name, color: SUBJECT_COLORS[d.subjects.length % SUBJECT_COLORS.length], createdAt: Date.now() };
+          d.subjects.push(s);
         }
+        return s;
+      };
+      // Dossiers publiés : créés une seule fois (un dossier supprimé dans l'app ne revient pas)
+      for (const rf of remote.folders ?? []) {
+        if (!rf?.id || !rf.name || !rf.subject || d.remoteSeen.includes(rf.id)) continue;
+        if (!d.folders.some(f => f.id === rf.id)) d.folders.push({ id: rf.id, name: rf.name, subjectId: subjectFor(rf.subject).id, order: rf.order ?? 0, createdAt: Date.now() });
+        d.remoteSeen.push(rf.id);
+      }
+      for (const rd of remote.decks ?? []) {
+        if (!rd?.id || !Array.isArray(rd.cards)) continue;
+        const subjectId: string | null = rd.subject ? subjectFor(rd.subject).id : null;
+        const folderId = rd.folder && d.folders.some(f => f.id === rd.folder) ? rd.folder : null;
         let deck = d.decks.find(x => x.id === rd.id);
         if (!deck) {
-          deck = newDeck(rd.name, { id: rd.id, subjectId, category: rd.category ?? '', description: rd.description ?? '' });
+          deck = newDeck(rd.name, { id: rd.id, subjectId, folderId, category: rd.category ?? '', description: rd.description ?? '' });
           d.decks.push(deck);
+        } else if (deck.folderId === undefined && folderId && deck.subjectId === subjectId) {
+          deck.folderId = folderId; // rangement initial ; si tu déplaces le paquet ensuite, il reste où tu l'as mis
         }
         for (const rc of rd.cards) {
           if (!rc?.id || rc.q == null) continue;

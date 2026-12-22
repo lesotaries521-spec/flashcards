@@ -1,9 +1,78 @@
 {
+  "folders": [
+    {
+      "id": "crimino-dossier-ch1",
+      "name": "Chapitre 1",
+      "subject": "Criminologie",
+      "order": 1
+    },
+    {
+      "id": "crimino-dossier-ch2",
+      "name": "Chapitre 2",
+      "subject": "Criminologie",
+      "order": 2
+    },
+    {
+      "id": "crimino-dossier-ch3",
+      "name": "Chapitre 3",
+      "subject": "Criminologie",
+      "order": 3
+    },
+    {
+      "id": "crimino-dossier-ch4",
+      "name": "Chapitre 4",
+      "subject": "Criminologie",
+      "order": 4
+    },
+    {
+      "id": "crimino-dossier-ch5",
+      "name": "Chapitre 5",
+      "subject": "Criminologie",
+      "order": 5
+    },
+    {
+      "id": "crimino-dossier-ch6",
+      "name": "Chapitre 6",
+      "subject": "Criminologie",
+      "order": 6
+    },
+    {
+      "id": "crimino-dossier-ch7",
+      "name": "Chapitre 7",
+      "subject": "Criminologie",
+      "order": 7
+    },
+    {
+      "id": "crimino-dossier-ch8",
+      "name": "Chapitre 8",
+      "subject": "Criminologie",
+      "order": 8
+    },
+    {
+      "id": "crimino-dossier-ch9",
+      "name": "Chapitre 9",
+      "subject": "Criminologie",
+      "order": 9
+    },
+    {
+      "id": "crimino-dossier-ch10",
+      "name": "Chapitre 10",
+      "subject": "Criminologie",
+      "order": 10
+    },
+    {
+      "id": "crimino-dossier-ch11",
+      "name": "Chapitre 11",
+      "subject": "Criminologie",
+      "order": 11
+    }
+  ],
   "decks": [
     {
       "id": "crimino-ch1",
       "name": "Chapitre 1 – Conceptions et méthodes",
       "subject": "Criminologie",
+      "folder": "crimino-dossier-ch1",
       "category": "Chapitre 1",
       "description": "30 cartes en mots-clés : conceptions de la criminologie, hypothèses et théories, méthodes, interprétation des résultats.",
       "cards": [
@@ -253,6 +322,7 @@
       "id": "crimino-ch2",
       "name": "Chapitre 2 – Indicateurs de la criminalité",
       "subject": "Criminologie",
+      "folder": "crimino-dossier-ch2",
       "category": "Chapitre 2",
       "description": "30 cartes en mots-clés : fiabilité et validité, statistiques judiciaires, pénitentiaires et policières, sondages, dénominateur.",
       "cards": [
@@ -502,6 +572,7 @@
       "id": "crimino-ch3",
       "name": "Chapitre 3 – Le crime selon les sociétés",
       "subject": "Criminologie",
+      "folder": "crimino-dossier-ch3",
       "category": "Chapitre 3",
       "description": "30 cartes en mots-clés : évolution de la criminalité dans le temps, répartition spatiale, conditions économiques, économie parallèle, corruption, criminalité organisée.",
       "cards": [

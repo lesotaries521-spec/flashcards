@@ -4,22 +4,26 @@ import { actions, useData } from '../lib/store';
 import { SUBJECT_COLORS } from '../lib/utils';
 import { Button, Field, Modal, inputCls, toast, cx } from './ui';
 
-export function DeckForm({ open, onClose, deck, onCreated }: { open: boolean; onClose: () => void; deck?: Deck; onCreated?: (d: Deck) => void }) {
-  const { subjects, decks } = useData();
+export function DeckForm({ open, onClose, deck, onCreated, defaults }: { open: boolean; onClose: () => void; deck?: Deck; onCreated?: (d: Deck) => void; defaults?: { subjectId?: string; folderId?: string } }) {
+  const { subjects, decks, folders } = useData();
   const [name, setName] = useState('');
   const [description, setDescription] = useState('');
   const [subjectId, setSubjectId] = useState<string>('');
   const [newSubject, setNewSubject] = useState('');
   const [category, setCategory] = useState('');
+  const [folderId, setFolderId] = useState('');
 
   useEffect(() => {
     if (!open) return;
     setName(deck?.name ?? '');
     setDescription(deck?.description ?? '');
-    setSubjectId(deck?.subjectId ?? subjects[0]?.id ?? '__new');
+    setSubjectId(deck?.subjectId ?? defaults?.subjectId ?? subjects[0]?.id ?? '__new');
+    setFolderId(deck ? deck.folderId ?? '' : defaults?.folderId ?? '');
     setCategory(deck?.category ?? '');
     setNewSubject('');
-  }, [open, deck, subjects]);
+  }, [open, deck, subjects, defaults?.subjectId, defaults?.folderId]);
+
+  const subjectFolders = folders.filter(f => f.subjectId === subjectId).sort((a, b) => a.order - b.order || a.name.localeCompare(b.name, 'fr', { numeric: true }));
 
   const categories = [...new Set(decks.map(d => d.category).filter(Boolean))];
 
@@ -30,7 +34,8 @@ export function DeckForm({ open, onClose, deck, onCreated }: { open: boolean; on
     if (subjectId === '__new') {
       sid = newSubject.trim() ? actions.addSubject(newSubject.trim()).id : null;
     }
-    const fields = { name: name.trim(), description: description.trim(), subjectId: sid, category: category.trim() };
+    const fid = sid && subjectFolders.some(f => f.id === folderId) ? folderId : null;
+    const fields = { name: name.trim(), description: description.trim(), subjectId: sid, folderId: fid, category: category.trim() };
     if (deck) { actions.updateDeck(deck.id, fields); toast('Paquet modifié'); onClose(); }
     else { const d = actions.addDeck(fields.name, fields); toast('Paquet créé'); onClose(); onCreated?.(d); }
   }
@@ -55,6 +60,14 @@ export function DeckForm({ open, onClose, deck, onCreated }: { open: boolean; on
           </div>
           {subjectId === '__new' && <input className={cx(inputCls, 'mt-2')} value={newSubject} onChange={e => setNewSubject(e.target.value)} placeholder="Nom de la matière (ex. Criminologie)" maxLength={40} />}
         </Field>
+        {subjectFolders.length > 0 && (
+          <Field label="Dossier">
+            <select className={inputCls} value={subjectFolders.some(f => f.id === folderId) ? folderId : ''} onChange={e => setFolderId(e.target.value)}>
+              <option value="">Aucun (directement dans la matière)</option>
+              {subjectFolders.map(f => <option key={f.id} value={f.id}>{f.name}</option>)}
+            </select>
+          </Field>
+        )}
         <Field label="Catégorie" hint="Facultatif — ex. Théories, Auteurs, Définitions">
           <input className={inputCls} value={category} onChange={e => setCategory(e.target.value)} list="cat-list" maxLength={40} />
           <datalist id="cat-list">{categories.map(c => <option key={c} value={c} />)}</datalist>
