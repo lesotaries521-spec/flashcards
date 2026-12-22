@@ -1,1431 +1,3385 @@
 {
-  "folders": [
+ "folders": [
+  {
+   "id": "crimino-dossier-ch1",
+   "name": "Chapitre 1",
+   "subject": "Criminologie",
+   "order": 1
+  },
+  {
+   "id": "crimino-dossier-ch2",
+   "name": "Chapitre 2",
+   "subject": "Criminologie",
+   "order": 2
+  },
+  {
+   "id": "crimino-dossier-ch3",
+   "name": "Chapitre 3",
+   "subject": "Criminologie",
+   "order": 3
+  },
+  {
+   "id": "crimino-dossier-ch4",
+   "name": "Chapitre 4",
+   "subject": "Criminologie",
+   "order": 4
+  },
+  {
+   "id": "crimino-dossier-ch5",
+   "name": "Chapitre 5",
+   "subject": "Criminologie",
+   "order": 5
+  },
+  {
+   "id": "crimino-dossier-ch6",
+   "name": "Chapitre 6",
+   "subject": "Criminologie",
+   "order": 6
+  },
+  {
+   "id": "crimino-dossier-ch7",
+   "name": "Chapitre 7",
+   "subject": "Criminologie",
+   "order": 7
+  },
+  {
+   "id": "crimino-dossier-ch8",
+   "name": "Chapitre 8",
+   "subject": "Criminologie",
+   "order": 8
+  },
+  {
+   "id": "crimino-dossier-ch9",
+   "name": "Chapitre 9",
+   "subject": "Criminologie",
+   "order": 9
+  },
+  {
+   "id": "crimino-dossier-ch10",
+   "name": "Chapitre 10",
+   "subject": "Criminologie",
+   "order": 10
+  },
+  {
+   "id": "crimino-dossier-ch11",
+   "name": "Chapitre 11",
+   "subject": "Criminologie",
+   "order": 11
+  }
+ ],
+ "removedDecks": [
+  "crimino-vf"
+ ],
+ "decks": [
+  {
+   "id": "crimino-ch1",
+   "name": "Chapitre 1 – Conceptions et méthodes",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch1",
+   "category": "Chapitre 1",
+   "description": "40 cartes en mots-clés : conceptions de la criminologie, hypothèses et théories, méthodes de recherche, causalité, revue de littérature.",
+   "cards": [
     {
-      "id": "crimino-dossier-ch1",
-      "name": "Chapitre 1",
-      "subject": "Criminologie",
-      "order": 1
+     "id": "crimino-ch1-003",
+     "q": "Qui a nommé la criminologie ?",
+     "a": "Raffaele Garofalo\n1885 — ouvrage « Criminologia »",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch2",
-      "name": "Chapitre 2",
-      "subject": "Criminologie",
-      "order": 2
+     "id": "crimino-ch1-004",
+     "q": "Définition de la criminologie ?",
+     "a": "• Science sociale\n• Objet : comportement antisocial + réaction sociale\n• = crimes (selon la société et l'époque), auteurs, victimes, réaction de la société\n• Méthode : hypothèses → testées par les données empiriques",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch3",
-      "name": "Chapitre 3",
-      "subject": "Criminologie",
-      "order": 3
+     "id": "crimino-ch1-006",
+     "q": "Politique criminelle ?",
+     "a": "• Stratégies contre la criminalité et les excès du contrôle social\n• Doit reposer sur la recherche empirique, pas le sens commun\n• Moyens : droit pénal, exécution des peines, procédure pénale",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch4",
-      "name": "Chapitre 4",
-      "subject": "Criminologie",
-      "order": 4
+     "id": "crimino-ch1-007",
+     "q": "Droit pénal ↔ criminologie ?",
+     "a": "• Complémentaires, pas concurrents\n• Droit pénal : ce qui est juridiquement possible\n• Criminologie : est-ce efficace ? (ex. récidive)\n• → teste les théories implicites du droit pénal",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch5",
-      "name": "Chapitre 5",
-      "subject": "Criminologie",
-      "order": 5
+     "id": "crimino-ch1-010",
+     "q": "Criminalité après 1945 ?",
+     "a": "• Hausse : vols + violences\n• Tous les pays industrialisés\n• Jusqu'au milieu des années 1990\n• Paradoxe : malgré de meilleures conditions socio-économiques\n• Pas une « panique morale » (Cohen 1972) : hausse réelle",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch6",
-      "name": "Chapitre 6",
-      "subject": "Criminologie",
-      "order": 6
+     "id": "crimino-ch1-011",
+     "q": "Explication de cette hausse ?",
+     "a": "• + objets de valeur petits → faciles à voler\n• Styles de vie : + activités hors du domicile → + victimes\n• + logements sans surveillance → + cambriolages\n• Puis : nouvelles technologies",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch7",
-      "name": "Chapitre 7",
-      "subject": "Criminologie",
-      "order": 7
+     "id": "crimino-ch1-012",
+     "q": "Culture du contrôle ?",
+     "a": "• Garland 2001\n• Sociétés riches habituées à la délinquance\n• + prévention, sécurité privée, protection personnelle\n• Appel à la criminologie pour comprendre",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch8",
-      "name": "Chapitre 8",
-      "subject": "Criminologie",
-      "order": 8
+     "id": "crimino-ch1-018",
+     "q": "Pourquoi une criminologie « science sociale » ?",
+     "a": "• À cause des questions posées par la pratique et la société\n• But : évaluer la politique criminelle (policy making)\n• Proche de la sociologie du droit\n• Pas un choix arbitraire",
+     "tags": [
+      "1.1 conceptions"
+     ]
     },
     {
-      "id": "crimino-dossier-ch9",
-      "name": "Chapitre 9",
-      "subject": "Criminologie",
-      "order": 9
+     "id": "crimino-ch1-021",
+     "q": "Hypothèse ?",
+     "a": "• Proposition : si x1…xn → résultat y\n• Déterministe : y se produit\n• Probabiliste : y a + de chances\n• Criminologie = probabiliste",
+     "tags": [
+      "1.2 hypothèses"
+     ]
     },
     {
-      "id": "crimino-dossier-ch10",
-      "name": "Chapitre 10",
-      "subject": "Criminologie",
-      "order": 10
+     "id": "crimino-ch1-024",
+     "q": "Popper : comment progresse la connaissance ?",
+     "a": "• Par la réfutation (falsification)\n• Impossible de prouver qu'une théorie est vraie\n• Théories = provisoires\n• On sait seulement ce qui est faux\n• Ex. l'avalanche de Sumvitg (1984)",
+     "tags": [
+      "1.2 hypothèses"
+     ]
     },
     {
-      "id": "crimino-dossier-ch11",
-      "name": "Chapitre 11",
-      "subject": "Criminologie",
-      "order": 11
+     "id": "crimino-ch1-027",
+     "q": "2 conditions d'une théorie (Popper) ?",
+     "a": "1. Préciser les variables\n – x = cause (indépendante)\n – y = résultat (dépendante)\n2. Être falsifiable\n – ni contradictoire\n – ni tautologique",
+     "tags": [
+      "1.2 hypothèses"
+     ]
+    },
+    {
+     "id": "crimino-ch1-030",
+     "q": "Théorie déterministe ?",
+     "a": "• Rapport fixe : x → toujours y\n• Ex. l'eau bout à 100 °C\n• 1 seul cas contraire = réfutée\n• Sciences naturelles",
+     "tags": [
+      "1.2 hypothèses"
+     ]
+    },
+    {
+     "id": "crimino-ch1-031",
+     "q": "Théorie probabiliste ?",
+     "a": "• Tendance : x ↑ → y ↑ (ou ↓)\n• = corrélation\n• Sciences sociales (variabilité humaine)\n• Ex. délits ↔ contacts avec la police (Aebi 2006)",
+     "tags": [
+      "1.2 hypothèses"
+     ]
+    },
+    {
+     "id": "crimino-ch1-033",
+     "q": "Quand une hypothèse probabiliste est-elle réfutée ?",
+     "a": "• PAS par quelques cas contraires\n• Si la tendance statistique n'apparaît pas\n• Seulement par une recherche systématique + tests statistiques\n• Pas par l'expérience quotidienne",
+     "tags": [
+      "1.2 hypothèses"
+     ]
+    },
+    {
+     "id": "crimino-ch1-035",
+     "q": "Théorie / hypothèse / modèle ?",
+     "a": "• Théorie : ensemble cohérent d'hypothèses générales\n• Hypothèse : proposition précise, testable\n• Modèle : hypothèses combinées pour expliquer un événement précis (ex. un accident)",
+     "tags": [
+      "1.2 hypothèses"
+     ]
+    },
+    {
+     "id": "crimino-ch1-036",
+     "q": "Étapes d'une recherche ?",
+     "a": "1. Question de recherche précise\n2. Hypothèses « si…, alors… »\n3. Test : sondages, entretiens, observation, expérimentation, statistiques",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-038",
+     "q": "Opérationnaliser ?",
+     "a": "• Rendre une variable mesurable\n• = lui donner un indicateur observable\n• Ex. nombre d'amendes → stationnement illicite",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-039",
+     "q": "Fiabilité vs validité ?",
+     "a": "• Fiabilité : mesure exacte et complète ?\n• Validité : mesure la bonne chose ?\n• Ex. − d'amendes = − d'infractions… ou − de contrôles ?",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-042",
+     "q": "Observation participante ?",
+     "a": "• Rôle accepté dans un groupe\n• Ex. prisons (Sykes), cliniques (Goffman)\n+ Milieux difficiles d'accès\n+ Trouver des hypothèses\n− Dilemme éthique : se dévoiler ?\n− Interprétation ambiguë",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-044",
+     "q": "Sondage par interview ?",
+     "a": "• Questions fermées, entretien directif\n• Très standardisé\n• Échantillon aléatoire : chacun a la même chance d'être choisi\n• → représentatif, indépendant du chercheur",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-047",
+     "q": "Coefficient de corrélation ?",
+     "a": "• 0 = aucun lien\n• 1 ou −1 = lien parfait\n• Positive : x ↑ → y ↑\n• Négative : x ↑ → y ↓",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-051",
+     "q": "« Significatif » ?",
+     "a": "• Généralisable à toute la population\n• p ≤ .05 : risque d'erreur ≤ 5 % (norme en sciences sociales)\n• p ≤ .01 : risque ≤ 1 %\n• ⚠️ Significatif ≠ important",
+     "tags": [
+      "1.2 méthodes"
+     ]
+    },
+    {
+     "id": "crimino-ch1-053",
+     "q": "Corrélation = causalité ?",
+     "a": "• NON\n• Causalité inversée possible\n• Variable tierce possible\n• Ex. délits ↔ contacts avec la police",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-055",
+     "q": "3 conditions de la causalité ?",
+     "a": "1. Corrélation x–y\n2. x avant y dans le temps\n3. Pas de variable tierce (corrélation non « artificielle »)\n• Hirschi & Selvin 1975\n• Prouver la non-causalité : réfuter 1 condition suffit",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-057",
+     "q": "Faux critère de non-causalité n° 1 ?",
+     "a": "• Invoquer une variable tierce sans preuve\n• Ex. « pas les armes, la société violente »\n• Variables tierces = innombrables\n• → exiger la plausibilité (recherches à l'appui)",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-060",
+     "q": "Faux critère de non-causalité n° 2 ?",
+     "a": "• Insister sur l'imperfection de la corrélation\n• = traiter une hypothèse probabiliste comme déterministe\n• Ex. « certains alcooliques ne sont pas violents »\n• Cas isolés ≠ réfutation",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-065",
+     "q": "Recherche longitudinale vs transversale ?",
+     "a": "• Longitudinale (diachronique) : suit dans le temps → montre l'ordre causal\n• Transversale (synchronique) : un seul moment → ordre causal inconnu\n• Panel : mêmes personnes interrogées plusieurs fois",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-067",
+     "q": "Méthode expérimentale ?",
+     "a": "• Méthode par excellence pour la causalité\n• Randomisation\n• Groupe expérimental : reçoit le traitement\n• Groupe contrôle (témoin) : ne le reçoit pas\n• Écarte les variables tierces",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-071",
+     "q": "Erreurs de 1re / 2e espèce ?",
+     "a": "• 1re : croire une hypothèse corroborée à tort\n• 2e : croire une hypothèse réfutée à tort\n• La + fréquente en criminologie : 2e (Votey 1984)\n• Causes : petit échantillon, mauvais indicateurs…",
+     "tags": [
+      "1.2.3 interprétation"
+     ]
+    },
+    {
+     "id": "crimino-ch1-079",
+     "q": "Hypothèses non admissibles ?",
+     "a": "• Contradictoire : y ↑ et ↓ à la fois\n• Tautologique : y se retrouve dans la définition de x\n• Ex. sous-culture violente définie par la délinquance",
+     "tags": [
+      "1.3 grille de lecture"
+     ]
+    },
+    {
+     "id": "crimino-ch1-101",
+     "q": "Au-delà de la logique : 2 qualités d'une théorie scientifique ?",
+     "a": "• Documentée : tient compte des connaissances acquises (recherches antérieures)\n• Utile (Cusson 1984) : ne postule pas l'évident\n• Causes sur lesquelles on peut agir avec les moyens disponibles",
+     "tags": [
+      "1.2 hypothèses"
+     ],
+     "source": "p. 10"
+    },
+    {
+     "id": "crimino-ch1-102",
+     "q": "Observation directe : avantage et limite ?",
+     "a": "• Compter directement (ex. voitures mal garées) au lieu des amendes\n• Peu de problèmes de validité\n• Mais rares situations observables (vol à l'étalage, circulation)",
+     "tags": [
+      "1.2 méthodes"
+     ],
+     "source": "p. 14"
+    },
+    {
+     "id": "crimino-ch1-103",
+     "q": "Entretiens non directifs, semi-directifs, directifs ?",
+     "a": "• Non directif : sans guide ; semi-directif : guide ; directif : questionnaire standardisé\n• Non directifs : n'influencent pas, hypothèses intéressantes (analyse de contenu)\n• Risque : interlocuteurs choisis par le chercheur, qui retient ce qui lui plaît",
+     "tags": [
+      "1.2 méthodes"
+     ],
+     "source": "p. 14-15"
+    },
+    {
+     "id": "crimino-ch1-104",
+     "q": "Analyse de documents ?",
+     "a": "• Dossiers pénaux (nombreuses thèses)\n• Presse, débats parlementaires, correspondance des institutions\n• Utile quand l'administration n'établit pas de statistiques",
+     "tags": [
+      "1.2 méthodes"
+     ],
+     "source": "p. 15-16"
+    },
+    {
+     "id": "crimino-ch1-105",
+     "q": "Analyse multivariée ?",
+     "a": "• Plusieurs variables indépendantes x1…xn\n• Mesure la part de chacune dans y\n• Ex. régression multiple\n• + simple : tableaux croisés, différences de %",
+     "tags": [
+      "1.2 méthodes"
+     ],
+     "source": "p. 16"
+    },
+    {
+     "id": "crimino-ch1-106",
+     "q": "Régression logistique et odds ratio ?",
+     "a": "• Pour des variables non normales (ex. récidive)\n• Odds ratio = hausse du risque, autres facteurs contrôlés\n• 2,0 = risque doublé ; 0,5 = réduit de moitié ; 1 = aucun effet",
+     "tags": [
+      "1.2 méthodes"
+     ],
+     "source": "p. 22"
+    },
+    {
+     "id": "crimino-ch1-107",
+     "q": "Quand l'ordre causal est-il évident ?",
+     "a": "• Une variable ne peut pas être influencée par l'autre\n• Ex. sexe, âge → criminalité, peur du crime (pas l'inverse)\n• Sinon : recherche longitudinale (panel)",
+     "tags": [
+      "1.2.3 interprétation"
+     ],
+     "source": "p. 22"
+    },
+    {
+     "id": "crimino-ch1-108",
+     "q": "Comparaison avant / après une intervention : limite ?",
+     "a": "• Montre quelle variable a changé en premier\n• Mais : facteur temps (vieillissement), variables non contrôlées\n• Ex. traitement des toxicomanes vs baisse du prix de la drogue, + de contrôles",
+     "tags": [
+      "1.2.3 interprétation"
+     ],
+     "source": "p. 23"
+    },
+    {
+     "id": "crimino-ch1-109",
+     "q": "Séries chronologiques : comment écarter les variables tierces ?",
+     "a": "• Séries temporelles (problème d'autocorrélation)\n• Expérimentation naturelle : supprimer puis réintroduire la mesure (ceinture de sécurité, Suisse)\n• Répliquer dans d'autres contextes → validité externe",
+     "tags": [
+      "1.2.3 interprétation"
+     ],
+     "source": "p. 24"
+    },
+    {
+     "id": "crimino-ch1-110",
+     "q": "Revue de littérature : règles ?",
+     "a": "• Sélection équilibrée et systématique\n• Omettre délibérément des travaux = illégitime\n• Effet Matthieu (Merton 1968)\n• Revues systématiques : Sherman et al. 1997, Campbell Collaboration",
+     "tags": [
+      "1.3 grille de lecture"
+     ],
+     "source": "p. 28-29"
     }
-  ],
-  "decks": [
+   ]
+  },
+  {
+   "id": "crimino-vf-ch1",
+   "name": "Vrai ou faux – Chapitre 1",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch1",
+   "category": "Vrai ou faux",
+   "description": "30 affirmations type examen (15 vraies, 15 fausses). Verso : réponse, correction et page du livre.",
+   "cards": [
     {
-      "id": "crimino-ch1",
-      "name": "Chapitre 1 – Conceptions et méthodes",
-      "subject": "Criminologie",
-      "folder": "crimino-dossier-ch1",
-      "category": "Chapitre 1",
-      "description": "30 cartes en mots-clés : conceptions de la criminologie, hypothèses et théories, méthodes, interprétation des résultats.",
-      "cards": [
-        {
-          "id": "crimino-ch1-003",
-          "q": "Qui a nommé la criminologie ?",
-          "a": "Raffaele Garofalo\n1885 — ouvrage « Criminologia »",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-004",
-          "q": "Définition de la criminologie ?",
-          "a": "• Science sociale\n• Objet : comportement antisocial + réaction sociale\n• = crimes (selon la société et l'époque), auteurs, victimes, réaction de la société\n• Méthode : hypothèses → testées par les données empiriques",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-006",
-          "q": "Politique criminelle ?",
-          "a": "• Stratégies contre la criminalité et les excès du contrôle social\n• Doit reposer sur la recherche empirique, pas le sens commun\n• Moyens : droit pénal, exécution des peines, procédure pénale",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-007",
-          "q": "Droit pénal ↔ criminologie ?",
-          "a": "• Complémentaires, pas concurrents\n• Droit pénal : ce qui est juridiquement possible\n• Criminologie : est-ce efficace ? (ex. récidive)\n• → teste les théories implicites du droit pénal",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-010",
-          "q": "Criminalité après 1945 ?",
-          "a": "• Hausse : vols + violences\n• Tous les pays industrialisés\n• Jusqu'au milieu des années 1990\n• Paradoxe : malgré de meilleures conditions socio-économiques\n• Pas une « panique morale » (Cohen 1972) : hausse réelle",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-011",
-          "q": "Explication de cette hausse ?",
-          "a": "• + objets de valeur petits → faciles à voler\n• Styles de vie : + activités hors du domicile → + victimes\n• + logements sans surveillance → + cambriolages\n• Puis : nouvelles technologies",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-012",
-          "q": "Culture du contrôle ?",
-          "a": "• Garland 2001\n• Sociétés riches habituées à la délinquance\n• + prévention, sécurité privée, protection personnelle\n• Appel à la criminologie pour comprendre",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-018",
-          "q": "Pourquoi une criminologie « science sociale » ?",
-          "a": "• À cause des questions posées par la pratique et la société\n• But : évaluer la politique criminelle (policy making)\n• Proche de la sociologie du droit\n• Pas un choix arbitraire",
-          "tags": [
-            "1.1 conceptions"
-          ]
-        },
-        {
-          "id": "crimino-ch1-021",
-          "q": "Hypothèse ?",
-          "a": "• Proposition : si x1…xn → résultat y\n• Déterministe : y se produit\n• Probabiliste : y a + de chances\n• Criminologie = probabiliste",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-024",
-          "q": "Popper : comment progresse la connaissance ?",
-          "a": "• Par la réfutation (falsification)\n• Impossible de prouver qu'une théorie est vraie\n• Théories = provisoires\n• On sait seulement ce qui est faux\n• Ex. l'avalanche de Sumvitg (1984)",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-027",
-          "q": "2 conditions d'une théorie (Popper) ?",
-          "a": "1. Préciser les variables\n – x = cause (indépendante)\n – y = résultat (dépendante)\n2. Être falsifiable\n – ni contradictoire\n – ni tautologique",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-030",
-          "q": "Théorie déterministe ?",
-          "a": "• Rapport fixe : x → toujours y\n• Ex. l'eau bout à 100 °C\n• 1 seul cas contraire = réfutée\n• Sciences naturelles",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-031",
-          "q": "Théorie probabiliste ?",
-          "a": "• Tendance : x ↑ → y ↑ (ou ↓)\n• = corrélation\n• Sciences sociales (variabilité humaine)\n• Ex. délits ↔ contacts avec la police (Aebi 2006)",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-033",
-          "q": "Quand une hypothèse probabiliste est-elle réfutée ?",
-          "a": "• PAS par quelques cas contraires\n• Si la tendance statistique n'apparaît pas\n• Seulement par une recherche systématique + tests statistiques\n• Pas par l'expérience quotidienne",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-035",
-          "q": "Théorie / hypothèse / modèle ?",
-          "a": "• Théorie : ensemble cohérent d'hypothèses générales\n• Hypothèse : proposition précise, testable\n• Modèle : hypothèses combinées pour expliquer un événement précis (ex. un accident)",
-          "tags": [
-            "1.2 hypothèses"
-          ]
-        },
-        {
-          "id": "crimino-ch1-036",
-          "q": "Étapes d'une recherche ?",
-          "a": "1. Question de recherche précise\n2. Hypothèses « si…, alors… »\n3. Test : sondages, entretiens, observation, expérimentation, statistiques",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-038",
-          "q": "Opérationnaliser ?",
-          "a": "• Rendre une variable mesurable\n• = lui donner un indicateur observable\n• Ex. nombre d'amendes → stationnement illicite",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-039",
-          "q": "Fiabilité vs validité ?",
-          "a": "• Fiabilité : mesure exacte et complète ?\n• Validité : mesure la bonne chose ?\n• Ex. − d'amendes = − d'infractions… ou − de contrôles ?",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-042",
-          "q": "Observation participante ?",
-          "a": "• Rôle accepté dans un groupe\n• Ex. prisons (Sykes), cliniques (Goffman)\n+ Milieux difficiles d'accès\n+ Trouver des hypothèses\n− Dilemme éthique : se dévoiler ?\n− Interprétation ambiguë",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-044",
-          "q": "Sondage par interview ?",
-          "a": "• Questions fermées, entretien directif\n• Très standardisé\n• Échantillon aléatoire : chacun a la même chance d'être choisi\n• → représentatif, indépendant du chercheur",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-047",
-          "q": "Coefficient de corrélation ?",
-          "a": "• 0 = aucun lien\n• 1 ou −1 = lien parfait\n• Positive : x ↑ → y ↑\n• Négative : x ↑ → y ↓",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-051",
-          "q": "« Significatif » ?",
-          "a": "• Généralisable à toute la population\n• p ≤ .05 : risque d'erreur ≤ 5 % (norme en sciences sociales)\n• p ≤ .01 : risque ≤ 1 %\n• ⚠️ Significatif ≠ important",
-          "tags": [
-            "1.2 méthodes"
-          ]
-        },
-        {
-          "id": "crimino-ch1-053",
-          "q": "Corrélation = causalité ?",
-          "a": "• NON\n• Causalité inversée possible\n• Variable tierce possible\n• Ex. délits ↔ contacts avec la police",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-055",
-          "q": "3 conditions de la causalité ?",
-          "a": "1. Corrélation x–y\n2. x avant y dans le temps\n3. Pas de variable tierce (corrélation non « artificielle »)\n• Hirschi & Selvin 1975\n• Prouver la non-causalité : réfuter 1 condition suffit",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-057",
-          "q": "Faux critère de non-causalité n° 1 ?",
-          "a": "• Invoquer une variable tierce sans preuve\n• Ex. « pas les armes, la société violente »\n• Variables tierces = innombrables\n• → exiger la plausibilité (recherches à l'appui)",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-060",
-          "q": "Faux critère de non-causalité n° 2 ?",
-          "a": "• Insister sur l'imperfection de la corrélation\n• = traiter une hypothèse probabiliste comme déterministe\n• Ex. « certains alcooliques ne sont pas violents »\n• Cas isolés ≠ réfutation",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-065",
-          "q": "Recherche longitudinale vs transversale ?",
-          "a": "• Longitudinale (diachronique) : suit dans le temps → montre l'ordre causal\n• Transversale (synchronique) : un seul moment → ordre causal inconnu\n• Panel : mêmes personnes interrogées plusieurs fois",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-067",
-          "q": "Méthode expérimentale ?",
-          "a": "• Méthode par excellence pour la causalité\n• Randomisation\n• Groupe expérimental : reçoit le traitement\n• Groupe contrôle (témoin) : ne le reçoit pas\n• Écarte les variables tierces",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-071",
-          "q": "Erreurs de 1re / 2e espèce ?",
-          "a": "• 1re : croire une hypothèse corroborée à tort\n• 2e : croire une hypothèse réfutée à tort\n• La + fréquente en criminologie : 2e (Votey 1984)\n• Causes : petit échantillon, mauvais indicateurs…",
-          "tags": [
-            "1.2.3 interprétation"
-          ]
-        },
-        {
-          "id": "crimino-ch1-079",
-          "q": "Hypothèses non admissibles ?",
-          "a": "• Contradictoire : y ↑ et ↓ à la fois\n• Tautologique : y se retrouve dans la définition de x\n• Ex. sous-culture violente définie par la délinquance",
-          "tags": [
-            "1.3 grille de lecture"
-          ]
-        }
-      ]
+     "id": "crimino-vf-ch1-13",
+     "q": "Vrai ou faux ?\n\nEn sciences sociales, un résultat est généralement considéré comme significatif si le risque d'erreur est inférieur ou égal à 5 %.",
+     "a": "✅ VRAI\n• p ≤ .05",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 17"
     },
     {
-      "id": "crimino-ch2",
-      "name": "Chapitre 2 – Indicateurs de la criminalité",
-      "subject": "Criminologie",
-      "folder": "crimino-dossier-ch2",
-      "category": "Chapitre 2",
-      "description": "30 cartes en mots-clés : fiabilité et validité, statistiques judiciaires, pénitentiaires et policières, sondages, dénominateur.",
-      "cards": [
-        {
-          "id": "crimino-ch2-001",
-          "q": "Pourquoi utiliser des indicateurs de la criminalité ?",
-          "a": "• Variable dépendante = souvent la délinquance\n• Pas observable directement\n• → opérationnalisation par des indicateurs : plaintes, condamnations, détenus, sondages\n• Suppose une covariance entre la variable et l'indicateur",
-          "tags": [
-            "2.1 indicateurs"
-          ]
-        },
-        {
-          "id": "crimino-ch2-002",
-          "q": "Indicateur fiable ?",
-          "a": "• Mesure intersubjective et reproductible\n• Mesures répétées → même résultat\n• Indépendant de la personne qui mesure\n• Ex. mètre, thermomètre ✓ / main dans l'eau ✗",
-          "tags": [
-            "2.1 indicateurs"
-          ]
-        },
-        {
-          "id": "crimino-ch2-003",
-          "q": "Indicateur valide ?",
-          "a": "• Mesure bien ce qu'il doit mesurer\n• Condition nécessaire (pas suffisante) : être fiable\n• Valide → forcément fiable\n• Fiable → pas forcément valide",
-          "tags": [
-            "2.1 indicateurs"
-          ]
-        },
-        {
-          "id": "crimino-ch2-004",
-          "q": "Pourquoi la validité est-elle compliquée ?",
-          "a": "• Aucun indicateur parfaitement valide ni totalement invalide\n• Ex. infractions ↔ condamnations : corrélées, mais loin d'être parfaitement\n• Dépend aussi de : reportabilité, police, parquet (légalité / opportunité des poursuites), tribunaux",
-          "tags": [
-            "2.1 indicateurs"
-          ]
-        },
-        {
-          "id": "crimino-ch2-005",
-          "q": "Validité interne / externe / différentielle ?",
-          "a": "• Interne : x a vraiment un effet sur y (pas de causalité inverse ni de variable tierce)\n• Externe : résultats valables ailleurs = généralisabilité\n• Différentielle : validité qui varie selon les groupes (ex. ethnie, âge)",
-          "tags": [
-            "2.1 indicateurs"
-          ]
-        },
-        {
-          "id": "crimino-ch2-006",
-          "q": "Validité de contenu / pragmatique / de construction ?",
-          "a": "• Contenu : couvre bien les comportements visés (apparente, logique)\n• Pragmatique : état présent (concourante) ou futur (prédictive)\n• Construction : résultats ↔ théorie ; théorie non corroborée → théorie fausse ou indicateurs inadéquats ?",
-          "tags": [
-            "2.1 indicateurs"
-          ]
-        },
-        {
-          "id": "crimino-ch2-007",
-          "q": "Que comptent vraiment les statistiques de la criminalité ?",
-          "a": "• Pas le crime, mais des réactions : plainte, suspect identifié, condamnation, incarcération\n• Réaction sociale = passoire\n• Suisse 2018 : 62 % des affaires sans suspect identifié\n• 2012 : 2,1 % des affaires des procureurs → tribunal",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-008",
-          "q": "Statistiques judiciaires ?",
-          "a": "• Comptent les condamnations (dernière phase de la procédure)\n• Unité de compte : la condamnation\n• Condamné 2× dans l'année = compté 2×\n• Suisse : depuis 1946 (OFS)\n• Fiables (même Code pénal pour tous) mais peu valides",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-009",
-          "q": "Pourquoi les statistiques judiciaires sont-elles peu valides ?",
-          "a": "• Stade avancé de la procédure : + c'est loin du début, − c'est valide (Sellin 1931)\n• Comptent les condamnés, pas les délits\n• = compter les pommiers au lieu des pommes (prévalence ≠ incidence)",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-010",
-          "q": "Atout des statistiques judiciaires ?",
-          "a": "• Seules données pour l'évolution à très long terme (Suède dès 1750, Angleterre dès 1805)\n• Informent sur la politique criminelle (sévérité des sanctions)\n• Suisse : frontières stables → longues séries possibles",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-011",
-          "q": "Statistiques pénitentiaires : quels indicateurs ?",
-          "a": "• Stock : détenus à un jour donné\n• Flux d'entrées / de sorties sur l'année\n• Suisse : abandonnée en 1942, reprise dans les années 1980\n• SPACE (Europe) : chaque État compte différemment",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-012",
-          "q": "Statistique policière : 4 règles de comptage qui varient ?",
-          "a": "1. Moment : à la plainte (input) ou fin d'enquête (output)\n2. Infractions multiples : la principale ou toutes\n3. Série d'infractions : 1 ou plusieurs affaires\n4. Plusieurs auteurs : 1 ou plusieurs infractions",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-013",
-          "q": "Statistiques de police et comparaisons internationales ?",
-          "a": "• Peu utiles : règles de comptage différentes\n• Pays « input » → taux + élevés (Aebi)\n• Ex. Angleterre : 145× + de cambriolages que la Macédoine ; sondages : 3×\n• Mieux pour un même pays dans le temps",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-014",
-          "q": "Influence politique sur les statistiques policières ?",
-          "a": "• La police peut « dramatiser » ou « dédramatiser »\n• Buts : budgets, prouver une amélioration\n• Ex. Washington D.C. (Nixon), COMPSTAT New York (1994)\n• Pays de l'Est : manipulation courante",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-015",
-          "q": "Fiabilité et validité de la statistique policière ?",
-          "a": "• Fiabilité : dépend de la façon dont les policiers classent les incidents (ex. Tucson)\n• Validité : douteuse tant qu'on ignore\n – pourquoi les victimes dénoncent\n – l'ampleur du chiffre noir",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-016",
-          "q": "Chiffre noir ?",
-          "a": "• Infractions inconnues de la police\n• 2 causes :\n – pratiques d'enregistrement (recording by the police)\n – dépendance aux dénonciations (reporting to the police)\n• Estimé par les sondages",
-          "tags": [
-            "2.2 statistiques"
-          ]
-        },
-        {
-          "id": "crimino-ch2-017",
-          "q": "Les 2 types de sondages et leurs atouts ?",
-          "a": "• Délinquance autoreportée : délits commis\n• Victimisation : délits subis\n+ Mesurent le chiffre noir\n+ Profil des auteurs et victimes plus complet\n+ Comparaisons internationales (questionnaire commun)",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-018",
-          "q": "Origines des sondages de délinquance autoreportée ?",
-          "a": "• Short & Nye (1957) : élèves, liste d'actes commis\n• Échelle de Guttman (gravité)\n• Constat : presque tous commettent des infractions → criminalité « normale » (Durkheim)\n• Mais surtout des actes banals",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-019",
-          "q": "Limites des sondages de délinquance autoreportée ?",
-          "a": "• Surtout des ados, à l'école\n• Adultes : réponses peu valides + faible participation\n• Ratent les âges où la criminalité grave culmine\n• Les + délinquants coopèrent moins\n• Actes graves rares → très grands échantillons",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-020",
-          "q": "Prévalence vs incidence ?",
-          "a": "• Prévalence : % de personnes concernées\n• Incidence : nombre de délits\n• Incidence − fiable (mémoire)\n• Ex. 6 % des garçons → ~50 % des délits (Wolfgang 1972)",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-021",
-          "q": "Sondages de délinquance ↔ statistiques : quand concordent-ils ?",
-          "a": "• Sans les actes banals\n• Pour les auteurs de délits nombreux et variés\n• Mieux pour la prévalence que l'incidence\n• → « nouvelle » vs « ancienne » criminologie = problème de méthode",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-022",
-          "q": "Utilité des sondages de délinquance autoreportée ?",
-          "a": "• Délinquance en continu (« gris ») vs stats (noir/blanc)\n• Évaluer des programmes, indépendamment de la police\n• Biographie des jeunes délinquants et « sans histoire »\n• ISRD : 1992 (13 pays), ISRD-2 2005–06 (31), ISRD-3 2013",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-023",
-          "q": "Sondage de victimisation : définition et origines ?",
-          "a": "• Mesure : nb de victimes, nature des infractions subies, conséquences (souvent 12 mois)\n• USA : Président Johnson → National Crime Survey annuel dès 1973\n• Europe : pays scandinaves, années 1970\n• Mesure indirecte du chiffre noir",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-024",
-          "q": "Méthodes d'interview des sondages de victimisation ?",
-          "a": "• Face à face : explications, mais coûteux (4 à 5×) et − anonyme\n• Postal (PAPI) : bon taux, pas d'explications\n• Téléphone (CATI) : questions filtrées ; mobiles → taux ↓\n• CAPI : ordinateur en face à face\n• Internet (CAWI) : taux décevants",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-025",
-          "q": "Télescopage ?",
-          "a": "• Signaler des incidents d'avant la période de référence\n• USA : > 30 % hors période → surestimation\n• Solutions :\n – bounding (panel NCVS)\n – demander sur 5 ans, puis situer dans les 12 derniers mois",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-026",
-          "q": "Reportabilité : qu'est-ce qui pousse à dénoncer ?",
-          "a": "• N° 1 : gravité des conséquences\n• Avantages : assurance (vols > 500 CHF : 79 % dénoncés ; < 100 CHF : 21 %)\n• Inconvénients : honte, auteur connu\n• Image de la police\n• Taux stables dans le temps",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-027",
-          "q": "Que montrent les sondages de victimisation sur les statistiques policières ?",
-          "a": "• En général, sondages et stats de police coïncident\n• Stats de police valides pour les suspects de délits graves\n• Stats de police → analyses dans le temps\n• Sondages → comparaisons internationales (ICVS, 78 pays)",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-028",
-          "q": "Critiques des sondages de victimisation et « social harm » ?",
-          "a": "• Ne mesurent pas tous les crimes (sans victime, économiques)\n• Mesurent le sentiment d'avoir été victime\n• Wilkins : cette subjectivité = social harm, le préjudice tel qu'il est ressenti\n• → montrent la réalité sociale du crime vécue",
-          "tags": [
-            "2.3 sondages"
-          ]
-        },
-        {
-          "id": "crimino-ch2-029",
-          "q": "Validité du dénominateur ?",
-          "a": "• Taux = infractions (numérateur) / population (dénominateur)\n• Problème : « risque naturel » ≠ nb d'habitants\n• Ex. vols de voitures pour 1000 voitures\n• Vol à l'étalage : + de femmes car + présentes en magasin",
-          "tags": [
-            "2.4 dénominateur"
-          ]
-        },
-        {
-          "id": "crimino-ch2-030",
-          "q": "Message du résumé du chapitre 2 ?",
-          "a": "• Tous les indicateurs ont des défauts (fiabilité, validité)\n• Pas propre à la criminologie (PIB, chômage…)\n• Ni acceptation naïve, ni critique destructive\n• Sans indicateurs → impossible de tester des hypothèses (Popper)",
-          "tags": [
-            "2.4 dénominateur"
-          ]
-        }
-      ]
+     "id": "crimino-vf-ch1-25",
+     "q": "Vrai ou faux ?\n\nUne comparaison avant/après une intervention permet d'exclure l'influence de facteurs non contrôlés.",
+     "a": "❌ FAUX\n• Facteur temps, prix de la drogue, contrôles…\n• Seule l'expérimentation lève l'incertitude",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 23"
     },
     {
-      "id": "crimino-ch3",
-      "name": "Chapitre 3 – Le crime selon les sociétés",
-      "subject": "Criminologie",
-      "folder": "crimino-dossier-ch3",
-      "category": "Chapitre 3",
-      "description": "30 cartes en mots-clés : évolution de la criminalité dans le temps, répartition spatiale, conditions économiques, économie parallèle, corruption, criminalité organisée.",
-      "cards": [
-        {
-          "id": "crimino-ch3-001",
-          "q": "Méthode comparative vs historico-comparative ?",
-          "a": "• Comparative : sociétés différentes (transversal)\n• Historico-comparative : même société à différentes époques (longitudinal)\n• Peu de sociétés → fausse généralisation\n• Idéal : combiner les deux",
-          "tags": [
-            "3.1 introduction"
-          ]
-        },
-        {
-          "id": "crimino-ch3-002",
-          "q": "Anomie selon Durkheim ?",
-          "a": "• Anomie = absence de normes (a-nomos)\n• Traditionnelle : solidarité mécanique\n• Moderne : solidarité organique\n• Modernisation → désirs > biens disponibles → anomie → + crime\n• Crise économique : désirs s'adaptent avec retard",
-          "tags": [
-            "3.1 introduction"
-          ]
-        },
-        {
-          "id": "crimino-ch3-003",
-          "q": "Gurr (1830–1970) : criminalité ou réaction sociale ?",
-          "a": "• Londres, Stockholm, Sydney : forte baisse 1830–1930, puis hausse\n• Gurr → vraie évolution de la criminalité :\n1. Baisse alors que la police ↑\n2. Hausse sans police + efficace\n3. Parallélisme → causes communes (fin de la misère)",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-004",
-          "q": "Évolution en Suisse et théorie de l'anomie ?",
-          "a": "• Genève, Vaud, Zurich : baisse 1853–1900, jusqu'aux années 1960\n• Hausse + tardive (fin des années 1960)\n• Anomie de Durkheim non confirmée\n• Modernisation + urbanisation → baisse, pas hausse",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-005",
-          "q": "Homicides d'enfants : évolution et cause ?",
-          "a": "• Forte baisse, surtout les infanticides (< 1 an)\n• Suisse : liés à l'illégitimité de la naissance\n• Baisse → contraception + avortement\n• France : 15 % des homicides (1820) → ~2 % aujourd'hui",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-006",
-          "q": "Pourquoi les homicides d'hommes ont-ils baissé ?",
-          "a": "• − bagarres : − alcool (Suède : eaux-de-vie)\n• Réprobation sociale de la violence\n• Duels disparus, honneur − important\n• Progrès de la médecine\n• Agressions ↓ aussi → baisse réelle de la violence",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-007",
-          "q": "Lésions corporelles vs homicides depuis 1990 ?",
-          "a": "• Corrélation affaiblie (Europe occidentale)\n• Lésions ↑ jusqu'au milieu des années 2000\n• Homicides stables ou ↓\n• → + de chances de survie (urgences, portables, hélicoptères)",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-008",
-          "q": "Homicides et suicides : quel lien ?",
-          "a": "• Baisse comparable des deux\n• ✗ Morselli & Ferri : corrélation négative\n• ✓ Tarde : violence contre soi et contre autrui vont ensemble\n• Personnes violentes → + de tentatives de suicide",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-009",
-          "q": "Baisse séculaire et processus de civilisation ?",
-          "a": "• Homicides ↓ de 1850 à 2000 ; très élevés avant 1500\n• Moyen Âge : honneur, vengeance privée, pas d'État protecteur\n• Baisse ↔ police + « peur du gendarme »\n• Elias : processus de civilisation\n• Ne pas idéaliser le passé",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-010",
-          "q": "Les femmes et le processus de civilisation ?",
-          "a": "• Homicides de femmes : pas de baisse\n• Les femmes n'ont pas profité du processus de civilisation\n• Baisse depuis 1990 : accès + difficile aux armes à feu ?\n• Homicide ≠ catégorie homogène",
-          "tags": [
-            "3.2 évolution long terme"
-          ]
-        },
-        {
-          "id": "crimino-ch3-011",
-          "q": "Tendances récentes en Europe occidentale ?",
-          "a": "• Début 1990 : hausse générale (police + condamnés)\n• Stupéfiants : hausse continue\n• Violence non létale : ↑ jusqu'au milieu des années 2000\n• Biens + homicides : ↓ dès le milieu des années 1990\n• USA : « crime drop » dès 1990",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-012",
-          "q": "Que montrent les sondages ICVS (1988–2004/5) ?",
-          "a": "• Lésions : prévalence +85 %, incidence +70 %\n• Vols avec violence : prévalence +68 %\n• Cambriolages : ↓ dès le milieu des années 1990\n• Dénonciation stable (34–37 %) → hausse réelle, pas + de plaintes",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-013",
-          "q": "Cybercriminalité ?",
-          "a": "• Online : impossible sans Internet (hacking, virus)\n• Hybride : online ou offline (harcèlement)\n• Offline : traditionnelle\n• CSEW : 14 % des fraudes dénoncées ; délits +1/3\n• ~ moitié de la délinquance = online",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-014",
-          "q": "Explications du crime drop aux USA ? Limite ?",
-          "a": "• − jeunes hommes (− naissances après 1970)\n• Avortement légalisé (Donohue & Levitt)\n• + incarcération, + policiers\n• Fin de l'épidémie de crack\n• ✗ N'expliquent pas les tendances inverses en Europe",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-015",
-          "q": "Approche situationnelle (Aebi & Linde) ?",
-          "a": "• Seule explication convaincante depuis 1960\n• Style de vie (Hindelang 1978) + activités routinières (Cohen & Felson 1979)\n• Prédicteur n° 1 : temps dans l'espace public la nuit\n• PIB, % de jeunes, chômage : pas corrélés",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-016",
-          "q": "Années 1960 : pourquoi un tournant ?",
-          "a": "• Nouveau style de vie (≠ « dé-civilisation » de Pinker)\n• Révoltes étudiantes, rock, bandes (mods, rockers)\n• Pilule → femmes au travail\n• Styles de vie H/F + proches → victimisation parallèle\n• → + de violence et d'homicides",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-017",
-          "q": "Années 1990 : pourquoi un tournant ?",
-          "a": "• Espaces mi-publics surveillés (centres commerciaux, discothèques)\n• Internet, smartphones → + de temps à la maison\n• → homicides ↓\n• Biens : pic à l'ouverture des frontières, puis ↓ grâce à la sécurité",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-018",
-          "q": "Victimes d'homicide en Europe occidentale ?",
-          "a": "• Agressions : jeunes hommes < 30 ans\n• Homicides : H et F de 30 à 44 ans\n• 2 hommes pour 1 femme\n• Taux parmi les + bas du monde\n• Femmes tuées par un partenaire : 1/3 à 1/2 des victimes",
-          "tags": [
-            "3.2.2 évolution récente"
-          ]
-        },
-        {
-          "id": "crimino-ch3-019",
-          "q": "Comparaisons internationales : difficultés et solutions ?",
-          "a": "• Définitions et procédures différentes\n• Interpol (1953–2006) : abandonnée\n• OMS (causes de décès) : + fiable, mais homicides seulement\n• Sondages standardisés (ICVS, 1989)\n• → tester des théories sur les sociétés",
-          "tags": [
-            "3.3 répartition spatiale"
-          ]
-        },
-        {
-          "id": "crimino-ch3-020",
-          "q": "Répartition géographique des homicides ?",
-          "a": "• Élevés : Amérique latine, USA, Russie, Afrique\n• Bas : Europe occidentale\n• Russie / ex-bloc soviétique : ↑ dès 1989 → armes à feu + alcools forts\n• Amérique latine : « culture » = aveu d'incompréhension",
-          "tags": [
-            "3.3 répartition spatiale"
-          ]
-        },
-        {
-          "id": "crimino-ch3-021",
-          "q": "Répartition des vols et de la violence ?",
-          "a": "• Vols : disponibilité des biens (vols de voitures ↔ nb de voitures)\n• Violence : pays pauvres, jeunes hommes au chômage\n• Commerces : 13–47 % cambriolés/an vs 1–3 % des ménages\n• Asie : taux bas (conséquences pour la famille)",
-          "tags": [
-            "3.3 répartition spatiale"
-          ]
-        },
-        {
-          "id": "crimino-ch3-022",
-          "q": "Ville et criminalité ?",
-          "a": "• Pas le nb d'habitants, mais la position de centre\n• Carrefour : commerce, culture, nuit, prostitution\n• Structure des occasions > anonymat (contre Durkheim)\n• Suisse : urbanisation décentralisée → − crime\n• Ville = théâtre, pas cause du crime",
-          "tags": [
-            "3.3 répartition spatiale"
-          ]
-        },
-        {
-          "id": "crimino-ch3-023",
-          "q": "Écart ville / campagne et entre quartiers ?",
-          "a": "• Dénominateur : population flottante → taux urbains surestimés\n• Zurich : police 3,5 : 1 ; sondages 3 : 2\n• Quartiers « chauds » : 2× + ; vs résidentiels : 1 pour 10\n• Surnombre d'auteurs potentiels\n• Mesures ciblées (drogue) → écarts ↓ dès 2001",
-          "tags": [
-            "3.3 répartition spatiale"
-          ]
-        },
-        {
-          "id": "crimino-ch3-024",
-          "q": "Banlieues françaises : 4 facteurs ?",
-          "a": "• Rupture de la continuité de l'espace public\n1. Homogénéité ethnique et religieuse\n2. Concentration extrême\n3. Culture de l'honneur du pays d'origine\n4. Exclusion du marché du travail",
-          "tags": [
-            "3.3 répartition spatiale"
-          ]
-        },
-        {
-          "id": "crimino-ch3-025",
-          "q": "Conditions économiques et vols ?",
-          "a": "• XIXe : prix des aliments ↔ vols\n• Lien estompé fin XIXe : − misère (croissance, politique sociale)\n• XXe : vols ↑ avec jeunes hommes (15–20 ans) + stock de biens\n• Aide aux familles → − traumatismes, meilleur milieu éducatif",
-          "tags": [
-            "3.4 transformations sociales"
-          ]
-        },
-        {
-          "id": "crimino-ch3-026",
-          "q": "Chômage et criminalité ?",
-          "a": "• Niveau individuel : effet du chômage sur le crime\n• Niveau collectif : corrélations rarement significatives\n• Pourquoi : chômeurs de longue durée, qui est touché, + de temps à la maison, indicateurs discutables\n• Pas de corrélation ≠ pas de lien",
-          "tags": [
-            "3.4 transformations sociales"
-          ]
-        },
-        {
-          "id": "crimino-ch3-027",
-          "q": "Inégalités sociales et criminalité ?",
-          "a": "• Mesure : coefficient de Gini\n• Piège : erreur écologique (collectif → individu)\n• Lien avec la violence dans certaines recherches\n• PISA : écoles qui négligent les faibles → + délinquance juvénile",
-          "tags": [
-            "3.4 transformations sociales"
-          ]
-        },
-        {
-          "id": "crimino-ch3-028",
-          "q": "Économie parallèle ?",
-          "a": "• = transferts monétaires non déclarés (travail au noir, fraude fiscale)\n• Estimée via les paiements en liquide\n• Suisse : faible (impôts modérés, chômage bas)\n• Élevée : pays méditerranéens, impôts élevés",
-          "tags": [
-            "3.4 transformations sociales"
-          ]
-        },
-        {
-          "id": "crimino-ch3-029",
-          "q": "Corruption ?",
-          "a": "• ICVS : Grèce 13,5 %, Mexique 13,3 %, Suisse 0,5 %\n• Corrélée à Transparency International (> 0,82)\n• Seuil de 5 % → pratiques acceptées\n• Suisse : réseaux de copains, trafic d'influence\n• Cause : administration qui ne sert pas le public",
-          "tags": [
-            "3.4 transformations sociales"
-          ]
-        },
-        {
-          "id": "crimino-ch3-030",
-          "q": "Criminalité « organisée » ?",
-          "a": "• Mondialisation → division du travail, réseaux d'acteurs\n• ≠ stéréotype des mafias italiennes\n• Gains modestes, sauf au sommet\n• Coopération : pas d'alternative légale, ascension rapide, avantages symboliques\n• Sommes « faramineuses » infondées",
-          "tags": [
-            "3.4 transformations sociales"
-          ]
-        }
-      ]
+     "id": "crimino-vf-ch1-15",
+     "q": "Vrai ou faux ?\n\nIl est plus facile de prouver la non-causalité que la causalité.",
+     "a": "✅ VRAI\n• Réfuter 1 des 3 conditions suffit\n• Prouver la causalité : corroborer les 3",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 19"
     },
     {
-      "id": "crimino-vf",
-      "name": "Vrai ou faux – Examen",
-      "subject": "Criminologie",
-      "category": "Vrai ou faux",
-      "description": "Affirmations type examen (moitié vraies, moitié fausses), chapitres 1 à 3. Verso : réponse + correction. La page du livre est indiquée sur la réponse.",
-      "cards": [
-        {
-          "id": "crimino-vf-ch1-13",
-          "q": "Vrai ou faux ?\n\nEn sciences sociales, un résultat est généralement considéré comme significatif si le risque d'erreur est inférieur ou égal à 5 %.",
-          "a": "✅ VRAI\n• p ≤ .05",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 17"
-        },
-        {
-          "id": "crimino-vf-ch3-06",
-          "q": "Vrai ou faux ?\n\nEn Suisse, les homicides de femmes ont fortement diminué au cours du XXe siècle.",
-          "a": "❌ FAUX\n• Restés constants\n• Les femmes n'ont pas profité du processus de civilisation",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 97"
-        },
-        {
-          "id": "crimino-vf-ch1-11",
-          "q": "Vrai ou faux ?\n\nDans un échantillon aléatoire, chaque membre de la population a la même chance d'être sélectionné.",
-          "a": "✅ VRAI\n• → représentatif, indépendant du choix du chercheur",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 15"
-        },
-        {
-          "id": "crimino-vf-ch3-01",
-          "q": "Vrai ou faux ?\n\nSelon Gurr, la baisse des condamnations à Londres, Stockholm et Sydney entre 1830 et 1930 reflète plutôt une évolution réelle de la criminalité.",
-          "a": "✅ VRAI\n• Et non la réaction sociale (3 arguments)",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 92-93"
-        },
-        {
-          "id": "crimino-vf-ch3-11",
-          "q": "Vrai ou faux ?\n\nSelon Caneppele & Aebi, environ la moitié de la délinquance contemporaine (hors infractions routières) aurait lieu online.",
-          "a": "✅ VRAI\n• Délinquance online, hybride, offline",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 109"
-        },
-        {
-          "id": "crimino-vf-ch3-14",
-          "q": "Vrai ou faux ?\n\nAebi & Linde montrent que le PIB et le taux de chômage sont fortement corrélés avec l'évolution des homicides entre 1960 et 2010.",
-          "a": "❌ FAUX\n• PIB, % de jeunes, chômage : PAS corrélés",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 111"
-        },
-        {
-          "id": "crimino-vf-ch2-11",
-          "q": "Vrai ou faux ?\n\nLe responsable de la police dispose d'une marge d'appréciation qui lui permet de « dramatiser » ou de « dédramatiser » les statistiques.",
-          "a": "✅ VRAI\n• → influence politique (budgets, prouver une amélioration)",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 49"
-        },
-        {
-          "id": "crimino-vf-ch1-17",
-          "q": "Vrai ou faux ?\n\nUne recherche transversale ne permet en principe pas de savoir laquelle de deux variables corrélées est la cause.",
-          "a": "✅ VRAI\n• Un seul moment de mesure\n• Il faut une recherche longitudinale",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 22-23"
-        },
-        {
-          "id": "crimino-vf-ch1-01",
-          "q": "Vrai ou faux ?\n\nSelon Popper, une théorie peut être prouvée vraie si elle est confirmée par un grand nombre d'expériences.",
-          "a": "❌ FAUX\n• On ne peut jamais prouver qu'une théorie est vraie\n• On sait seulement ce qui est faux (réfutation)",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 9"
-        },
-        {
-          "id": "crimino-vf-ch1-20",
-          "q": "Vrai ou faux ?\n\nDans une régression logistique, un odds ratio de 0,5 signifie que le risque double.",
-          "a": "❌ FAUX\n• 0,5 = risque réduit de moitié\n• 2,0 = risque double ; 1,0 = pas d'effet",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 22"
-        },
-        {
-          "id": "crimino-vf-ch2-05",
-          "q": "Vrai ou faux ?\n\nDans les statistiques judiciaires, une personne condamnée deux fois dans la même année figure deux fois.",
-          "a": "✅ VRAI\n• Unité de compte : la condamnation",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 40"
-        },
-        {
-          "id": "crimino-vf-ch1-12",
-          "q": "Vrai ou faux ?\n\nUn résultat « significatif » est forcément un résultat important.",
-          "a": "❌ FAUX\n• Significatif = généralisable avec un risque d'erreur limité (≤ 5 %)\n• ≠ important",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 17"
-        },
-        {
-          "id": "crimino-vf-ch1-09",
-          "q": "Vrai ou faux ?\n\nOpérationnaliser une variable signifie lui assigner un ou plusieurs indicateurs pour la rendre mesurable.",
-          "a": "✅ VRAI\n• Ex. nombre d'amendes → stationnement illicite",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 13"
-        },
-        {
-          "id": "crimino-vf-ch2-10",
-          "q": "Vrai ou faux ?\n\nLe chiffre noir s'explique notamment par la dépendance de la police aux dénonciations des victimes.",
-          "a": "✅ VRAI\n• 2 causes : recording by the police + reporting to the police",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 55"
-        },
-        {
-          "id": "crimino-vf-ch3-20",
-          "q": "Vrai ou faux ?\n\nLa traite d'êtres humains est le plus souvent le fait d'organisations criminelles hiérarchisées.",
-          "a": "❌ FAUX\n• Plus souvent des individus agissant ponctuellement, par opportunité",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 137"
-        },
-        {
-          "id": "crimino-vf-ch3-12",
-          "q": "Vrai ou faux ?\n\nLa fin de l'épidémie de crack explique de manière satisfaisante l'évolution récente de la délinquance en Europe.",
-          "a": "❌ FAUX\n• Explications états-uniennes ✗ en Europe\n• Le crack n'y a jamais été un problème significatif",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 110"
-        },
-        {
-          "id": "crimino-vf-ch2-02",
-          "q": "Vrai ou faux ?\n\nOn dit qu'un indicateur est valide lorsqu'il donne le même résultat lors de mesures répétées.",
-          "a": "❌ FAUX\n• C'est la définition de la FIABILITÉ\n• Valide = mesure bien ce qu'il doit mesurer",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 35"
-        },
-        {
-          "id": "crimino-vf-ch2-20",
-          "q": "Vrai ou faux ?\n\nPour les vols de voitures, le dénominateur le plus valide est le nombre d'habitants.",
-          "a": "❌ FAUX\n• Le nombre de voitures (risque « naturel »)\n• Ex. vols pour 1000 voitures immatriculées",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 84"
-        },
-        {
-          "id": "crimino-vf-ch2-03",
-          "q": "Vrai ou faux ?\n\nLa validité interne cherche à savoir si les résultats d'une recherche sont valables dans d'autres contextes.",
-          "a": "❌ FAUX\n• C'est la validité EXTERNE (généralisabilité)\n• Interne : x a vraiment un effet sur y",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 37"
-        },
-        {
-          "id": "crimino-vf-ch3-08",
-          "q": "Vrai ou faux ?\n\nDepuis les années 1990, lésions corporelles et homicides évoluent de manière parallèle en Europe occidentale.",
-          "a": "❌ FAUX\n• Lésions ↑ jusqu'au milieu des années 2000, homicides stables ou ↓\n• + de chances de survie",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 98"
-        },
-        {
-          "id": "crimino-vf-ch1-19",
-          "q": "Vrai ou faux ?\n\nEn criminologie, l'erreur de deuxième espèce est plus fréquente que l'erreur de première espèce.",
-          "a": "✅ VRAI\n• 2e espèce : croire une hypothèse réfutée à tort (Votey 1984)",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 25"
-        },
-        {
-          "id": "crimino-vf-ch2-12",
-          "q": "Vrai ou faux ?\n\nLes premiers sondages de délinquance autoreportée portaient surtout sur des délits graves.",
-          "a": "❌ FAUX\n• Surtout des actes banals et des comportements problématiques d'ados",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 57"
-        },
-        {
-          "id": "crimino-vf-ch2-09",
-          "q": "Vrai ou faux ?\n\nLes pays qui enregistrent les affaires à la fin de l'enquête policière (output) présentent en moyenne des taux de délinquance plus élevés.",
-          "a": "❌ FAUX\n• Ce sont les pays « input » (enregistrement à la plainte) qui ont des taux + élevés (Aebi)",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 47"
-        },
-        {
-          "id": "crimino-vf-ch3-03",
-          "q": "Vrai ou faux ?\n\nEn Suisse, la recrudescence des condamnations est intervenue plus tard que dans les métropoles étudiées par Gurr.",
-          "a": "✅ VRAI\n• Fin des années 1960 (et non avant 1939)",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 94"
-        },
-        {
-          "id": "crimino-vf-ch3-07",
-          "q": "Vrai ou faux ?\n\nLa diminution comparable des homicides et des suicides infirme l'hypothèse d'une corrélation négative entre les deux.",
-          "a": "✅ VRAI\n• ✗ Morselli & Ferri\n• ✓ Tarde",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 98"
-        },
-        {
-          "id": "crimino-vf-ch3-19",
-          "q": "Vrai ou faux ?\n\nLes études au niveau individuel montrent un effet du chômage sur le crime, contrairement à la plupart des études au niveau macro.",
-          "a": "✅ VRAI\n• Macro : corrélations rarement significatives et consistantes",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 129"
-        },
-        {
-          "id": "crimino-vf-ch3-17",
-          "q": "Vrai ou faux ?\n\nLes commerces subissent des taux de criminalité nettement plus élevés que les particuliers.",
-          "a": "✅ VRAI\n• Cambriolages : 13–47 %/an vs 1–3 % des ménages",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 119"
-        },
-        {
-          "id": "crimino-vf-ch3-10",
-          "q": "Vrai ou faux ?\n\nSelon l'ICVS, la hausse des lésions corporelles enregistrées par la police s'explique surtout par une forte hausse des dénonciations.",
-          "a": "❌ FAUX\n• Taux de dénonciation quasi stable (34–37 %)\n• → hausse réelle",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 107"
-        },
-        {
-          "id": "crimino-vf-ch1-18",
-          "q": "Vrai ou faux ?\n\nDans la méthode expérimentale, les participants choisissent eux-mêmes leur groupe (expérimental ou contrôle).",
-          "a": "❌ FAUX\n• Répartition par randomisation (tirage au hasard)",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 23"
-        },
-        {
-          "id": "crimino-vf-ch1-02",
-          "q": "Vrai ou faux ?\n\nUne théorie scientifique doit être falsifiable, c'est-à-dire pouvoir être réfutée par la recherche empirique.",
-          "a": "✅ VRAI\n• Condition logique de Popper\n• Ni contradictoire, ni tautologique",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 10"
-        },
-        {
-          "id": "crimino-vf-ch2-19",
-          "q": "Vrai ou faux ?\n\nDans la majorité des pays, les données des sondages de victimisation et des statistiques policières coïncident.",
-          "a": "✅ VRAI\n• Résultat jugé plutôt surprenant",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 79"
-        },
-        {
-          "id": "crimino-vf-ch2-14",
-          "q": "Vrai ou faux ?\n\nDans les sondages de délinquance autoreportée, les taux d'incidence sont plus fiables que les taux de prévalence.",
-          "a": "❌ FAUX\n• Prévalence + fiable (mémoire du nombre de délits difficile)",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 63"
-        },
-        {
-          "id": "crimino-vf-ch3-18",
-          "q": "Vrai ou faux ?\n\nL'exemple de Winterthur montre que l'anonymat urbain explique mieux la répartition de la criminalité que la structure des occasions.",
-          "a": "❌ FAUX\n• L'inverse : structure des occasions > anonymat (contre Durkheim)",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 123"
-        },
-        {
-          "id": "crimino-vf-ch2-17",
-          "q": "Vrai ou faux ?\n\nUn entretien face à face coûte environ quatre à cinq fois plus cher qu'un entretien téléphonique.",
-          "a": "✅ VRAI\n• → échantillon + petit à budget égal",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 67"
-        },
-        {
-          "id": "crimino-vf-ch1-15",
-          "q": "Vrai ou faux ?\n\nIl est plus facile de prouver la non-causalité que la causalité.",
-          "a": "✅ VRAI\n• Réfuter 1 des 3 conditions suffit\n• Prouver la causalité : corroborer les 3",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 19"
-        },
-        {
-          "id": "crimino-vf-ch1-08",
-          "q": "Vrai ou faux ?\n\nUn indicateur fiable est forcément valide.",
-          "a": "❌ FAUX\n• Valide → forcément fiable\n• Fiable → pas forcément valide",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 35"
-        },
-        {
-          "id": "crimino-vf-ch3-09",
-          "q": "Vrai ou faux ?\n\nNorbert Elias a postulé l'existence d'un processus de civilisation tendant à la diminution séculaire de la violence criminelle.",
-          "a": "✅ VRAI\n• + brutalité ↓ envers les condamnés",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 101"
-        },
-        {
-          "id": "crimino-vf-ch3-04",
-          "q": "Vrai ou faux ?\n\nSelon Durkheim, la société moderne se fonde sur la solidarité mécanique.",
-          "a": "❌ FAUX\n• Moderne : solidarité ORGANIQUE\n• Traditionnelle : mécanique",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 90"
-        },
-        {
-          "id": "crimino-vf-ch2-16",
-          "q": "Vrai ou faux ?\n\nLe télescopage conduit à une sous-estimation du nombre de victimisations.",
-          "a": "❌ FAUX\n• Surestimation : incidents d'avant la période de référence signalés",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 73"
-        },
-        {
-          "id": "crimino-vf-ch3-05",
-          "q": "Vrai ou faux ?\n\nLa forte baisse des infanticides s'explique sans doute par l'avènement de moyens contraceptifs et de l'avortement.",
-          "a": "✅ VRAI\n• En Suisse : liés à l'illégitimité de la naissance",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 101"
-        },
-        {
-          "id": "crimino-vf-ch1-16",
-          "q": "Vrai ou faux ?\n\nLe fait que certains maris alcooliques ne soient pas violents suffit à réfuter le lien entre alcool et violence conjugale.",
-          "a": "❌ FAUX\n• Faux critère : imperfection de la corrélation\n• Hypothèse probabiliste ≠ déterministe",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 21"
-        },
-        {
-          "id": "crimino-vf-ch3-15",
-          "q": "Vrai ou faux ?\n\nEn Europe occidentale, les femmes tuées par leur partenaire intime représentent entre un tiers et la moitié des victimes d'homicide.",
-          "a": "✅ VRAI\n• Car les homicides dans l'espace public (hommes) ont diminué",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 113"
-        },
-        {
-          "id": "crimino-vf-ch2-07",
-          "q": "Vrai ou faux ?\n\nLes statistiques judiciaires sont les seules données qui permettent d'analyser l'évolution de la criminalité sur le très long terme.",
-          "a": "✅ VRAI\n• Ex. Suède dès 1750, Angleterre dès 1805",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 42"
-        },
-        {
-          "id": "crimino-vf-ch2-08",
-          "q": "Vrai ou faux ?\n\nLe stock de détenus correspond au nombre de personnes entrées en prison au cours d'une année.",
-          "a": "❌ FAUX\n• Stock = détenus à un jour donné\n• Entrées sur l'année = flux d'entrées",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 44"
-        },
-        {
-          "id": "crimino-vf-ch1-06",
-          "q": "Vrai ou faux ?\n\nLes auteurs écartent les hypothèses issues du paradigme du conflit.",
-          "a": "❌ FAUX\n• Aucun paradigme écarté : libre arbitre, déterminisme, conflit\n• Seules les données tranchent",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 7"
-        },
-        {
-          "id": "crimino-vf-ch1-03",
-          "q": "Vrai ou faux ?\n\nLe terme « criminologie » a été popularisé par l'ouvrage de Garofalo paru en 1885.",
-          "a": "✅ VRAI\n• Garofalo, « Criminologia », 1885",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 1"
-        },
-        {
-          "id": "crimino-vf-ch1-14",
-          "q": "Vrai ou faux ?\n\nUn coefficient de corrélation de −1 indique l'absence de corrélation.",
-          "a": "❌ FAUX\n• −1 = corrélation négative parfaite\n• 0 = aucune corrélation",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 16"
-        },
-        {
-          "id": "crimino-vf-ch2-13",
-          "q": "Vrai ou faux ?\n\nLa plupart des sondages de délinquance autoreportée ne tiennent pas compte des classes d'âge où la criminalité grave atteint son apogée.",
-          "a": "✅ VRAI\n• Surtout des ados à l'école\n• Adultes : validité et participation faibles",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 58"
-        },
-        {
-          "id": "crimino-vf-ch3-16",
-          "q": "Vrai ou faux ?\n\nLes statistiques d'Interpol sont la source la plus fiable pour comparer la criminalité entre pays.",
-          "a": "❌ FAUX\n• Abandonnées (erreurs)\n• + fiable : OMS (causes de décès), homicides seulement",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 114-115"
-        },
-        {
-          "id": "crimino-vf-ch2-18",
-          "q": "Vrai ou faux ?\n\nLes victimes dénoncent plus facilement une infraction lorsque l'auteur est une personne qu'elles connaissent.",
-          "a": "❌ FAUX\n• Auteur connu → plainte = ultime recours\n• Facteur n° 1 : gravité des conséquences",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 77-78"
-        },
-        {
-          "id": "crimino-vf-ch2-04",
-          "q": "Vrai ou faux ?\n\nLes sondages de délinquance autoreportée n'ont pas le même degré de validité selon les groupes ethniques ou les classes d'âge.",
-          "a": "✅ VRAI\n• = problème de validité différentielle",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 37"
-        },
-        {
-          "id": "crimino-vf-ch1-07",
-          "q": "Vrai ou faux ?\n\nLa criminalité traditionnelle a augmenté après 1945 dans les pays industrialisés, malgré l'amélioration des conditions socio-économiques.",
-          "a": "✅ VRAI\n• Hausse jusqu'au milieu des années 1990\n• Hausse réelle, pas une simple « panique morale »",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 3"
-        },
-        {
-          "id": "crimino-vf-ch2-15",
-          "q": "Vrai ou faux ?\n\nLa concordance entre sondages et statistiques officielles est meilleure lorsqu'on écarte les actes banals.",
-          "a": "✅ VRAI\n• + quand on se concentre sur les auteurs de délits nombreux et variés",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 64"
-        },
-        {
-          "id": "crimino-vf-ch3-13",
-          "q": "Vrai ou faux ?\n\nSelon Aebi & Linde, l'approche situationnelle est la seule qui explique de manière convaincante l'évolution de la criminalité depuis 1960.",
-          "a": "✅ VRAI\n• Style de vie + activités routinières",
-          "tags": [
-            "vrai-faux 3",
-            "vrai"
-          ],
-          "source": "p. 111"
-        },
-        {
-          "id": "crimino-vf-ch1-05",
-          "q": "Vrai ou faux ?\n\nLes auteurs excluent les approches qui cherchent l'origine du crime uniquement au niveau clinique, psychiatrique ou médico-biologique.",
-          "a": "✅ VRAI\n• Elles se prêtent mal à des interventions (éthique, variables peu influençables)",
-          "tags": [
-            "vrai-faux 1",
-            "vrai"
-          ],
-          "source": "p. 7"
-        },
-        {
-          "id": "crimino-vf-ch1-04",
-          "q": "Vrai ou faux ?\n\nLes auteurs du livre considèrent la criminologie comme une science auxiliaire du droit pénal.",
-          "a": "❌ FAUX\n• Droit pénal et criminologie sont complémentaires\n• « Science auxiliaire » : critique des pénalistes des années 1970",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 3 et 5"
-        },
-        {
-          "id": "crimino-vf-ch3-02",
-          "q": "Vrai ou faux ?\n\nSelon Gurr, la baisse des condamnations au XIXe siècle s'explique par une diminution des effectifs de police.",
-          "a": "❌ FAUX\n• Les effectifs de police ont AUGMENTÉ\n• On aurait donc attendu une hausse",
-          "tags": [
-            "vrai-faux 3",
-            "faux"
-          ],
-          "source": "p. 92"
-        },
-        {
-          "id": "crimino-vf-ch2-06",
-          "q": "Vrai ou faux ?\n\nSelon Sellin, un indicateur est d'autant plus valide qu'il se réfère à une phase avancée de la procédure pénale.",
-          "a": "❌ FAUX\n• L'inverse : + c'est proche des phases initiales, + c'est valide",
-          "tags": [
-            "vrai-faux 2",
-            "faux"
-          ],
-          "source": "p. 42"
-        },
-        {
-          "id": "crimino-vf-ch1-10",
-          "q": "Vrai ou faux ?\n\nL'observation participante est surtout utile pour réfuter des hypothèses.",
-          "a": "❌ FAUX\n• Surtout utile pour TROUVER des hypothèses\n• Situations ambiguës, difficiles à interpréter",
-          "tags": [
-            "vrai-faux 1",
-            "faux"
-          ],
-          "source": "p. 14"
-        },
-        {
-          "id": "crimino-vf-ch2-01",
-          "q": "Vrai ou faux ?\n\nUn indicateur valide est forcément fiable.",
-          "a": "✅ VRAI\n• Fiabilité = condition nécessaire de la validité",
-          "tags": [
-            "vrai-faux 2",
-            "vrai"
-          ],
-          "source": "p. 35"
-        }
-      ]
+     "id": "crimino-vf-ch1-18",
+     "q": "Vrai ou faux ?\n\nDans la méthode expérimentale, les participants choisissent eux-mêmes leur groupe (expérimental ou contrôle).",
+     "a": "❌ FAUX\n• Répartition par randomisation (tirage au hasard)",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 23"
+    },
+    {
+     "id": "crimino-vf-ch1-27",
+     "q": "Vrai ou faux ?\n\nL'effet Matthieu décrit le fait que des chercheurs peu connus reçoivent une reconnaissance disproportionnée.",
+     "a": "❌ FAUX\n• L'inverse : les chercheurs éminents (Merton 1968)",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 29"
+    },
+    {
+     "id": "crimino-vf-ch1-26",
+     "q": "Vrai ou faux ?\n\nSupprimer une mesure puis la réintroduire pour voir si l'effet se répète constitue une expérimentation naturelle.",
+     "a": "✅ VRAI\n• Ex. ceinture de sécurité en Suisse",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 24"
+    },
+    {
+     "id": "crimino-vf-ch1-23",
+     "q": "Vrai ou faux ?\n\nUne corrélation est négative lorsque la variable dépendante augmente en même temps que la variable indépendante.",
+     "a": "❌ FAUX\n• Ça, c'est une corrélation POSITIVE\n• Négative : y ↑ quand x ↓",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 16"
+    },
+    {
+     "id": "crimino-vf-ch1-06",
+     "q": "Vrai ou faux ?\n\nLes auteurs écartent les hypothèses issues du paradigme du conflit.",
+     "a": "❌ FAUX\n• Aucun paradigme écarté : libre arbitre, déterminisme, conflit\n• Seules les données tranchent",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 7"
+    },
+    {
+     "id": "crimino-vf-ch1-16",
+     "q": "Vrai ou faux ?\n\nLe fait que certains maris alcooliques ne soient pas violents suffit à réfuter le lien entre alcool et violence conjugale.",
+     "a": "❌ FAUX\n• Faux critère : imperfection de la corrélation\n• Hypothèse probabiliste ≠ déterministe",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 21"
+    },
+    {
+     "id": "crimino-vf-ch1-17",
+     "q": "Vrai ou faux ?\n\nUne recherche transversale ne permet en principe pas de savoir laquelle de deux variables corrélées est la cause.",
+     "a": "✅ VRAI\n• Un seul moment de mesure\n• Il faut une recherche longitudinale",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 22-23"
+    },
+    {
+     "id": "crimino-vf-ch1-01",
+     "q": "Vrai ou faux ?\n\nSelon Popper, une théorie peut être prouvée vraie si elle est confirmée par un grand nombre d'expériences.",
+     "a": "❌ FAUX\n• On ne peut jamais prouver qu'une théorie est vraie\n• On sait seulement ce qui est faux (réfutation)",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 9"
+    },
+    {
+     "id": "crimino-vf-ch1-20",
+     "q": "Vrai ou faux ?\n\nDans une régression logistique, un odds ratio de 0,5 signifie que le risque double.",
+     "a": "❌ FAUX\n• 0,5 = risque réduit de moitié\n• 2,0 = risque double ; 1,0 = pas d'effet",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 22"
+    },
+    {
+     "id": "crimino-vf-ch1-24",
+     "q": "Vrai ou faux ?\n\nLe sexe et l'âge facilitent l'interprétation causale, car la criminalité ne peut pas les influencer.",
+     "a": "✅ VRAI\n• Ordre causal évident",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 22"
+    },
+    {
+     "id": "crimino-vf-ch1-30",
+     "q": "Vrai ou faux ?\n\nLes contacts avec la police augmentent avec le nombre de délits commis, sans qu'un délit en soit une condition nécessaire ou suffisante.",
+     "a": "✅ VRAI\n• Hypothèse probabiliste (Aebi 2006)",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 11"
+    },
+    {
+     "id": "crimino-vf-ch1-12",
+     "q": "Vrai ou faux ?\n\nUn résultat « significatif » est forcément un résultat important.",
+     "a": "❌ FAUX\n• Significatif = généralisable avec un risque d'erreur limité (≤ 5 %)\n• ≠ important",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 17"
+    },
+    {
+     "id": "crimino-vf-ch1-21",
+     "q": "Vrai ou faux ?\n\nL'observation directe d'un comportement (ex. compter les voitures mal garées) pose moins de problèmes de validité que le décompte des amendes.",
+     "a": "✅ VRAI\n• Mais peu de situations s'y prêtent",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 14"
+    },
+    {
+     "id": "crimino-vf-ch1-14",
+     "q": "Vrai ou faux ?\n\nUn coefficient de corrélation de −1 indique l'absence de corrélation.",
+     "a": "❌ FAUX\n• −1 = corrélation négative parfaite\n• 0 = aucune corrélation",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 16"
+    },
+    {
+     "id": "crimino-vf-ch1-02",
+     "q": "Vrai ou faux ?\n\nUne théorie scientifique doit être falsifiable, c'est-à-dire pouvoir être réfutée par la recherche empirique.",
+     "a": "✅ VRAI\n• Condition logique de Popper\n• Ni contradictoire, ni tautologique",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 10"
+    },
+    {
+     "id": "crimino-vf-ch1-19",
+     "q": "Vrai ou faux ?\n\nEn criminologie, l'erreur de deuxième espèce est plus fréquente que l'erreur de première espèce.",
+     "a": "✅ VRAI\n• 2e espèce : croire une hypothèse réfutée à tort (Votey 1984)",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 25"
+    },
+    {
+     "id": "crimino-vf-ch1-10",
+     "q": "Vrai ou faux ?\n\nL'observation participante est surtout utile pour réfuter des hypothèses.",
+     "a": "❌ FAUX\n• Surtout utile pour TROUVER des hypothèses\n• Situations ambiguës, difficiles à interpréter",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 14"
+    },
+    {
+     "id": "crimino-vf-ch1-29",
+     "q": "Vrai ou faux ?\n\nUne théorie déterministe n'est réfutée que si la tendance statistique attendue n'apparaît pas.",
+     "a": "❌ FAUX\n• Un seul cas contraire suffit\n• La règle citée vaut pour les théories PROBABILISTES",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 10"
+    },
+    {
+     "id": "crimino-vf-ch1-07",
+     "q": "Vrai ou faux ?\n\nLa criminalité traditionnelle a augmenté après 1945 dans les pays industrialisés, malgré l'amélioration des conditions socio-économiques.",
+     "a": "✅ VRAI\n• Hausse jusqu'au milieu des années 1990\n• Hausse réelle, pas une simple « panique morale »",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 3"
+    },
+    {
+     "id": "crimino-vf-ch1-22",
+     "q": "Vrai ou faux ?\n\nLes entretiens non directifs offrent le plus haut degré de standardisation.",
+     "a": "❌ FAUX\n• C'est le sondage par interview (questions fermées, entretien directif)",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 15"
+    },
+    {
+     "id": "crimino-vf-ch1-11",
+     "q": "Vrai ou faux ?\n\nDans un échantillon aléatoire, chaque membre de la population a la même chance d'être sélectionné.",
+     "a": "✅ VRAI\n• → représentatif, indépendant du choix du chercheur",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 15"
+    },
+    {
+     "id": "crimino-vf-ch1-03",
+     "q": "Vrai ou faux ?\n\nLe terme « criminologie » a été popularisé par l'ouvrage de Garofalo paru en 1885.",
+     "a": "✅ VRAI\n• Garofalo, « Criminologia », 1885",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 1"
+    },
+    {
+     "id": "crimino-vf-ch1-08",
+     "q": "Vrai ou faux ?\n\nUn indicateur fiable est forcément valide.",
+     "a": "❌ FAUX\n• Valide → forcément fiable\n• Fiable → pas forcément valide",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 35"
+    },
+    {
+     "id": "crimino-vf-ch1-05",
+     "q": "Vrai ou faux ?\n\nLes auteurs excluent les approches qui cherchent l'origine du crime uniquement au niveau clinique, psychiatrique ou médico-biologique.",
+     "a": "✅ VRAI\n• Elles se prêtent mal à des interventions (éthique, variables peu influençables)",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 7"
+    },
+    {
+     "id": "crimino-vf-ch1-09",
+     "q": "Vrai ou faux ?\n\nOpérationnaliser une variable signifie lui assigner un ou plusieurs indicateurs pour la rendre mesurable.",
+     "a": "✅ VRAI\n• Ex. nombre d'amendes → stationnement illicite",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 13"
+    },
+    {
+     "id": "crimino-vf-ch1-28",
+     "q": "Vrai ou faux ?\n\nAu-delà des conditions logiques, les théories scientifiques doivent être documentées et utiles.",
+     "a": "✅ VRAI\n• Utiles : pas l'évident, variables influençables (Cusson 1984)",
+     "tags": [
+      "vrai-faux 1",
+      "vrai"
+     ],
+     "source": "p. 10"
+    },
+    {
+     "id": "crimino-vf-ch1-04",
+     "q": "Vrai ou faux ?\n\nLes auteurs du livre considèrent la criminologie comme une science auxiliaire du droit pénal.",
+     "a": "❌ FAUX\n• Droit pénal et criminologie sont complémentaires\n• « Science auxiliaire » : critique des pénalistes des années 1970",
+     "tags": [
+      "vrai-faux 1",
+      "faux"
+     ],
+     "source": "p. 3 et 5"
     }
-  ]
+   ]
+  },
+  {
+   "id": "crimino-ch2",
+   "name": "Chapitre 2 – Indicateurs de la criminalité",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch2",
+   "category": "Chapitre 2",
+   "description": "40 cartes en mots-clés : fiabilité et validité, statistiques judiciaires, policières et des causes de décès, sondages (délinquance autoreportée, victimisation), dénominateur.",
+   "cards": [
+    {
+     "id": "crimino-ch2-001",
+     "q": "Pourquoi utiliser des indicateurs de la criminalité ?",
+     "a": "• Variable dépendante = souvent la délinquance\n• Pas observable directement\n• → opérationnalisation par des indicateurs : plaintes, condamnations, détenus, sondages\n• Suppose une covariance entre la variable et l'indicateur",
+     "tags": [
+      "2.1 indicateurs"
+     ]
+    },
+    {
+     "id": "crimino-ch2-002",
+     "q": "Indicateur fiable ?",
+     "a": "• Mesure intersubjective et reproductible\n• Mesures répétées → même résultat\n• Indépendant de la personne qui mesure\n• Ex. mètre, thermomètre ✓ / main dans l'eau ✗",
+     "tags": [
+      "2.1 indicateurs"
+     ]
+    },
+    {
+     "id": "crimino-ch2-003",
+     "q": "Indicateur valide ?",
+     "a": "• Mesure bien ce qu'il doit mesurer\n• Condition nécessaire (pas suffisante) : être fiable\n• Valide → forcément fiable\n• Fiable → pas forcément valide",
+     "tags": [
+      "2.1 indicateurs"
+     ]
+    },
+    {
+     "id": "crimino-ch2-004",
+     "q": "Pourquoi la validité est-elle compliquée ?",
+     "a": "• Aucun indicateur parfaitement valide ni totalement invalide\n• Ex. infractions ↔ condamnations : corrélées, mais loin d'être parfaitement\n• Dépend aussi de : reportabilité, police, parquet (légalité / opportunité des poursuites), tribunaux",
+     "tags": [
+      "2.1 indicateurs"
+     ]
+    },
+    {
+     "id": "crimino-ch2-005",
+     "q": "Validité interne / externe / différentielle ?",
+     "a": "• Interne : x a vraiment un effet sur y (pas de causalité inverse ni de variable tierce)\n• Externe : résultats valables ailleurs = généralisabilité\n• Différentielle : validité qui varie selon les groupes (ex. ethnie, âge)",
+     "tags": [
+      "2.1 indicateurs"
+     ]
+    },
+    {
+     "id": "crimino-ch2-006",
+     "q": "Validité de contenu / pragmatique / de construction ?",
+     "a": "• Contenu : couvre bien les comportements visés (apparente, logique)\n• Pragmatique : état présent (concourante) ou futur (prédictive)\n• Construction : résultats ↔ théorie ; théorie non corroborée → théorie fausse ou indicateurs inadéquats ?",
+     "tags": [
+      "2.1 indicateurs"
+     ]
+    },
+    {
+     "id": "crimino-ch2-007",
+     "q": "Que comptent vraiment les statistiques de la criminalité ?",
+     "a": "• Pas le crime, mais des réactions : plainte, suspect identifié, condamnation, incarcération\n• Réaction sociale = passoire\n• Suisse 2018 : 62 % des affaires sans suspect identifié\n• 2012 : 2,1 % des affaires des procureurs → tribunal",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-008",
+     "q": "Statistiques judiciaires ?",
+     "a": "• Comptent les condamnations (dernière phase de la procédure)\n• Unité de compte : la condamnation\n• Condamné 2× dans l'année = compté 2×\n• Suisse : depuis 1946 (OFS)\n• Fiables (même Code pénal pour tous) mais peu valides",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-009",
+     "q": "Pourquoi les statistiques judiciaires sont-elles peu valides ?",
+     "a": "• Stade avancé de la procédure : + c'est loin du début, − c'est valide (Sellin 1931)\n• Comptent les condamnés, pas les délits\n• = compter les pommiers au lieu des pommes (prévalence ≠ incidence)",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-010",
+     "q": "Atout des statistiques judiciaires ?",
+     "a": "• Seules données pour l'évolution à très long terme (Suède dès 1750, Angleterre dès 1805)\n• Informent sur la politique criminelle (sévérité des sanctions)\n• Suisse : frontières stables → longues séries possibles",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-011",
+     "q": "Statistiques pénitentiaires : quels indicateurs ?",
+     "a": "• Stock : détenus à un jour donné\n• Flux d'entrées / de sorties sur l'année\n• Suisse : abandonnée en 1942, reprise dans les années 1980\n• SPACE (Europe) : chaque État compte différemment",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-012",
+     "q": "Statistique policière : 4 règles de comptage qui varient ?",
+     "a": "1. Moment : à la plainte (input) ou fin d'enquête (output)\n2. Infractions multiples : la principale ou toutes\n3. Série d'infractions : 1 ou plusieurs affaires\n4. Plusieurs auteurs : 1 ou plusieurs infractions",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-013",
+     "q": "Statistiques de police et comparaisons internationales ?",
+     "a": "• Peu utiles : règles de comptage différentes\n• Pays « input » → taux + élevés (Aebi)\n• Ex. Angleterre : 145× + de cambriolages que la Macédoine ; sondages : 3×\n• Mieux pour un même pays dans le temps",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-014",
+     "q": "Influence politique sur les statistiques policières ?",
+     "a": "• La police peut « dramatiser » ou « dédramatiser »\n• Buts : budgets, prouver une amélioration\n• Ex. Washington D.C. (Nixon), COMPSTAT New York (1994)\n• Pays de l'Est : manipulation courante",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-015",
+     "q": "Fiabilité et validité de la statistique policière ?",
+     "a": "• Fiabilité : dépend de la façon dont les policiers classent les incidents (ex. Tucson)\n• Validité : douteuse tant qu'on ignore\n – pourquoi les victimes dénoncent\n – l'ampleur du chiffre noir",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-016",
+     "q": "Chiffre noir ?",
+     "a": "• Infractions inconnues de la police\n• 2 causes :\n – pratiques d'enregistrement (recording by the police)\n – dépendance aux dénonciations (reporting to the police)\n• Estimé par les sondages",
+     "tags": [
+      "2.2 statistiques"
+     ]
+    },
+    {
+     "id": "crimino-ch2-017",
+     "q": "Les 2 types de sondages et leurs atouts ?",
+     "a": "• Délinquance autoreportée : délits commis\n• Victimisation : délits subis\n+ Mesurent le chiffre noir\n+ Profil des auteurs et victimes plus complet\n+ Comparaisons internationales (questionnaire commun)",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-018",
+     "q": "Origines des sondages de délinquance autoreportée ?",
+     "a": "• Short & Nye (1957) : élèves, liste d'actes commis\n• Échelle de Guttman (gravité)\n• Constat : presque tous commettent des infractions → criminalité « normale » (Durkheim)\n• Mais surtout des actes banals",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-019",
+     "q": "Limites des sondages de délinquance autoreportée ?",
+     "a": "• Surtout des ados, à l'école\n• Adultes : réponses peu valides + faible participation\n• Ratent les âges où la criminalité grave culmine\n• Les + délinquants coopèrent moins\n• Actes graves rares → très grands échantillons",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-020",
+     "q": "Prévalence vs incidence ?",
+     "a": "• Prévalence : % de personnes concernées\n• Incidence : nombre de délits\n• Incidence − fiable (mémoire)\n• Ex. 6 % des garçons → ~50 % des délits (Wolfgang 1972)",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-021",
+     "q": "Sondages de délinquance ↔ statistiques : quand concordent-ils ?",
+     "a": "• Sans les actes banals\n• Pour les auteurs de délits nombreux et variés\n• Mieux pour la prévalence que l'incidence\n• → « nouvelle » vs « ancienne » criminologie = problème de méthode",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-022",
+     "q": "Utilité des sondages de délinquance autoreportée ?",
+     "a": "• Délinquance en continu (« gris ») vs stats (noir/blanc)\n• Évaluer des programmes, indépendamment de la police\n• Biographie des jeunes délinquants et « sans histoire »\n• ISRD : 1992 (13 pays), ISRD-2 2005–06 (31), ISRD-3 2013",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-023",
+     "q": "Sondage de victimisation : définition et origines ?",
+     "a": "• Mesure : nb de victimes, nature des infractions subies, conséquences (souvent 12 mois)\n• USA : Président Johnson → National Crime Survey annuel dès 1973\n• Europe : pays scandinaves, années 1970\n• Mesure indirecte du chiffre noir",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-024",
+     "q": "Méthodes d'interview des sondages de victimisation ?",
+     "a": "• Face à face : explications, mais coûteux (4 à 5×) et − anonyme\n• Postal (PAPI) : bon taux, pas d'explications\n• Téléphone (CATI) : questions filtrées ; mobiles → taux ↓\n• CAPI : ordinateur en face à face\n• Internet (CAWI) : taux décevants",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-025",
+     "q": "Télescopage ?",
+     "a": "• Signaler des incidents d'avant la période de référence\n• USA : > 30 % hors période → surestimation\n• Solutions :\n – bounding (panel NCVS)\n – demander sur 5 ans, puis situer dans les 12 derniers mois",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-026",
+     "q": "Reportabilité : qu'est-ce qui pousse à dénoncer ?",
+     "a": "• N° 1 : gravité des conséquences\n• Avantages : assurance (vols > 500 CHF : 79 % dénoncés ; < 100 CHF : 21 %)\n• Inconvénients : honte, auteur connu\n• Image de la police\n• Taux stables dans le temps",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-027",
+     "q": "Que montrent les sondages de victimisation sur les statistiques policières ?",
+     "a": "• En général, sondages et stats de police coïncident\n• Stats de police valides pour les suspects de délits graves\n• Stats de police → analyses dans le temps\n• Sondages → comparaisons internationales (ICVS, 78 pays)",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-028",
+     "q": "Critiques des sondages de victimisation et « social harm » ?",
+     "a": "• Ne mesurent pas tous les crimes (sans victime, économiques)\n• Mesurent le sentiment d'avoir été victime\n• Wilkins : cette subjectivité = social harm, le préjudice tel qu'il est ressenti\n• → montrent la réalité sociale du crime vécue",
+     "tags": [
+      "2.3 sondages"
+     ]
+    },
+    {
+     "id": "crimino-ch2-029",
+     "q": "Validité du dénominateur ?",
+     "a": "• Taux = infractions (numérateur) / population (dénominateur)\n• Problème : « risque naturel » ≠ nb d'habitants\n• Ex. vols de voitures pour 1000 voitures\n• Vol à l'étalage : + de femmes car + présentes en magasin",
+     "tags": [
+      "2.4 dénominateur"
+     ]
+    },
+    {
+     "id": "crimino-ch2-030",
+     "q": "Message du résumé du chapitre 2 ?",
+     "a": "• Tous les indicateurs ont des défauts (fiabilité, validité)\n• Pas propre à la criminologie (PIB, chômage…)\n• Ni acceptation naïve, ni critique destructive\n• Sans indicateurs → impossible de tester des hypothèses (Popper)",
+     "tags": [
+      "2.4 dénominateur"
+     ]
+    },
+    {
+     "id": "crimino-ch2-101",
+     "q": "Statistique policière en Suisse : historique ?",
+     "a": "• Longtemps cantonale, parfois « secret d'État »\n• 1982–2008 : statistique fédérale partielle (modèle UCR)\n• Depuis 2009 : SPC (OFS), règles de comptage, base de données en ligne",
+     "tags": [
+      "2.2 statistiques"
+     ],
+     "source": "p. 46-47"
+    },
+    {
+     "id": "crimino-ch2-102",
+     "q": "Marge de manœuvre de la police selon le délit ?",
+     "a": "• Allemagne (Kürzinger 1978) : biens 97 % enregistrés vs lésions corporelles ~30 %\n• Préférence pour régler à l'amiable les conflits interpersonnels (Cologne, Bonn)\n• Marge + limitée pour les délits contre les biens d'une certaine gravité",
+     "tags": [
+      "2.2 statistiques"
+     ],
+     "source": "p. 48"
+    },
+    {
+     "id": "crimino-ch2-103",
+     "q": "Personne blessée sur un trottoir : quel problème de fiabilité ?",
+     "a": "• Accident, lésions corporelles ou tentative de meurtre ?\n• Lésions vs tentative = intention de l'auteur\n• Pays européens : % de tentatives d'homicide très différents (Aebi 2010)",
+     "tags": [
+      "2.2 statistiques"
+     ],
+     "source": "p. 49"
+    },
+    {
+     "id": "crimino-ch2-104",
+     "q": "Statistiques des causes de décès (OMS) ?",
+     "a": "• Comptent les victimes, pas les actes ; pas les tentatives\n• Standardisées → évolution à long terme, comparaisons internationales\n• Doutes : pays catholiques (suicides classés ailleurs)\n• Europe occ. : souvent − de meurtres que la police",
+     "tags": [
+      "2.2 statistiques"
+     ],
+     "source": "p. 52-53"
+    },
+    {
+     "id": "crimino-ch2-105",
+     "q": "Statistiques d'assurances comme indicateurs ?",
+     "a": "• Suva : lésions corporelles intentionnelles depuis 1991 (pionnière en Europe)\n• Confirme la hausse de la violence chez les moins de 25 ans\n• France : + d'assurances vol dès 1970 → hausse réelle des vols",
+     "tags": [
+      "2.2 statistiques"
+     ],
+     "source": "p. 54"
+    },
+    {
+     "id": "crimino-ch2-106",
+     "q": "Face à face vs questionnaire postal (Kury 1994) ?",
+     "a": "• Victimisations graves : pas de différence\n• Postal : + d'incidents mineurs, réponses + franches\n• Face à face : réaction « conformiste »\n• Télépanel ≈ téléphone → méthode : importance relative",
+     "tags": [
+      "2.3 sondages"
+     ],
+     "source": "p. 69"
+    },
+    {
+     "id": "crimino-ch2-107",
+     "q": "Taux de réponse des sondages de victimisation : conséquences ?",
+     "a": "• Résultats contradictoires ; refus souvent fortuits\n• Inatteignables : sorties nocturnes, marginaux → + victimes\n• Valide pour les citoyens conventionnels, pas pour les marginaux\n• EU-MIDIS : marche aléatoire (random walk)",
+     "tags": [
+      "2.3 sondages"
+     ],
+     "source": "p. 70-71"
+    },
+    {
+     "id": "crimino-ch2-108",
+     "q": "Pourquoi les premiers sondages donnaient-ils des taux fantaisistes ?",
+     "a": "• Télescopage (question directe sur 12 mois)\n• Cambriolages : Stuttgart 7100, Tokyo 6200 sur 100 000 ménages\n• Japon (sondage international) : 700 → ~9× moins\n• → demander d'abord sur 5 ans, puis localiser",
+     "tags": [
+      "2.3 sondages"
+     ],
+     "source": "p. 74"
+    },
+    {
+     "id": "crimino-ch2-109",
+     "q": "Taille de l'échantillon et délits rares ?",
+     "a": "• 5000 femmes, 10 victimes de viol → 1 à 3 sur 1000 (risque d'erreur 5 %)\n• 500 femmes, 1 victime → aucune estimation valide\n• = intervalle de confiance\n• Méthodes économiques → + grand échantillon",
+     "tags": [
+      "2.3 sondages"
+     ],
+     "source": "p. 75"
+    },
+    {
+     "id": "crimino-ch2-110",
+     "q": "Durée d'exposition au risque et dénominateur ?",
+     "a": "• Cambriolages : temps où le logement est inoccupé (Cohen & Felson)\n• Vol à l'étalage : temps près des rayons\n• Ivresse au volant : km parcourus les nuits de week-end\n• Suicides en prison : premiers jours de détention\n• Souvent impossible à mesurer",
+     "tags": [
+      "2.4 dénominateur"
+     ],
+     "source": "p. 85-86"
+    }
+   ]
+  },
+  {
+   "id": "crimino-vf-ch2",
+   "name": "Vrai ou faux – Chapitre 2",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch2",
+   "category": "Vrai ou faux",
+   "description": "30 affirmations type examen (15 vraies, 15 fausses). Verso : réponse, correction et page du livre.",
+   "cards": [
+    {
+     "id": "crimino-vf-ch2-30",
+     "q": "Vrai ou faux ?\n\nLe risque de cambriolage d'un logement dépend uniquement du nombre de ménages.",
+     "a": "❌ FAUX\n• Aussi de la durée d'inoccupation (Cohen & Felson 1979)",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 85"
+    },
+    {
+     "id": "crimino-vf-ch2-18",
+     "q": "Vrai ou faux ?\n\nLes victimes dénoncent plus facilement une infraction lorsque l'auteur est une personne qu'elles connaissent.",
+     "a": "❌ FAUX\n• Auteur connu → plainte = ultime recours\n• Facteur n° 1 : gravité des conséquences",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 77-78"
+    },
+    {
+     "id": "crimino-vf-ch2-06",
+     "q": "Vrai ou faux ?\n\nSelon Sellin, un indicateur est d'autant plus valide qu'il se réfère à une phase avancée de la procédure pénale.",
+     "a": "❌ FAUX\n• L'inverse : + c'est proche des phases initiales, + c'est valide",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 42"
+    },
+    {
+     "id": "crimino-vf-ch2-17",
+     "q": "Vrai ou faux ?\n\nUn entretien face à face coûte environ quatre à cinq fois plus cher qu'un entretien téléphonique.",
+     "a": "✅ VRAI\n• → échantillon + petit à budget égal",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 67"
+    },
+    {
+     "id": "crimino-vf-ch2-13",
+     "q": "Vrai ou faux ?\n\nLa plupart des sondages de délinquance autoreportée ne tiennent pas compte des classes d'âge où la criminalité grave atteint son apogée.",
+     "a": "✅ VRAI\n• Surtout des ados à l'école\n• Adultes : validité et participation faibles",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 58"
+    },
+    {
+     "id": "crimino-vf-ch2-11",
+     "q": "Vrai ou faux ?\n\nLe responsable de la police dispose d'une marge d'appréciation qui lui permet de « dramatiser » ou de « dédramatiser » les statistiques.",
+     "a": "✅ VRAI\n• → influence politique (budgets, prouver une amélioration)",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 49"
+    },
+    {
+     "id": "crimino-vf-ch2-25",
+     "q": "Vrai ou faux ?\n\nLa statistique de la Suva confirme la hausse de la violence chez les moins de 25 ans observée dans les statistiques policières.",
+     "a": "✅ VRAI\n• Lésions intentionnelles depuis 1991",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 54"
+    },
+    {
+     "id": "crimino-vf-ch2-04",
+     "q": "Vrai ou faux ?\n\nLes sondages de délinquance autoreportée n'ont pas le même degré de validité selon les groupes ethniques ou les classes d'âge.",
+     "a": "✅ VRAI\n• = problème de validité différentielle",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 37"
+    },
+    {
+     "id": "crimino-vf-ch2-10",
+     "q": "Vrai ou faux ?\n\nLe chiffre noir s'explique notamment par la dépendance de la police aux dénonciations des victimes.",
+     "a": "✅ VRAI\n• 2 causes : recording by the police + reporting to the police",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 55"
+    },
+    {
+     "id": "crimino-vf-ch2-19",
+     "q": "Vrai ou faux ?\n\nDans la majorité des pays, les données des sondages de victimisation et des statistiques policières coïncident.",
+     "a": "✅ VRAI\n• Résultat jugé plutôt surprenant",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 79"
+    },
+    {
+     "id": "crimino-vf-ch2-02",
+     "q": "Vrai ou faux ?\n\nOn dit qu'un indicateur est valide lorsqu'il donne le même résultat lors de mesures répétées.",
+     "a": "❌ FAUX\n• C'est la définition de la FIABILITÉ\n• Valide = mesure bien ce qu'il doit mesurer",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 35"
+    },
+    {
+     "id": "crimino-vf-ch2-09",
+     "q": "Vrai ou faux ?\n\nLes pays qui enregistrent les affaires à la fin de l'enquête policière (output) présentent en moyenne des taux de délinquance plus élevés.",
+     "a": "❌ FAUX\n• Ce sont les pays « input » (enregistrement à la plainte) qui ont des taux + élevés (Aebi)",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 47"
+    },
+    {
+     "id": "crimino-vf-ch2-12",
+     "q": "Vrai ou faux ?\n\nLes premiers sondages de délinquance autoreportée portaient surtout sur des délits graves.",
+     "a": "❌ FAUX\n• Surtout des actes banals et des comportements problématiques d'ados",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 57"
+    },
+    {
+     "id": "crimino-vf-ch2-24",
+     "q": "Vrai ou faux ?\n\nEn Europe occidentale, les données médicales recensent généralement plus de meurtres que les statistiques policières.",
+     "a": "❌ FAUX\n• Souvent MOINS (European Sourcebook)",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 53"
+    },
+    {
+     "id": "crimino-vf-ch2-27",
+     "q": "Vrai ou faux ?\n\nLes sondages de victimisation permettent difficilement de généraliser aux catégories marginales de la société.",
+     "a": "✅ VRAI\n• Difficiles à atteindre et + souvent victimes",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 71"
+    },
+    {
+     "id": "crimino-vf-ch2-21",
+     "q": "Vrai ou faux ?\n\nDepuis 2009, la Suisse dispose d'une statistique policière de la criminalité (SPC) publiée par l'OFS.",
+     "a": "✅ VRAI\n• Avant : statistique fédérale partielle (1982–2008)",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 47"
+    },
+    {
+     "id": "crimino-vf-ch2-05",
+     "q": "Vrai ou faux ?\n\nDans les statistiques judiciaires, une personne condamnée deux fois dans la même année figure deux fois.",
+     "a": "✅ VRAI\n• Unité de compte : la condamnation",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 40"
+    },
+    {
+     "id": "crimino-vf-ch2-08",
+     "q": "Vrai ou faux ?\n\nLe stock de détenus correspond au nombre de personnes entrées en prison au cours d'une année.",
+     "a": "❌ FAUX\n• Stock = détenus à un jour donné\n• Entrées sur l'année = flux d'entrées",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 44"
+    },
+    {
+     "id": "crimino-vf-ch2-14",
+     "q": "Vrai ou faux ?\n\nDans les sondages de délinquance autoreportée, les taux d'incidence sont plus fiables que les taux de prévalence.",
+     "a": "❌ FAUX\n• Prévalence + fiable (mémoire du nombre de délits difficile)",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 63"
+    },
+    {
+     "id": "crimino-vf-ch2-07",
+     "q": "Vrai ou faux ?\n\nLes statistiques judiciaires sont les seules données qui permettent d'analyser l'évolution de la criminalité sur le très long terme.",
+     "a": "✅ VRAI\n• Ex. Suède dès 1750, Angleterre dès 1805",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 42"
+    },
+    {
+     "id": "crimino-vf-ch2-26",
+     "q": "Vrai ou faux ?\n\nSelon Kury, les questionnaires postaux révèlent moins d'incidents mineurs que les entretiens face à face.",
+     "a": "❌ FAUX\n• PLUS d'incidents mineurs, réponses + franches\n• Graves : pas de différence",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 69"
+    },
+    {
+     "id": "crimino-vf-ch2-28",
+     "q": "Vrai ou faux ?\n\nLes premiers sondages de victimisation ont plutôt sous-estimé les taux de cambriolage.",
+     "a": "❌ FAUX\n• SURESTIMÉ (télescopage)\n• Tokyo : ~9× trop",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 74"
+    },
+    {
+     "id": "crimino-vf-ch2-29",
+     "q": "Vrai ou faux ?\n\nAvec un petit échantillon, on ne peut pas estimer valablement la fréquence de délits rares comme le viol.",
+     "a": "✅ VRAI\n• 500 femmes, 1 victime → aucune estimation valide",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 75"
+    },
+    {
+     "id": "crimino-vf-ch2-23",
+     "q": "Vrai ou faux ?\n\nLes statistiques des causes de décès ne renseignent pas sur les tentatives de meurtre.",
+     "a": "✅ VRAI\n• Elles comptent les victimes décédées",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 53"
+    },
+    {
+     "id": "crimino-vf-ch2-15",
+     "q": "Vrai ou faux ?\n\nLa concordance entre sondages et statistiques officielles est meilleure lorsqu'on écarte les actes banals.",
+     "a": "✅ VRAI\n• + quand on se concentre sur les auteurs de délits nombreux et variés",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 64"
+    },
+    {
+     "id": "crimino-vf-ch2-03",
+     "q": "Vrai ou faux ?\n\nLa validité interne cherche à savoir si les résultats d'une recherche sont valables dans d'autres contextes.",
+     "a": "❌ FAUX\n• C'est la validité EXTERNE (généralisabilité)\n• Interne : x a vraiment un effet sur y",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 37"
+    },
+    {
+     "id": "crimino-vf-ch2-16",
+     "q": "Vrai ou faux ?\n\nLe télescopage conduit à une sous-estimation du nombre de victimisations.",
+     "a": "❌ FAUX\n• Surestimation : incidents d'avant la période de référence signalés",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 73"
+    },
+    {
+     "id": "crimino-vf-ch2-01",
+     "q": "Vrai ou faux ?\n\nUn indicateur valide est forcément fiable.",
+     "a": "✅ VRAI\n• Fiabilité = condition nécessaire de la validité",
+     "tags": [
+      "vrai-faux 2",
+      "vrai"
+     ],
+     "source": "p. 35"
+    },
+    {
+     "id": "crimino-vf-ch2-22",
+     "q": "Vrai ou faux ?\n\nSelon Kürzinger, la police allemande enregistrait formellement presque toutes les dénonciations de lésions corporelles.",
+     "a": "❌ FAUX\n• ~30 % seulement\n• Délits contre les biens : 97 %",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 48"
+    },
+    {
+     "id": "crimino-vf-ch2-20",
+     "q": "Vrai ou faux ?\n\nPour les vols de voitures, le dénominateur le plus valide est le nombre d'habitants.",
+     "a": "❌ FAUX\n• Le nombre de voitures (risque « naturel »)\n• Ex. vols pour 1000 voitures immatriculées",
+     "tags": [
+      "vrai-faux 2",
+      "faux"
+     ],
+     "source": "p. 84"
+    }
+   ]
+  },
+  {
+   "id": "crimino-ch3",
+   "name": "Chapitre 3 – Le crime selon les sociétés",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch3",
+   "category": "Chapitre 3",
+   "description": "40 cartes en mots-clés : évolution de la criminalité dans le temps, comparaisons internationales, villes et quartiers, conditions économiques, économie parallèle, corruption, criminalité organisée.",
+   "cards": [
+    {
+     "id": "crimino-ch3-001",
+     "q": "Méthode comparative vs historico-comparative ?",
+     "a": "• Comparative : sociétés différentes (transversal)\n• Historico-comparative : même société à différentes époques (longitudinal)\n• Peu de sociétés → fausse généralisation\n• Idéal : combiner les deux",
+     "tags": [
+      "3.1 introduction"
+     ]
+    },
+    {
+     "id": "crimino-ch3-002",
+     "q": "Anomie selon Durkheim ?",
+     "a": "• Anomie = absence de normes (a-nomos)\n• Traditionnelle : solidarité mécanique\n• Moderne : solidarité organique\n• Modernisation → désirs > biens disponibles → anomie → + crime\n• Crise économique : désirs s'adaptent avec retard",
+     "tags": [
+      "3.1 introduction"
+     ]
+    },
+    {
+     "id": "crimino-ch3-003",
+     "q": "Gurr (1830–1970) : criminalité ou réaction sociale ?",
+     "a": "• Londres, Stockholm, Sydney : forte baisse 1830–1930, puis hausse\n• Gurr → vraie évolution de la criminalité :\n1. Baisse alors que la police ↑\n2. Hausse sans police + efficace\n3. Parallélisme → causes communes (fin de la misère)",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-004",
+     "q": "Évolution en Suisse et théorie de l'anomie ?",
+     "a": "• Genève, Vaud, Zurich : baisse 1853–1900, jusqu'aux années 1960\n• Hausse + tardive (fin des années 1960)\n• Anomie de Durkheim non confirmée\n• Modernisation + urbanisation → baisse, pas hausse",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-005",
+     "q": "Homicides d'enfants : évolution et cause ?",
+     "a": "• Forte baisse, surtout les infanticides (< 1 an)\n• Suisse : liés à l'illégitimité de la naissance\n• Baisse → contraception + avortement\n• France : 15 % des homicides (1820) → ~2 % aujourd'hui",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-006",
+     "q": "Pourquoi les homicides d'hommes ont-ils baissé ?",
+     "a": "• − bagarres : − alcool (Suède : eaux-de-vie)\n• Réprobation sociale de la violence\n• Duels disparus, honneur − important\n• Progrès de la médecine\n• Agressions ↓ aussi → baisse réelle de la violence",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-007",
+     "q": "Lésions corporelles vs homicides depuis 1990 ?",
+     "a": "• Corrélation affaiblie (Europe occidentale)\n• Lésions ↑ jusqu'au milieu des années 2000\n• Homicides stables ou ↓\n• → + de chances de survie (urgences, portables, hélicoptères)",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-008",
+     "q": "Homicides et suicides : quel lien ?",
+     "a": "• Baisse comparable des deux\n• ✗ Morselli & Ferri : corrélation négative\n• ✓ Tarde : violence contre soi et contre autrui vont ensemble\n• Personnes violentes → + de tentatives de suicide",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-009",
+     "q": "Baisse séculaire et processus de civilisation ?",
+     "a": "• Homicides ↓ de 1850 à 2000 ; très élevés avant 1500\n• Moyen Âge : honneur, vengeance privée, pas d'État protecteur\n• Baisse ↔ police + « peur du gendarme »\n• Elias : processus de civilisation\n• Ne pas idéaliser le passé",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-010",
+     "q": "Les femmes et le processus de civilisation ?",
+     "a": "• Homicides de femmes : pas de baisse\n• Les femmes n'ont pas profité du processus de civilisation\n• Baisse depuis 1990 : accès + difficile aux armes à feu ?\n• Homicide ≠ catégorie homogène",
+     "tags": [
+      "3.2 évolution long terme"
+     ]
+    },
+    {
+     "id": "crimino-ch3-011",
+     "q": "Tendances récentes en Europe occidentale ?",
+     "a": "• Début 1990 : hausse générale (police + condamnés)\n• Stupéfiants : hausse continue\n• Violence non létale : ↑ jusqu'au milieu des années 2000\n• Biens + homicides : ↓ dès le milieu des années 1990\n• USA : « crime drop » dès 1990",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-012",
+     "q": "Que montrent les sondages ICVS (1988–2004/5) ?",
+     "a": "• Lésions : prévalence +85 %, incidence +70 %\n• Vols avec violence : prévalence +68 %\n• Cambriolages : ↓ dès le milieu des années 1990\n• Dénonciation stable (34–37 %) → hausse réelle, pas + de plaintes",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-013",
+     "q": "Cybercriminalité ?",
+     "a": "• Online : impossible sans Internet (hacking, virus)\n• Hybride : online ou offline (harcèlement)\n• Offline : traditionnelle\n• CSEW : 14 % des fraudes dénoncées ; délits +1/3\n• ~ moitié de la délinquance = online",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-014",
+     "q": "Explications du crime drop aux USA ? Limite ?",
+     "a": "• − jeunes hommes (− naissances après 1970)\n• Avortement légalisé (Donohue & Levitt)\n• + incarcération, + policiers\n• Fin de l'épidémie de crack\n• ✗ N'expliquent pas les tendances inverses en Europe",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-015",
+     "q": "Approche situationnelle (Aebi & Linde) ?",
+     "a": "• Seule explication convaincante depuis 1960\n• Style de vie (Hindelang 1978) + activités routinières (Cohen & Felson 1979)\n• Prédicteur n° 1 : temps dans l'espace public la nuit\n• PIB, % de jeunes, chômage : pas corrélés",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-016",
+     "q": "Années 1960 : pourquoi un tournant ?",
+     "a": "• Nouveau style de vie (≠ « dé-civilisation » de Pinker)\n• Révoltes étudiantes, rock, bandes (mods, rockers)\n• Pilule → femmes au travail\n• Styles de vie H/F + proches → victimisation parallèle\n• → + de violence et d'homicides",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-017",
+     "q": "Années 1990 : pourquoi un tournant ?",
+     "a": "• Espaces mi-publics surveillés (centres commerciaux, discothèques)\n• Internet, smartphones → + de temps à la maison\n• → homicides ↓\n• Biens : pic à l'ouverture des frontières, puis ↓ grâce à la sécurité",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-018",
+     "q": "Victimes d'homicide en Europe occidentale ?",
+     "a": "• Agressions : jeunes hommes < 30 ans\n• Homicides : H et F de 30 à 44 ans\n• 2 hommes pour 1 femme\n• Taux parmi les + bas du monde\n• Femmes tuées par un partenaire : 1/3 à 1/2 des victimes",
+     "tags": [
+      "3.2.2 évolution récente"
+     ]
+    },
+    {
+     "id": "crimino-ch3-019",
+     "q": "Comparaisons internationales : difficultés et solutions ?",
+     "a": "• Définitions et procédures différentes\n• Interpol (1953–2006) : abandonnée\n• OMS (causes de décès) : + fiable, mais homicides seulement\n• Sondages standardisés (ICVS, 1989)\n• → tester des théories sur les sociétés",
+     "tags": [
+      "3.3 répartition spatiale"
+     ]
+    },
+    {
+     "id": "crimino-ch3-020",
+     "q": "Répartition géographique des homicides ?",
+     "a": "• Élevés : Amérique latine, USA, Russie, Afrique\n• Bas : Europe occidentale\n• Russie / ex-bloc soviétique : ↑ dès 1989 → armes à feu + alcools forts\n• Amérique latine : « culture » = aveu d'incompréhension",
+     "tags": [
+      "3.3 répartition spatiale"
+     ]
+    },
+    {
+     "id": "crimino-ch3-021",
+     "q": "Répartition des vols et de la violence ?",
+     "a": "• Vols : disponibilité des biens (vols de voitures ↔ nb de voitures)\n• Violence : pays pauvres, jeunes hommes au chômage\n• Commerces : 13–47 % cambriolés/an vs 1–3 % des ménages\n• Asie : taux bas (conséquences pour la famille)",
+     "tags": [
+      "3.3 répartition spatiale"
+     ]
+    },
+    {
+     "id": "crimino-ch3-022",
+     "q": "Ville et criminalité ?",
+     "a": "• Pas le nb d'habitants, mais la position de centre\n• Carrefour : commerce, culture, nuit, prostitution\n• Structure des occasions > anonymat (contre Durkheim)\n• Suisse : urbanisation décentralisée → − crime\n• Ville = théâtre, pas cause du crime",
+     "tags": [
+      "3.3 répartition spatiale"
+     ]
+    },
+    {
+     "id": "crimino-ch3-023",
+     "q": "Écart ville / campagne et entre quartiers ?",
+     "a": "• Dénominateur : population flottante → taux urbains surestimés\n• Zurich : police 3,5 : 1 ; sondages 3 : 2\n• Quartiers « chauds » : 2× + ; vs résidentiels : 1 pour 10\n• Surnombre d'auteurs potentiels\n• Mesures ciblées (drogue) → écarts ↓ dès 2001",
+     "tags": [
+      "3.3 répartition spatiale"
+     ]
+    },
+    {
+     "id": "crimino-ch3-024",
+     "q": "Banlieues françaises : 4 facteurs ?",
+     "a": "• Rupture de la continuité de l'espace public\n1. Homogénéité ethnique et religieuse\n2. Concentration extrême\n3. Culture de l'honneur du pays d'origine\n4. Exclusion du marché du travail",
+     "tags": [
+      "3.3 répartition spatiale"
+     ]
+    },
+    {
+     "id": "crimino-ch3-025",
+     "q": "Conditions économiques et vols ?",
+     "a": "• XIXe : prix des aliments ↔ vols\n• Lien estompé fin XIXe : − misère (croissance, politique sociale)\n• XXe : vols ↑ avec jeunes hommes (15–20 ans) + stock de biens\n• Aide aux familles → − traumatismes, meilleur milieu éducatif",
+     "tags": [
+      "3.4 transformations sociales"
+     ]
+    },
+    {
+     "id": "crimino-ch3-026",
+     "q": "Chômage et criminalité ?",
+     "a": "• Niveau individuel : effet du chômage sur le crime\n• Niveau collectif : corrélations rarement significatives\n• Pourquoi : chômeurs de longue durée, qui est touché, + de temps à la maison, indicateurs discutables\n• Pas de corrélation ≠ pas de lien",
+     "tags": [
+      "3.4 transformations sociales"
+     ]
+    },
+    {
+     "id": "crimino-ch3-027",
+     "q": "Inégalités sociales et criminalité ?",
+     "a": "• Mesure : coefficient de Gini\n• Piège : erreur écologique (collectif → individu)\n• Lien avec la violence dans certaines recherches\n• PISA : écoles qui négligent les faibles → + délinquance juvénile",
+     "tags": [
+      "3.4 transformations sociales"
+     ]
+    },
+    {
+     "id": "crimino-ch3-028",
+     "q": "Économie parallèle ?",
+     "a": "• = transferts monétaires non déclarés (travail au noir, fraude fiscale)\n• Estimée via les paiements en liquide\n• Suisse : faible (impôts modérés, chômage bas)\n• Élevée : pays méditerranéens, impôts élevés",
+     "tags": [
+      "3.4 transformations sociales"
+     ]
+    },
+    {
+     "id": "crimino-ch3-029",
+     "q": "Corruption ?",
+     "a": "• ICVS : Grèce 13,5 %, Mexique 13,3 %, Suisse 0,5 %\n• Corrélée à Transparency International (> 0,82)\n• Seuil de 5 % → pratiques acceptées\n• Suisse : réseaux de copains, trafic d'influence\n• Cause : administration qui ne sert pas le public",
+     "tags": [
+      "3.4 transformations sociales"
+     ]
+    },
+    {
+     "id": "crimino-ch3-030",
+     "q": "Criminalité « organisée » ?",
+     "a": "• Mondialisation → division du travail, réseaux d'acteurs\n• ≠ stéréotype des mafias italiennes\n• Gains modestes, sauf au sommet\n• Coopération : pas d'alternative légale, ascension rapide, avantages symboliques\n• Sommes « faramineuses » infondées",
+     "tags": [
+      "3.4 transformations sociales"
+     ]
+    },
+    {
+     "id": "crimino-ch3-101",
+     "q": "Causes de décès au XIXe siècle : quel problème de validité ?",
+     "a": "• 1 décès sur 5 sans constat médical\n• Aujourd'hui : médecin légiste systématique (morts violentes, suspectes)\n• Chiffre noir des homicides et suicides au début des séries\n• Mais baisse si forte que la conclusion tient",
+     "tags": [
+      "3.2 évolution long terme"
+     ],
+     "source": "p. 96"
+    },
+    {
+     "id": "crimino-ch3-102",
+     "q": "Homicides avant le XIXe siècle ?",
+     "a": "• Angleterre XVIIe : 3–6 pour 100 000\n• Avant 1500 : bien + élevés (Eisner)\n• Vengeance privée → homicides « légitimes »\n• Stans (Nidwald) : squelettes blessés\n• Mesures : interdire le port d'armes, certaines fêtes",
+     "tags": [
+      "3.2 évolution long terme"
+     ],
+     "source": "p. 100"
+    },
+    {
+     "id": "crimino-ch3-103",
+     "q": "L'homicide, bon indicateur de la violence d'une société ?",
+     "a": "• Non : actes hétérogènes (Killias et al. 2016)\n• USA : homicides intrafamiliaux ≈ autres pays occidentaux\n• Excès dû aux milieux armés, fusillades, trafic de drogue\n• Arme blanche → meilleures chances de survie qu'arme à feu",
+     "tags": [
+      "3.2 évolution long terme"
+     ],
+     "source": "p. 102"
+    },
+    {
+     "id": "crimino-ch3-104",
+     "q": "European Sourcebook ?",
+     "a": "• Inspiré du Sourcebook états-unien (arrêté en 2013)\n• Catégories harmonisées, définitions standard\n• Source précieuse : criminalité + justice pénale en Europe\n• Suisse : de pays à criminalité réduite → moyenne (Killias 2007)",
+     "tags": [
+      "3.3 répartition spatiale"
+     ],
+     "source": "p. 115-116"
+    },
+    {
+     "id": "crimino-ch3-105",
+     "q": "ISRD : comparaisons de délinquance autoreportée ?",
+     "a": "• Junger-Tas : ISRD-1 en 1992 (13 pays)\n• ISRD-2 en 2006 : 31 pays, 60 000 répondants\n• ISRD-3 : 2012–2019\n• Excellente cohérence avec les statistiques policières\n• Discordance : menaces incluses dans les sondages",
+     "tags": [
+      "3.3 répartition spatiale"
+     ],
+     "source": "p. 120"
+    },
+    {
+     "id": "crimino-ch3-106",
+     "q": "Archer & Gartner (Comparative Crime Data File) ?",
+     "a": "• 110 pays, 1900–1970 ; 44 métropoles sur ~70 ans\n• Villes : forte BAISSE de la criminalité malgré leur croissance\n• Mais toujours + élevée que les campagnes voisines\n• → la fonction de centre compte, pas le nombre d'habitants",
+     "tags": [
+      "3.3 répartition spatiale"
+     ],
+     "source": "p. 122"
+    },
+    {
+     "id": "crimino-ch3-107",
+     "q": "Quartiers « chauds » : quels effets ?",
+     "a": "• Délinquants mobiles attirés par la foule (occasions)\n• Cambriolages : répartis + également en ville (Lausanne, Riva 1988)\n• Effets : insécurité, socialisation des jeunes\n• Impuissance des habitants (délinquants vite relâchés)",
+     "tags": [
+      "3.3 répartition spatiale"
+     ],
+     "source": "p. 126"
+    },
+    {
+     "id": "crimino-ch3-108",
+     "q": "Assistance sociale et criminalité ?",
+     "a": "• Corrélation négative : aide aux familles pauvres/monoparentales ↔ − crime\n• − traumatismes, meilleur milieu éducatif\n• Suisse : enfants de familles aidées se développent presque aussi bien (Haas & Killias 2001)\n• Angleterre : bas salaires ↔ cambriolages (Machin & Meghir)",
+     "tags": [
+      "3.4 transformations sociales"
+     ],
+     "source": "p. 128"
+    },
+    {
+     "id": "crimino-ch3-109",
+     "q": "Pourquoi rester dans l'économie parallèle ?",
+     "a": "• Pas seulement pour fuir l'impôt\n• Tracasseries bureaucratiques\n• Ex. pas de registre foncier → pas de crédit (De Soto 2002)\n• A ses propres coûts : corruption\n• Terreau de la corruption",
+     "tags": [
+      "3.4 transformations sociales"
+     ],
+     "source": "p. 132"
+    },
+    {
+     "id": "crimino-ch3-110",
+     "q": "Crime organisé : extorsion et profits ?",
+     "a": "• Lucerne (600 restaurateurs) : extorsion très rare, vs quartiers chinois de New York\n• Organisations : surtout criminalité transfrontalière\n• Suisse : rôle dans le blanchiment\n• Pays-Bas : gains modestes sauf au sommet ; activité accessoire",
+     "tags": [
+      "3.4 transformations sociales"
+     ],
+     "source": "p. 138"
+    }
+   ]
+  },
+  {
+   "id": "crimino-vf-ch3",
+   "name": "Vrai ou faux – Chapitre 3",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch3",
+   "category": "Vrai ou faux",
+   "description": "30 affirmations type examen (15 vraies, 15 fausses). Verso : réponse, correction et page du livre.",
+   "cards": [
+    {
+     "id": "crimino-vf-ch3-07",
+     "q": "Vrai ou faux ?\n\nLa diminution comparable des homicides et des suicides infirme l'hypothèse d'une corrélation négative entre les deux.",
+     "a": "✅ VRAI\n• ✗ Morselli & Ferri\n• ✓ Tarde",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 98"
+    },
+    {
+     "id": "crimino-vf-ch3-25",
+     "q": "Vrai ou faux ?\n\nLes données disponibles montrent que la Suisse est passée d'un pays à criminalité réduite à un pays à criminalité moyenne.",
+     "a": "✅ VRAI\n• Killias/Haymoz/Lamon 2007",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 115"
+    },
+    {
+     "id": "crimino-vf-ch3-10",
+     "q": "Vrai ou faux ?\n\nSelon l'ICVS, la hausse des lésions corporelles enregistrées par la police s'explique surtout par une forte hausse des dénonciations.",
+     "a": "❌ FAUX\n• Taux de dénonciation quasi stable (34–37 %)\n• → hausse réelle",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 107"
+    },
+    {
+     "id": "crimino-vf-ch3-09",
+     "q": "Vrai ou faux ?\n\nNorbert Elias a postulé l'existence d'un processus de civilisation tendant à la diminution séculaire de la violence criminelle.",
+     "a": "✅ VRAI\n• + brutalité ↓ envers les condamnés",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 101"
+    },
+    {
+     "id": "crimino-vf-ch3-20",
+     "q": "Vrai ou faux ?\n\nLa traite d'êtres humains est le plus souvent le fait d'organisations criminelles hiérarchisées.",
+     "a": "❌ FAUX\n• Plus souvent des individus agissant ponctuellement, par opportunité",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 137"
+    },
+    {
+     "id": "crimino-vf-ch3-03",
+     "q": "Vrai ou faux ?\n\nEn Suisse, la recrudescence des condamnations est intervenue plus tard que dans les métropoles étudiées par Gurr.",
+     "a": "✅ VRAI\n• Fin des années 1960 (et non avant 1939)",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 94"
+    },
+    {
+     "id": "crimino-vf-ch3-12",
+     "q": "Vrai ou faux ?\n\nLa fin de l'épidémie de crack explique de manière satisfaisante l'évolution récente de la délinquance en Europe.",
+     "a": "❌ FAUX\n• Explications états-uniennes ✗ en Europe\n• Le crack n'y a jamais été un problème significatif",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 110"
+    },
+    {
+     "id": "crimino-vf-ch3-13",
+     "q": "Vrai ou faux ?\n\nSelon Aebi & Linde, l'approche situationnelle est la seule qui explique de manière convaincante l'évolution de la criminalité depuis 1960.",
+     "a": "✅ VRAI\n• Style de vie + activités routinières",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 111"
+    },
+    {
+     "id": "crimino-vf-ch3-22",
+     "q": "Vrai ou faux ?\n\nAvant 1500, les taux d'homicide en Europe étaient comparables à ceux d'aujourd'hui.",
+     "a": "❌ FAUX\n• Bien PLUS élevés (vengeance privée, bagarres)",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 100"
+    },
+    {
+     "id": "crimino-vf-ch3-16",
+     "q": "Vrai ou faux ?\n\nLes statistiques d'Interpol sont la source la plus fiable pour comparer la criminalité entre pays.",
+     "a": "❌ FAUX\n• Abandonnées (erreurs)\n• + fiable : OMS (causes de décès), homicides seulement",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 114-115"
+    },
+    {
+     "id": "crimino-vf-ch3-06",
+     "q": "Vrai ou faux ?\n\nEn Suisse, les homicides de femmes ont fortement diminué au cours du XXe siècle.",
+     "a": "❌ FAUX\n• Restés constants\n• Les femmes n'ont pas profité du processus de civilisation",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 97"
+    },
+    {
+     "id": "crimino-vf-ch3-19",
+     "q": "Vrai ou faux ?\n\nLes études au niveau individuel montrent un effet du chômage sur le crime, contrairement à la plupart des études au niveau macro.",
+     "a": "✅ VRAI\n• Macro : corrélations rarement significatives et consistantes",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 129"
+    },
+    {
+     "id": "crimino-vf-ch3-15",
+     "q": "Vrai ou faux ?\n\nEn Europe occidentale, les femmes tuées par leur partenaire intime représentent entre un tiers et la moitié des victimes d'homicide.",
+     "a": "✅ VRAI\n• Car les homicides dans l'espace public (hommes) ont diminué",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 113"
+    },
+    {
+     "id": "crimino-vf-ch3-26",
+     "q": "Vrai ou faux ?\n\nLe European Sourcebook se contente de reprendre telles quelles les données des statistiques nationales.",
+     "a": "❌ FAUX\n• Il cherche à présenter des catégories HARMONISÉES",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 116"
+    },
+    {
+     "id": "crimino-vf-ch3-01",
+     "q": "Vrai ou faux ?\n\nSelon Gurr, la baisse des condamnations à Londres, Stockholm et Sydney entre 1830 et 1930 reflète plutôt une évolution réelle de la criminalité.",
+     "a": "✅ VRAI\n• Et non la réaction sociale (3 arguments)",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 92-93"
+    },
+    {
+     "id": "crimino-vf-ch3-05",
+     "q": "Vrai ou faux ?\n\nLa forte baisse des infanticides s'explique sans doute par l'avènement de moyens contraceptifs et de l'avortement.",
+     "a": "✅ VRAI\n• En Suisse : liés à l'illégitimité de la naissance",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 101"
+    },
+    {
+     "id": "crimino-vf-ch3-21",
+     "q": "Vrai ou faux ?\n\nAu XIXe siècle, environ un décès sur cinq n'était pas constaté par un médecin.",
+     "a": "✅ VRAI\n• → chiffre noir au début des séries",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 96"
+    },
+    {
+     "id": "crimino-vf-ch3-17",
+     "q": "Vrai ou faux ?\n\nLes commerces subissent des taux de criminalité nettement plus élevés que les particuliers.",
+     "a": "✅ VRAI\n• Cambriolages : 13–47 %/an vs 1–3 % des ménages",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 119"
+    },
+    {
+     "id": "crimino-vf-ch3-29",
+     "q": "Vrai ou faux ?\n\nLes cambriolages de domiciles sont répartis plus également dans la ville que les délits contre la personne.",
+     "a": "✅ VRAI\n• Mobilité des auteurs (Lausanne, Riva 1988)",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 126"
+    },
+    {
+     "id": "crimino-vf-ch3-18",
+     "q": "Vrai ou faux ?\n\nL'exemple de Winterthur montre que l'anonymat urbain explique mieux la répartition de la criminalité que la structure des occasions.",
+     "a": "❌ FAUX\n• L'inverse : structure des occasions > anonymat (contre Durkheim)",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 123"
+    },
+    {
+     "id": "crimino-vf-ch3-14",
+     "q": "Vrai ou faux ?\n\nAebi & Linde montrent que le PIB et le taux de chômage sont fortement corrélés avec l'évolution des homicides entre 1960 et 2010.",
+     "a": "❌ FAUX\n• PIB, % de jeunes, chômage : PAS corrélés",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 111"
+    },
+    {
+     "id": "crimino-vf-ch3-02",
+     "q": "Vrai ou faux ?\n\nSelon Gurr, la baisse des condamnations au XIXe siècle s'explique par une diminution des effectifs de police.",
+     "a": "❌ FAUX\n• Les effectifs de police ont AUGMENTÉ\n• On aurait donc attendu une hausse",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 92"
+    },
+    {
+     "id": "crimino-vf-ch3-11",
+     "q": "Vrai ou faux ?\n\nSelon Caneppele & Aebi, environ la moitié de la délinquance contemporaine (hors infractions routières) aurait lieu online.",
+     "a": "✅ VRAI\n• Délinquance online, hybride, offline",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 109"
+    },
+    {
+     "id": "crimino-vf-ch3-27",
+     "q": "Vrai ou faux ?\n\nL'ISRD-2 a mis en évidence une excellente cohérence entre délinquance autoreportée et statistiques policières.",
+     "a": "✅ VRAI\n• 31 pays, 2006",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 120"
+    },
+    {
+     "id": "crimino-vf-ch3-08",
+     "q": "Vrai ou faux ?\n\nDepuis les années 1990, lésions corporelles et homicides évoluent de manière parallèle en Europe occidentale.",
+     "a": "❌ FAUX\n• Lésions ↑ jusqu'au milieu des années 2000, homicides stables ou ↓\n• + de chances de survie",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 98"
+    },
+    {
+     "id": "crimino-vf-ch3-28",
+     "q": "Vrai ou faux ?\n\nSelon Archer et Gartner, la criminalité des grandes villes a fortement augmenté avec leur croissance au XXe siècle.",
+     "a": "❌ FAUX\n• Forte DIMINUTION\n• Fonction de centre > nombre d'habitants",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 122"
+    },
+    {
+     "id": "crimino-vf-ch3-30",
+     "q": "Vrai ou faux ?\n\nLes études montrent une corrélation positive entre l'assistance sociale aux familles pauvres et la criminalité.",
+     "a": "❌ FAUX\n• Corrélation NÉGATIVE\n• − traumatismes, meilleur milieu éducatif",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 128"
+    },
+    {
+     "id": "crimino-vf-ch3-24",
+     "q": "Vrai ou faux ?\n\nLe taux élevé d'homicides aux États-Unis s'explique surtout par un nombre exceptionnel d'homicides entre partenaires intimes.",
+     "a": "❌ FAUX\n• Homicides intrafamiliaux ≈ autres pays occidentaux\n• Excès : milieux armés, trafic de drogue",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 102"
+    },
+    {
+     "id": "crimino-vf-ch3-04",
+     "q": "Vrai ou faux ?\n\nSelon Durkheim, la société moderne se fonde sur la solidarité mécanique.",
+     "a": "❌ FAUX\n• Moderne : solidarité ORGANIQUE\n• Traditionnelle : mécanique",
+     "tags": [
+      "vrai-faux 3",
+      "faux"
+     ],
+     "source": "p. 90"
+    },
+    {
+     "id": "crimino-vf-ch3-23",
+     "q": "Vrai ou faux ?\n\nLes victimes d'une agression à l'arme blanche ont de meilleures chances de survie que celles d'une agression à l'arme à feu.",
+     "a": "✅ VRAI\n• Accès aux armes à feu → + d'homicides",
+     "tags": [
+      "vrai-faux 3",
+      "vrai"
+     ],
+     "source": "p. 102"
+    }
+   ]
+  },
+  {
+   "id": "crimino-ch4",
+   "name": "Chapitre 4 – Criminalité et pluralisme culturel",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch4",
+   "category": "Chapitre 4",
+   "description": "40 cartes en mots-clés : comparaisons immigrés/autochtones, discrimination (victimes, police, justice), évolution depuis 1945, explications, immigrés victimes.",
+   "cards": [
+    {
+     "id": "crimino-ch4-001",
+     "q": "Immigrés et criminalité aux États-Unis : constat classique ?",
+     "a": "• Sellin (1938) : immigrés pas surreprésentés\n• Expliqué par la classe sociale (Ross 1937)\n• + structure écologique des quartiers pauvres (Shaw & McKay)\n• Europe : minorités immigrées depuis quelques décennies seulement",
+     "tags": [
+      "4.1 introduction"
+     ],
+     "source": "p. 143-144"
+    },
+    {
+     "id": "crimino-ch4-002",
+     "q": "Pourquoi est-il difficile de comparer immigrés et autochtones ?",
+     "a": "• Nationalité ≠ origine (jeunes naturalisés = nationaux)\n• Numérateur : tous les étrangers mis en cause (touristes, frontaliers, requérants, sans-papiers)\n• Dénominateur : résidents seulement → taux surestimés\n• Fiable seulement si mêmes personnes en haut et en bas",
+     "tags": [
+      "4.2 comparaisons"
+     ],
+     "source": "p. 144-145"
+    },
+    {
+     "id": "crimino-ch4-003",
+     "q": "Condamnés étrangers « résidents » en Suisse : qui sont-ils vraiment ?",
+     "a": "• 43 % étaient requérants d'asile ou sans autorisation de séjour durable (Storz 1996)\n• Une adresse locale suffit pour être compté résident\n• → statut de séjour décisif",
+     "tags": [
+      "4.2 comparaisons"
+     ],
+     "source": "p. 145"
+    },
+    {
+     "id": "crimino-ch4-004",
+     "q": "Validité différentielle ?",
+     "a": "• Un indicateur mesure moins bien un groupe qu'un autre\n• Victimes/police discriminatoires → surestimation\n• Sous-déclaration dans les sondages → sous-estimation\n• À vérifier pour chaque source",
+     "tags": [
+      "4.2 comparaisons"
+     ],
+     "source": "p. 145, 149"
+    },
+    {
+     "id": "crimino-ch4-005",
+     "q": "Comment les victimes identifient-elles l'origine de l'auteur ?",
+     "a": "• Langue ou accent : 63 %\n• Apparence : 54 % (Killias et al. 2000)\n• Données nationales : USA, Angleterre, Suisse seulement",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 146"
+    },
+    {
+     "id": "crimino-ch4-006",
+     "q": "Statistiques policières vs sondages de victimisation : origine des auteurs ?",
+     "a": "• Concordance très élevée (Hindelang 1978, Braithwaite 1981, Smith 1997)\n• → pas de biais massif de la police\n• Hausse des infractions d'étrangers depuis le milieu des années 1980",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 146-147"
+    },
+    {
+     "id": "crimino-ch4-007",
+     "q": "Pourquoi les victimes ne dénoncent-elles pas selon l'origine de l'auteur ?",
+     "a": "• Critères individualistes : gravité des pertes, avantages (assurance), inconvénients (réputation)\n• Caractéristiques de l'auteur : pèsent peu\n• Pas d'influences racistes consistantes",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 147"
+    },
+    {
+     "id": "crimino-ch4-008",
+     "q": "Vol à l'étalage : expériences sur la discrimination ?",
+     "a": "• Fribourg-en-Brisgau (Blankenburg 1969) : clients alertent + souvent si le « voleur » (acteur) a l'air étranger\n• Mais observateurs non concernés réagissent peu\n• Personnel des magasins : pas de discrimination (Hindelang 1974 ; Stephani 1968, Suisse)",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 147"
+    },
+    {
+     "id": "crimino-ch4-009",
+     "q": "Délinquance autoreportée des jeunes immigrés : quel problème ?",
+     "a": "• Jeunes Turcs : déclarent moins (Schumann et al. 1987 ; Suisse 1992)\n• Pays-Bas : Turcs et Marocains sous-déclarent (honneur), pas les Surinamais\n• → validité différentielle des sondages",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 148-149"
+    },
+    {
+     "id": "crimino-ch4-010",
+     "q": "La police discrimine-t-elle au début du processus ?",
+     "a": "• Victimes = 1re source d'info de la police → peu de discrimination au départ\n• Reading et Slough : contrôles pondérés par la présence dans la rue → pas disproportionnés (Waddington/Stenson/Don 2004)\n• Pays-Bas : issue de l'enquête indépendante de l'origine (Junger-Tas 1985)",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 149"
+    },
+    {
+     "id": "crimino-ch4-011",
+     "q": "Pourquoi suivre une affaire de la police jusqu'au jugement ?",
+     "a": "• Une étape peut compenser une autre (Blumstein et al. 1983)\n• Ex. + de classements = police qui a mis en cause trop vite\n• → fichiers intégrés nécessaires",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 150"
+    },
+    {
+     "id": "crimino-ch4-012",
+     "q": "Walker (1988, Londres) : traitement des jeunes Noirs ?",
+     "a": "• Affaires + souvent classées\n• + souvent acquittés (15 vs 10 sur 100)\n• Mais + souvent peines fermes\n• Blancs : + d'admonitions de police (cautioning)\n• → pas de discrimination systématique",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 151"
+    },
+    {
+     "id": "crimino-ch4-013",
+     "q": "Van der Werff (Pays-Bas) et Petersilia (1985) ?",
+     "a": "• Étrangers : + de classements (53 vs 44 %)\n• Mais + de détention provisoire et de peines fermes (58 vs 38 %)\n• Cause : pas de domicile légal\n• Petersilia : favorisés au début, + sévérité au jugement",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 151"
+    },
+    {
+     "id": "crimino-ch4-014",
+     "q": "Expérience de Winkel (Pays-Bas) ?",
+     "a": "• 93 acteurs : moitié Surinamais, moitié autochtones\n• Interrogatoires filmés (vol de walkman)\n• Peu de différences de traitement ni de résultat\n• Plus tard : rôle cardinal de la communication non verbale",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 153"
+    },
+    {
+     "id": "crimino-ch4-015",
+     "q": "Attitudes des minorités envers la police ?",
+     "a": "• Manchester : peu de différences Noirs/Blancs chez les jeunes (tous critiques)\n• Différences + marquées après 40 ans\n• Suisse : immigrés récents → image + positive que les nationaux (comparaison avec la police du pays d'origine)",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 153"
+    },
+    {
+     "id": "crimino-ch4-016",
+     "q": "La justice discrimine-t-elle les étrangers ?",
+     "a": "• Variables contrôlées → non : Autriche, Allemagne (parquet), Neuchâtel (mineurs, Queloz 1986)\n• Hood 1992 (Angleterre) : 80 % de la surreprésentation des Noirs expliqués par les caractéristiques des cas",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 154-155"
+    },
+    {
+     "id": "crimino-ch4-017",
+     "q": "Pourquoi moins d'immigrés condamnés que mis en cause ?",
+     "a": "• Logique de la procédure (pas une correction de la police)\n• Délits contre la personne : preuves difficiles\n• Immigrés contestent + souvent les faits\n• → + de classements faute de preuves",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 154"
+    },
+    {
+     "id": "crimino-ch4-018",
+     "q": "Détention provisoire et peines des étrangers en Suisse ?",
+     "a": "• Détention provisoire + fréquente : danger de fuite (sans domicile)\n• Peines : aucune inégalité en faveur des Suisses\n• Étude de 4 cas soumis à des juges (Egli) : seul l'excès de vitesse puni + lourdement chez l'étranger",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 154-156"
+    },
+    {
+     "id": "crimino-ch4-019",
+     "q": "Synthèse : discrimination systématique ?",
+     "a": "• Pas de preuve en Europe\n• USA : Wilbanks → « mythe »\n• Tout attribuer à la discrimination = réductionnisme\n• Fait oublier les vraies questions (intégration, discriminations quotidiennes)",
+     "tags": [
+      "4.3 discrimination ?"
+     ],
+     "source": "p. 156"
+    },
+    {
+     "id": "crimino-ch4-020",
+     "q": "Lombroso et les études d'après-guerre sur les migrants ?",
+     "a": "• Lombroso (1895) : sélection négative → + d'infractions\n• Bader (1949) : réfugiés en Allemagne pas + criminels malgré la misère\n• Neumann (1963, Zurich), Genève : idem\n• Ferracuti (1968) : idem en Europe, sauf France",
+     "tags": [
+      "4.4 évolution"
+     ],
+     "source": "p. 157-158"
+    },
+    {
+     "id": "crimino-ch4-021",
+     "q": "Années « paisibles » (1960–1970) : constat ?",
+     "a": "• Barbagli : immigrés autant ou − criminels que les autochtones\n• + présents : vie/intégrité, mœurs, parfois vols\n• − présents : circulation, droit pénal économique (pas de positions « à risque »)\n• Personne ne supposait une justice favorable → situation réelle",
+     "tags": [
+      "4.4 évolution"
+     ],
+     "source": "p. 158"
+    },
+    {
+     "id": "crimino-ch4-022",
+     "q": "Années « difficiles » : évolution ?",
+     "a": "• Part d'étrangers parmi les suspects ↑ depuis les années 1970 (France, Allemagne, Suisse), puis 1990\n• Hausse > croissance de la population étrangère\n• Allemagne : aussi les immigrés germanophones de l'Est\n• Discrimination peu crédible (tendances parallèles partout)",
+     "tags": [
+      "4.4 évolution"
+     ],
+     "source": "p. 158-160"
+    },
+    {
+     "id": "crimino-ch4-023",
+     "q": "Contexte de la migration depuis le choc pétrolier ?",
+     "a": "• Avant : quiconque voulait s'installer trouvait du travail\n• Après : chômage, voies légales fermées\n• Restent : requérants d'asile, clandestins\n• USA : Mexicains ≈ Européens d'avant 1970 → pas de criminalité élevée (Lee & Martinez 2009)",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 161"
+    },
+    {
+     "id": "crimino-ch4-024",
+     "q": "Requérants d'asile : taux de condamnation ?",
+     "a": "• Hommes 18–29 ans : 15 %\n• vs 4 % étrangers résidents, 3 % Suisses (OFS)\n• Pas de perspective d'établissement ni de retour → calcul à court terme",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 161-162"
+    },
+    {
+     "id": "crimino-ch4-025",
+     "q": "Requérants d'asile à Zurich et Genève (Schenker/Herrmann/Killias 2004) ?",
+     "a": "• Près d'un tiers enregistrés par la police dans les 12 mois\n• Foyers : victimisation élevée\n• Revenus n'améliorent rien (Killias & Vuille 2005)\n• Renvoi : efficacité limitée",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 162"
+    },
+    {
+     "id": "crimino-ch4-026",
+     "q": "Criminalité transfrontalière depuis 1990 ?",
+     "a": "• Ouverture des frontières de l'Est\n• Marché d'« exportation » de biens volés (voitures, puis cambriolages)\n• Zurich : cambrioleurs suisses −59 %, étrangers +237 % (depuis 1980)\n• Explique l'absence de baisse des cambriolages en Europe",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 162-163"
+    },
+    {
+     "id": "crimino-ch4-027",
+     "q": "Marchés illégaux et immigrés récents ?",
+     "a": "• Pas d'emploi légal → « emplois » illégaux (drogue, recel, prostitution)\n• Héroïne : Turcs, puis Albanais ; cocaïne : réseaux africains\n• → « criminalité transfrontalière » plutôt que « d'immigrés »",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 163-164"
+    },
+    {
+     "id": "crimino-ch4-028",
+     "q": "Théorie du conflit de cultures (Sellin 1938) ?",
+     "a": "• Inspirée de Sutherland\n• Normes du pays d'origine vs normes du pays d'accueil → délit\n• Ex. mari kabyle (adultère), père sicilien (honneur)",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 164-165"
+    },
+    {
+     "id": "crimino-ch4-029",
+     "q": "Critiques du conflit de cultures ?",
+     "a": "• Kornhauser 1978\n• Wrong 1961 : « conception sursocialisée de l'homme »\n• Consensus entre cultures sur la gravité des délits (Sellin & Wolfgang)\n• Sous-culture de la violence (Wolfgang & Ferracuti) : tautologique, infalsifiable",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 165-166"
+    },
+    {
+     "id": "crimino-ch4-030",
+     "q": "Religion et délinquance des jeunes ?",
+     "a": "• + religieux → − déviant (Agnew)\n• Vrai pour les jeunes chrétiens en Allemagne\n• Jeunes musulmans : + d'infractions déclarées (Wetzels & Brettfeld 2003)\n• → normes de masculinité",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 166"
+    },
+    {
+     "id": "crimino-ch4-031",
+     "q": "La culture comme « coût » de l'infraction ?",
+     "a": "• Asie : responsabilité collective, toute la famille touchée → frein (Zhang & Messner 1995)\n• Faible criminalité des Asiatiques (Angleterre, USA) malgré conditions pénibles\n• Culture : + les coûts que le catalogue des interdits",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 166-167"
+    },
+    {
+     "id": "crimino-ch4-032",
+     "q": "Deuxième génération : constat ?",
+     "a": "• Terme de Dorothy Krall (Yale, années 1930)\n• Europe : intérêt depuis les années 1970 (immigration ralentie, + d'ados étrangers)\n• Taux > parents et > autochtones",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 167"
+    },
+    {
+     "id": "crimino-ch4-033",
+     "q": "Étude de Pittsburgh (Farrington & Loeber 2001) ?",
+     "a": "• 24 facteurs de risque contrôlés\n• Poids de la race fortement réduit\n• Mais pas éliminé : 21 % des garçons noirs poursuivis avant 16 ans",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 168"
+    },
+    {
+     "id": "crimino-ch4-034",
+     "q": "Recrues suisses 1997 : violence selon l'origine ?",
+     "a": "• Ex-Yougoslavie, Turquie, Proche-Orient : 3× + de violence grave que les Suisses\n• Abus physiques/sexuels subis ~2× + souvent\n• Traumatismes de l'enfance → violence\n• Naturalisés = bien intégrés → sans doute pire chez les autres",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 169-170"
+    },
+    {
+     "id": "crimino-ch4-035",
+     "q": "Hoffmann-Nowotny (1973) : Italiens à Zurich ?",
+     "a": "• Ambitions modestes, projet de retour (souvent illusoire)\n• Référence : région d'origine\n• 2e génération : se compare aux autochtones → tensions (anomie, Merton)\n• Explique : 1re génération basse, 2e haute",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 170-171"
+    },
+    {
+     "id": "crimino-ch4-036",
+     "q": "École et famille des jeunes immigrés ?",
+     "a": "• École : rôle cardinal (accès au travail)\n• Junger 1990 : sur-criminalité subsiste à conditions égales\n• + de familles monoparentales et recomposées\n• Enfants « tuteurs » de leurs parents (langue)\n• Droit de l'immigration retarde le regroupement",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 171-172"
+    },
+    {
+     "id": "crimino-ch4-037",
+     "q": "ISRD : jeunes des Balkans en Suisse vs restés au pays ?",
+     "a": "• En Suisse : taux bien + élevés que les jeunes Suisses\n• Restés dans les Balkans : taux + bas → pas de criminalité importée\n• Punitions corporelles + fréquentes chez les immigrés qu'au pays\n• → tensions de la migration",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 172-174"
+    },
+    {
+     "id": "crimino-ch4-038",
+     "q": "Jeunes immigrés : pour quels délits l'écart est-il le plus grand ?",
+     "a": "• Violence : écart important\n• Vol : faible\n• Délits mineurs : nul\n• Un parent (surtout le père) né en Suisse → un peu mieux",
+     "tags": [
+      "4.4.3 explications"
+     ],
+     "source": "p. 174"
+    },
+    {
+     "id": "crimino-ch4-039",
+     "q": "Les immigrés sont-ils davantage victimes ?",
+     "a": "• Victimologie classique (Von Hentig, Schafer ; déjà Aristote) : proie facile → largement infirmée\n• Angleterre : risque + élevé des Noirs/Asiatiques disparaît si quartier, âge… contrôlés\n• Allemagne/Suisse : risque, dénonciation et peur comparables",
+     "tags": [
+      "4.5 victimes"
+     ],
+     "source": "p. 174-176"
+    },
+    {
+     "id": "crimino-ch4-040",
+     "q": "Sondage FRA 2009 (minorités dans l'UE) ?",
+     "a": "• 23 500 personnes, 27 pays\n• Victimes : 33 % Afrique subsaharienne, 32 % Roms, 26 % Afrique du Nord\n• Beaucoup ne dénoncent pas\n• Biais : marche aléatoire dans les quartiers de concentration",
+     "tags": [
+      "4.5 victimes"
+     ],
+     "source": "p. 175"
+    }
+   ]
+  },
+  {
+   "id": "crimino-vf-ch4",
+   "name": "Vrai ou faux – Chapitre 4",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch4",
+   "category": "Vrai ou faux",
+   "description": "30 affirmations type examen (15 vraies, 15 fausses). Verso : réponse, correction et page du livre.",
+   "cards": [
+    {
+     "id": "crimino-vf-ch4-10",
+     "q": "Vrai ou faux ?\n\nSelon Walker (Londres), les jeunes Noirs étaient moins souvent acquittés que les jeunes Blancs.",
+     "a": "❌ FAUX\n• PLUS souvent acquittés (15 vs 10 sur 100)\n• Mais + souvent peines fermes",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 151"
+    },
+    {
+     "id": "crimino-vf-ch4-29",
+     "q": "Vrai ou faux ?\n\nSelon Hoffmann-Nowotny, les immigrés italiens à Zurich prenaient comme référence les conditions de vie de leur région d'origine.",
+     "a": "✅ VRAI\n• Ambitions modestes, projet de retour\n• 2e génération : se compare aux autochtones",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 171"
+    },
+    {
+     "id": "crimino-vf-ch4-14",
+     "q": "Vrai ou faux ?\n\nLe nombre « trop faible » d'immigrés condamnés par rapport aux mis en cause prouve que la police les met en cause trop vite.",
+     "a": "❌ FAUX\n• Logique de la procédure : délits contre la personne, faits contestés → classements faute de preuves",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 154"
+    },
+    {
+     "id": "crimino-vf-ch4-15",
+     "q": "Vrai ou faux ?\n\nEn Suisse, les étrangers sont plus souvent placés en détention provisoire que les nationaux, surtout en raison du danger de fuite.",
+     "a": "✅ VRAI\n• Absence de domicile stable",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 154"
+    },
+    {
+     "id": "crimino-vf-ch4-26",
+     "q": "Vrai ou faux ?\n\nChez les jeunes musulmans en Allemagne, une religiosité plus forte va de pair avec moins de délits déclarés.",
+     "a": "❌ FAUX\n• L'inverse (Wetzels & Brettfeld 2003)\n• Normes de masculinité\n• Vrai pour les jeunes chrétiens",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 166"
+    },
+    {
+     "id": "crimino-vf-ch4-03",
+     "q": "Vrai ou faux ?\n\nSelon les sondages de victimisation, les victimes identifient le plus souvent l'origine de l'auteur par sa langue ou son accent.",
+     "a": "✅ VRAI\n• 63 % (apparence : 54 %)",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 146"
+    },
+    {
+     "id": "crimino-vf-ch4-09",
+     "q": "Vrai ou faux ?\n\nPour savoir s'il y a discrimination, il faut suivre les affaires de la dénonciation à la police jusqu'au jugement.",
+     "a": "✅ VRAI\n• Une étape peut compenser l'autre (Blumstein et al. 1983)\n• Fichiers intégrés",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 150"
+    },
+    {
+     "id": "crimino-vf-ch4-17",
+     "q": "Vrai ou faux ?\n\nDans l'étude suisse des quatre cas soumis à des juges, seul l'excès de vitesse était puni plus lourdement quand le prévenu était étranger.",
+     "a": "✅ VRAI\n• Viol, cambriolage, détournement : pas de différence significative",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 156"
+    },
+    {
+     "id": "crimino-vf-ch4-16",
+     "q": "Vrai ou faux ?\n\nSelon Hood (1992), la surreprésentation des Noirs dans les prisons anglaises s'explique surtout par la discrimination des juges.",
+     "a": "❌ FAUX\n• 80 % expliqués par les caractéristiques des cas",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 155"
+    },
+    {
+     "id": "crimino-vf-ch4-20",
+     "q": "Vrai ou faux ?\n\nDans les années 1960, les immigrés étaient surreprésentés dans la circulation routière et le droit pénal économique.",
+     "a": "❌ FAUX\n• SOUS-représentés : moindre accès aux positions « à risque »",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 158"
+    },
+    {
+     "id": "crimino-vf-ch4-12",
+     "q": "Vrai ou faux ?\n\nL'expérience de Winkel avec des acteurs surinamais et autochtones a révélé un traitement policier nettement plus dur envers les Surinamais.",
+     "a": "❌ FAUX\n• Peu de différences de traitement ni de résultat\n• Rôle de la communication non verbale",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 153"
+    },
+    {
+     "id": "crimino-vf-ch4-19",
+     "q": "Vrai ou faux ?\n\nAprès 1945, Bader a constaté que les réfugiés en Allemagne n'étaient pas plus criminels que les autochtones, malgré leurs difficultés matérielles.",
+     "a": "✅ VRAI\n• Bader 1949 ; Neumann 1963 (Zurich) : idem",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 157"
+    },
+    {
+     "id": "crimino-vf-ch4-27",
+     "q": "Vrai ou faux ?\n\nLes immigrés asiatiques en Angleterre et aux États-Unis présentent des taux de criminalité particulièrement bas.",
+     "a": "✅ VRAI\n• Responsabilité collective : coûts pour toute la famille (Zhang & Messner)",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 167"
+    },
+    {
+     "id": "crimino-vf-ch4-23",
+     "q": "Vrai ou faux ?\n\nÀ Zurich, le nombre de cambrioleurs suisses a baissé alors que celui des cambrioleurs étrangers a fortement augmenté.",
+     "a": "✅ VRAI\n• −59 % vs +237 %\n• Marché d'exportation vers l'Est",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 163"
+    },
+    {
+     "id": "crimino-vf-ch4-02",
+     "q": "Vrai ou faux ?\n\nLa proportion d'étrangers parmi les condamnés est un bon indicateur de la criminalité de la population étrangère résidente.",
+     "a": "❌ FAUX\n• Numérateur : aussi touristes, frontaliers, requérants, sans-papiers\n• Dénominateur : résidents seulement → surestimation",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 144-145"
+    },
+    {
+     "id": "crimino-vf-ch4-18",
+     "q": "Vrai ou faux ?\n\nLombroso estimait que les migrants représentaient une sélection positive et commettaient donc peu d'infractions.",
+     "a": "❌ FAUX\n• Sélection NÉGATIVE (biologique) → + d'infractions",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 157"
+    },
+    {
+     "id": "crimino-vf-ch4-21",
+     "q": "Vrai ou faux ?\n\nLa hausse de la part des étrangers parmi les suspects depuis 1990 dépasse de loin l'évolution de la population étrangère.",
+     "a": "✅ VRAI\n• Allemagne, Suisse, Europe occidentale",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 160"
+    },
+    {
+     "id": "crimino-vf-ch4-04",
+     "q": "Vrai ou faux ?\n\nLes sondages de victimisation montrent une forte divergence avec les statistiques policières quant à l'origine des auteurs.",
+     "a": "❌ FAUX\n• Concordance très élevée\n• → pas de biais massif de la police",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 146-147"
+    },
+    {
+     "id": "crimino-vf-ch4-06",
+     "q": "Vrai ou faux ?\n\nDans l'expérience de Fribourg-en-Brisgau, les clients alertaient moins souvent le personnel lorsque le « voleur » avait l'air étranger.",
+     "a": "❌ FAUX\n• PLUS souvent (Blankenburg 1969)\n• Soutient l'hypothèse de discrimination",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 147"
+    },
+    {
+     "id": "crimino-vf-ch4-22",
+     "q": "Vrai ou faux ?\n\nEn Suisse, les requérants d'asile de 18 à 29 ans ont un taux de condamnation comparable à celui des Suisses du même âge.",
+     "a": "❌ FAUX\n• 15 % vs 3 % (Suisses) et 4 % (étrangers résidents)",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 161-162"
+    },
+    {
+     "id": "crimino-vf-ch4-05",
+     "q": "Vrai ou faux ?\n\nLes victimes décident de dénoncer une infraction surtout selon des critères individualistes comme la gravité des pertes.",
+     "a": "✅ VRAI\n• + avantages (assurance) et inconvénients (réputation)\n• Origine de l'auteur : pèse peu",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 147"
+    },
+    {
+     "id": "crimino-vf-ch4-30",
+     "q": "Vrai ou faux ?\n\nLes jeunes vivant dans les pays balkaniques ont des taux de délinquance plus élevés que les jeunes immigrés des Balkans en Suisse.",
+     "a": "❌ FAUX\n• Taux + BAS au pays\n• → pas de criminalité importée, mais tensions de la migration",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 173"
+    },
+    {
+     "id": "crimino-vf-ch4-11",
+     "q": "Vrai ou faux ?\n\nAux Pays-Bas, les étrangers voient leurs affaires plus souvent classées, mais sont plus souvent condamnés à des peines fermes.",
+     "a": "✅ VRAI\n• Classement 53 vs 44 %\n• Peines fermes 58 vs 38 % (pas de domicile)",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 151"
+    },
+    {
+     "id": "crimino-vf-ch4-13",
+     "q": "Vrai ou faux ?\n\nEn Suisse, les immigrés récents ont une image plus positive de la police que les nationaux.",
+     "a": "✅ VRAI\n• Comparaison avec la police de leur pays d'origine (Killias 2001)",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 153"
+    },
+    {
+     "id": "crimino-vf-ch4-08",
+     "q": "Vrai ou faux ?\n\nL'étude de Reading et Slough a montré que la police contrôle les étrangers de façon disproportionnée.",
+     "a": "❌ FAUX\n• Pas disproportionné une fois pondéré par la présence dans la rue (Waddington et al. 2004)",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 149"
+    },
+    {
+     "id": "crimino-vf-ch4-25",
+     "q": "Vrai ou faux ?\n\nLa théorie de la sous-culture de la violence est critiquée comme tautologique et impossible à falsifier.",
+     "a": "✅ VRAI\n• Violence → sous-culture → violence",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 166"
+    },
+    {
+     "id": "crimino-vf-ch4-24",
+     "q": "Vrai ou faux ?\n\nLa théorie du conflit de cultures a été développée par Wolfgang et Ferracuti.",
+     "a": "❌ FAUX\n• Sellin (1938), inspiré de Sutherland\n• Wolfgang & Ferracuti : sous-culture de la violence",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 164-165"
+    },
+    {
+     "id": "crimino-vf-ch4-07",
+     "q": "Vrai ou faux ?\n\nAux Pays-Bas, les jeunes Turcs et Marocains tendent à sous-déclarer leurs délits dans les sondages, contrairement aux jeunes Surinamais.",
+     "a": "✅ VRAI\n• Honneur, image de la famille\n• → validité différentielle",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 148"
+    },
+    {
+     "id": "crimino-vf-ch4-28",
+     "q": "Vrai ou faux ?\n\nDans l'étude de Pittsburgh, le contrôle de nombreux facteurs de risque a fait disparaître entièrement l'effet de la race.",
+     "a": "❌ FAUX\n• Fortement réduit mais PAS éliminé\n• 21 % des garçons noirs poursuivis avant 16 ans",
+     "tags": [
+      "vrai-faux 4",
+      "faux"
+     ],
+     "source": "p. 168"
+    },
+    {
+     "id": "crimino-vf-ch4-01",
+     "q": "Vrai ou faux ?\n\nUne part importante des condamnés étrangers censés résider en Suisse étaient en réalité requérants d'asile ou sans autorisation de séjour durable.",
+     "a": "✅ VRAI\n• 43 % (Storz 1996)",
+     "tags": [
+      "vrai-faux 4",
+      "vrai"
+     ],
+     "source": "p. 145"
+    }
+   ]
+  },
+  {
+   "id": "crimino-ch5",
+   "name": "Chapitre 5 – Criminalité et facteurs démographiques",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch5",
+   "category": "Chapitre 5",
+   "description": "40 cartes en mots-clés : sexe, âge et criminalité, sous-représentation des femmes, surreprésentation des jeunes, classe sociale, victimisation (espace public, violence domestique, abus).",
+   "cards": [
+    {
+     "id": "crimino-ch5-001",
+     "q": "Quételet (1831) : sexe, âge et crime ?",
+     "a": "• Femmes : nettement moins de crimes\n• Pic vers 25 ans, puis baisse\n• Constat répété partout → recherche de théories",
+     "tags": [
+      "5.2.1 constats"
+     ],
+     "source": "p. 179"
+    },
+    {
+     "id": "crimino-ch5-002",
+     "q": "Courbe âge-criminalité dans le temps ?",
+     "a": "• Quasi inchangée depuis 150 ans (Hirschi & Gottfredson 1983)\n• Hausse abrupte au milieu de l'adolescence, pic vers 16–17 ans, puis baisse\n• Exception : délits exigeant un statut (col blanc)",
+     "tags": [
+      "5.2.1 constats"
+     ],
+     "source": "p. 180"
+    },
+    {
+     "id": "crimino-ch5-003",
+     "q": "Circulation routière : sexe et âge ?",
+     "a": "• Femmes condamnées nettement moins souvent (même au volant à égalité)\n• Condamnations ↓ avec l'âge, assez linéairement\n• Ivresse au volant : hommes 6× + (18 % vs 3 % dans la vie)\n• Ensemble de la LCR : 5×",
+     "tags": [
+      "5.2.1 constats"
+     ],
+     "source": "p. 181"
+    },
+    {
+     "id": "crimino-ch5-004",
+     "q": "Les femmes bénéficient-elles d'un traitement de faveur ?",
+     "a": "• Hypothèse ancienne (charges domestiques = atténuante)\n• Autoreportée : filles ≈ garçons, mais pour la resquille et le vol à l'étalage\n• Violence grave, cambriolages : garçons 4–5× +\n• → égalité limitée aux délits peu graves",
+     "tags": [
+      "5.2.2 biais ?"
+     ],
+     "source": "p. 181-182"
+    },
+    {
+     "id": "crimino-ch5-005",
+     "q": "Sondages de victimisation et justice : sexe de l'auteur ?",
+     "a": "• Part d'auteurs (jeunes) hommes ≈ statistiques (Suisse et ailleurs)\n• Antécédents contrôlés → différences de traitement minimes\n• Pas de clémence envers les femmes : Suisse, USA, Allemagne",
+     "tags": [
+      "5.2.2 biais ?"
+     ],
+     "source": "p. 182"
+    },
+    {
+     "id": "crimino-ch5-006",
+     "q": "Observation directe du vol à l'étalage (Buckle & Farrington 1984) ?",
+     "a": "• Clients suivis dans un magasin\n• Femmes 1,4 % vs hommes 2,8 % → hommes ~2× +\n• + de voleurs chez les + de 55 ans (austérité)\n• → écarts réels, pas un biais",
+     "tags": [
+      "5.2.2 biais ?"
+     ],
+     "source": "p. 182-183"
+    },
+    {
+     "id": "crimino-ch5-007",
+     "q": "Thèse de l'émancipation (Adler 1975) ?",
+     "a": "• Femmes se comporteraient comme les hommes si position socio-économique égale\n• Arguments : légère hausse depuis 1960, + de femmes condamnées en temps de guerre",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 183"
+    },
+    {
+     "id": "crimino-ch5-008",
+     "q": "Guerre : part des femmes condamnées de 10 % à 20 % ?",
+     "a": "• Problème du dénominateur (pourcentages)\n• 10/90 → 10/40 : femmes constantes, hommes ÷ 2\n• Hommes mobilisés → Code pénal militaire",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 183-184"
+    },
+    {
+     "id": "crimino-ch5-009",
+     "q": "Hausse des femmes condamnées depuis 1960 ?",
+     "a": "• Surtout circulation routière + stupéfiants\n• Femmes + actives dans la société\n• → structure des opportunités, pas émancipation criminelle",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 184"
+    },
+    {
+     "id": "crimino-ch5-010",
+     "q": "Femmes toxicodépendantes (prescription d'héroïne) ?",
+     "a": "• Autant de délits que les hommes pour financer l'addiction\n• Vol à l'étalage, recel, petit trafic de cannabis\n• Rarement brigandage ou violence",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 184"
+    },
+    {
+     "id": "crimino-ch5-011",
+     "q": "Part des femmes dans la criminalité au fil des siècles ?",
+     "a": "• Angleterre : max vers 1735 (> 40 %), 25 % en 1815, ~10 % début XXe\n• Lucerne, Zurich : 25–50 % des exécutés (XVIIe–XVIIIe)\n• Pas que la sorcellerie : vols de nécessité, infanticides, prostitution\n• → contredit la thèse de l'émancipation",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 185"
+    },
+    {
+     "id": "crimino-ch5-012",
+     "q": "Pourquoi la part des femmes a-t-elle baissé ?",
+     "a": "• Changement de la répression pénale\n• Sortis des codes : sorcellerie, adultère, prostitution\n• Disparus de la vie : infanticides, vols de misère\n• Nouveau : comportements masculins (ivresse au volant, bagarres, excès de vitesse)",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 185"
+    },
+    {
+     "id": "crimino-ch5-013",
+     "q": "Procédure pénale et part des femmes ?",
+     "a": "• Grandes différences même entre pays semblables (Suède/Norvège) ; Berne, Schaffhouse ~2× Genève\n• Légalité (tout poursuivre) → + de petits délits → + de femmes\n• Opportunité → − de femmes (Pays-Bas)\n• Art. 172ter CP (1995) : petits vols sur plainte → − de femmes",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 186-187"
+    },
+    {
+     "id": "crimino-ch5-014",
+     "q": "Thèse de l'émancipation : bilan ?",
+     "a": "• Perspective historique et géographique trop étroite\n• Études comparatives : rien de clair\n• + d'opportunités, mais pas l'explosion prédite\n• Sous-représentation indépendante de la condition sociale",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 187-188"
+    },
+    {
+     "id": "crimino-ch5-015",
+     "q": "Théorie « féministe » de la criminalité féminine ?",
+     "a": "• Abus et violences subis (Daly 1998)\n• Contribuent aux carrières criminelles\n• Mais causalité pas réductible à la victimisation\n• N'explique pas les fluctuations dans le temps et entre pays",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 188"
+    },
+    {
+     "id": "crimino-ch5-016",
+     "q": "Explication par la socialisation ?",
+     "a": "• Filles éduquées à la soumission, l'adaptation, le soin (care-takers)\n• Compatible : femmes + dépressions, névroses, psychotropes ; − accidents, alcoolisme\n• Mais différences d'éducation peu prouvées → pas totalement convaincant",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 188-189"
+    },
+    {
+     "id": "crimino-ch5-017",
+     "q": "Explication biologique : position des auteurs ?",
+     "a": "• Possible aussi (Pinker 2016) ; ne tranchent pas\n• Conséquences pratiques > origine\n• Femmes − agressives, + autocontrôle → leur confier des responsabilités",
+     "tags": [
+      "5.2.2 femmes"
+     ],
+     "source": "p. 189"
+    },
+    {
+     "id": "crimino-ch5-018",
+     "q": "Agressivité physique dès la petite enfance (Tremblay) ?",
+     "a": "• Apparaît vers la fin de la 1re année, pic fin de la 2e (prendre les jouets)\n• ↓ jusqu'au début de l'adolescence, puis ↑ jusqu'à 16–17 ans\n• Clés : patience + langage",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 190-191"
+    },
+    {
+     "id": "crimino-ch5-019",
+     "q": "Agressivité indirecte ?",
+     "a": "• Rumeurs, humiliation, exclusion du groupe\n• ↑ entre 4 et 10 ans, chez les filles comme chez les garçons\n• Forme d'agression + évoluée\n• Aujourd'hui aussi : cyberharcèlement",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 191"
+    },
+    {
+     "id": "crimino-ch5-020",
+     "q": "Agresseurs chroniques ?",
+     "a": "• Petit groupe : agressivité très élevée jamais maîtrisée\n• ~5–6 % des hommes → ~½ des délits (Wolfgang et al. 1972)\n• Moffitt (1993) : persistante toute la vie vs limitée à l'adolescence\n• Ignorés avant : échantillons d'ados, police centrée sur l'espace public",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 191-192"
+    },
+    {
+     "id": "crimino-ch5-021",
+     "q": "Théories du statut (Heintz, Greenberg 1979) ?",
+     "a": "• Adolescence prolongée = phénomène récent (Ancien Régime : départ du foyer vers 10 ans)\n• Jeunes exclus du travail, mariage, droits civiques\n• Nouvelles incriminations : droit des mineurs, alcool, sexualité (status offences)",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 192-193"
+    },
+    {
+     "id": "crimino-ch5-022",
+     "q": "Critique des théories du statut ?",
+     "a": "• Jeunes surreprésentés aussi dans vols, cambriolages, atteintes à la personne\n• Pic « rajeuni » (25 ans chez Quételet → 16–17 ans)\n• = indicateurs différents (statistiques judiciaires vs policières/autoreportées)",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 193"
+    },
+    {
+     "id": "crimino-ch5-023",
+     "q": "Hirschi & Gottfredson : pourquoi la délinquance baisse-t-elle avec l'âge ?",
+     "a": "• Aucune théorie convaincante\n• Ni la force physique ni le mariage : l'âge seul\n• « Douche froide » : pas un fait social durkheimien",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 194"
+    },
+    {
+     "id": "crimino-ch5-024",
+     "q": "Majorité et fin de la délinquance : hypothèse ?",
+     "a": "• Conséquences pénales et sociales + sensibles dès la majorité\n• Banlieues françaises : jeunes se vantent d'impunité (Carra 1999)\n• Saint-Gall : 42 % pensent n'avoir rien à craindre de la police (mineurs)\n• Prévalence ↓ + vite que l'incidence avec l'âge",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 194"
+    },
+    {
+     "id": "crimino-ch5-025",
+     "q": "Théorie du contrôle social (Hirschi 1969) ?",
+     "a": "• Délinquance = liens sociaux affaiblis → contrôle bas\n• Liens : attachement (parents, école, amis), participation (activités), valeurs conventionnelles\n• Contrôle direct + interne + « qu'en-dira-t-on » (stake in conformity)\n• Puis autocontrôle (Gottfredson & Hirschi 1990)",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 195-196"
+    },
+    {
+     "id": "crimino-ch5-026",
+     "q": "Démographie et criminalité ?",
+     "a": "• Dépend du poids des classes d'âge « criminelles »\n• Blumstein : hausse 1960–70 ↔ baby-boom\n• Baisse aux USA (1990) ↔ dénatalité depuis 1965\n• ~20 ans du baby-boom au « crimi-boom » (Kuhn)",
+     "tags": [
+      "5.2.3 jeunes"
+     ],
+     "source": "p. 196"
+    },
+    {
+     "id": "crimino-ch5-027",
+     "q": "Pauvreté et crime : apport de Sutherland et Merton ?",
+     "a": "• « Classes dangereuses » (Frégier 1840)\n• Pays très pauvres sans criminalité anormale (Inde, castes)\n• → pas le manque de biens, mais la tension due à la structure sociale",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 197"
+    },
+    {
+     "id": "crimino-ch5-028",
+     "q": "Théorie de l'anomie de Merton ?",
+     "a": "• Décalage entre buts culturels (réussite) et moyens légitimes\n• Besoins structurés par la culture (≠ illimités comme chez Durkheim)\n• Micro (individus) ≠ Durkheim macro (sociétés)\n• Crime + fréquent dans les classes inférieures",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 197-198"
+    },
+    {
+     "id": "crimino-ch5-029",
+     "q": "Prolongements de la théorie de Merton ?",
+     "a": "• Anomie institutionnelle (Messner & Rosenfeld) : primauté du succès économique aux USA ; soutien mitigé\n• Cloward & Ohlin : moyens illégitimes aussi inégalement répartis\n• 3 sous-cultures : criminelle (acquisitive), conflictuelle (violence), de retraite (drogue, alcool)",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 198"
+    },
+    {
+     "id": "crimino-ch5-030",
+     "q": "Merton, Agnew et la criminalité économique ?",
+     "a": "• Ironie : Merton explique mieux la criminalité économique (Opp 1975)\n• Entrepreneurs en difficulté → moyens illicites\n• Agnew (1992) : délinquance réduit la tension, bénéfices pas forcément matériels\n• « Gens du geste » (violence) vs « gens de la parole » (crimes économiques)",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 199"
+    },
+    {
+     "id": "crimino-ch5-031",
+     "q": "Le lien classe sociale-crime est-il un mythe ?",
+     "a": "• Discrimination par la justice (Sack) ; « Chi ruba poco va in galera… »\n• Autoreportée : pas de lien\n• Tittle/Villemez/Smith (1978) : « mythe »",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 200"
+    },
+    {
+     "id": "crimino-ch5-032",
+     "q": "Critique de Braithwaite (1981) ?",
+     "a": "• Victimisation concentrée dans les quartiers pauvres\n• Indicateurs de l'origine sociale discutables\n• Mesurer par le statut scolaire (futur statut) → lien substantiel",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 201"
+    },
+    {
+     "id": "crimino-ch5-033",
+     "q": "Déclassement social et délinquance ?",
+     "a": "• Tübingen : détenus + souvent déclassés\n• Zurich (Buchmann) : jeunes aisés + mauvais résultats → + de délits (surtout mère ambitieuse)\n• ISRD-1 : formation sous le statut des parents → 2× + violence et drogue",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 202"
+    },
+    {
+     "id": "crimino-ch5-034",
+     "q": "Pittsburgh : « dosage » des variables ?",
+     "a": "• Facteurs de risque faibles : +3 % (aisés), 14 % (populaire), 51 % (public housing)\n• Environnement extrême OU cumul de facteurs → évolution compromise\n• Peu de variance → pas de corrélation\n• Conclusion : ne pas supprimer la classe sociale ; ados : école > statut familial",
+     "tags": [
+      "5.3 classe sociale"
+     ],
+     "source": "p. 203-204"
+    },
+    {
+     "id": "crimino-ch5-035",
+     "q": "Victimisation dans l'espace public : qui et pourquoi ?",
+     "a": "• Hommes et jeunes + victimes → ressemble aux auteurs\n• Style de vie : sorties nocturnes, quartiers chauds\n• ISRD : victimisation ↔ propre délinquance + drogue\n• Revenu et formation ↑ → risque ↑",
+     "tags": [
+      "5.4 victimisation"
+     ],
+     "source": "p. 204-205"
+    },
+    {
+     "id": "crimino-ch5-036",
+     "q": "Sondage suisse 1998 : agressions physiques et sexuelles ?",
+     "a": "• Physique : ↑ temps hors domicile, bars/discothèques ; hommes qui se sentent capables de se défendre\n• Sexuelle : jeune âge + présence dans l'espace public → « fatalité »\n• Europe : + d'inconnus, surtout tentatives ; USA : campus + alcool",
+     "tags": [
+      "5.4 victimisation"
+     ],
+     "source": "p. 205-206"
+    },
+    {
+     "id": "crimino-ch5-037",
+     "q": "Violence domestique : constats des sondages ?",
+     "a": "• IVAWS (11 pays) : + de violences d'inconnus que du partenaire ; majorité amis/connaissances\n• Ex-partenaires > partenaires actuels\n• Annuel : 10–20 % mineure, 2–5 % grave ; vie entière rarement > 20 %\n• Forte répétition",
+     "tags": [
+      "5.4 victimisation"
+     ],
+     "source": "p. 206-208"
+    },
+    {
+     "id": "crimino-ch5-038",
+     "q": "Meilleur prédicteur de la violence domestique ?",
+     "a": "• Partenaire violent envers des tiers\n• Risque ×2 (Mozambique) à ×12 (Suisse)\n• Dépend + du partenaire que de la femme\n• Séparation = solution la + efficace ; traitements « anti-violence » souvent inutiles",
+     "tags": [
+      "5.4 victimisation"
+     ],
+     "source": "p. 207-208"
+    },
+    {
+     "id": "crimino-ch5-039",
+     "q": "Homicides dans la sphère privée ?",
+     "a": "• Europe occidentale : > ½ entre personnes qui se connaissent ; USA : surtout inconnus\n• Femmes : ~10 % des victimes (pays violents) → jusqu'à 50 % (Europe occ.)\n• Souvent quand la femme veut rompre\n• Suisse : armes à feu → homicides intrafamiliaux et homicides-suicides",
+     "tags": [
+      "5.4 victimisation"
+     ],
+     "source": "p. 209-210"
+    },
+    {
+     "id": "crimino-ch5-040",
+     "q": "Abus envers les enfants ?",
+     "a": "• Physiques : en baisse ; milieux modestes, familles dissociées\n• Sexuels : surtout pas en famille ; 40 % des Suissesses avant 16 ans (adulte connu 18 %, autre enfant 21 %, inconnu 14 %)\n• Risque le + faible : vivre avec ses deux parents biologiques",
+     "tags": [
+      "5.4 victimisation"
+     ],
+     "source": "p. 210-213"
+    }
+   ]
+  },
+  {
+   "id": "crimino-vf-ch5",
+   "name": "Vrai ou faux – Chapitre 5",
+   "subject": "Criminologie",
+   "folder": "crimino-dossier-ch5",
+   "category": "Vrai ou faux",
+   "description": "30 affirmations type examen (15 vraies, 15 fausses). Verso : réponse, correction et page du livre.",
+   "cards": [
+    {
+     "id": "crimino-vf-ch5-15",
+     "q": "Vrai ou faux ?\n\nMalgré la multiplication des occasions offertes aux femmes, l'explosion de la criminalité féminine prédite par Adler ne s'est pas produite.",
+     "a": "✅ VRAI\n• Sous-représentation indépendante de la condition sociale",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 188"
+    },
+    {
+     "id": "crimino-vf-ch5-24",
+     "q": "Vrai ou faux ?\n\nSelon Merton, les besoins de l'homme sont illimités par nature.",
+     "a": "❌ FAUX\n• Structurés par des valeurs culturelles\n• Besoins illimités : Durkheim",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 197-198"
+    },
+    {
+     "id": "crimino-vf-ch5-09",
+     "q": "Vrai ou faux ?\n\nLes femmes toxicodépendantes commettent autant de délits que les hommes pour financer leur addiction.",
+     "a": "✅ VRAI\n• Vol à l'étalage, recel, petit trafic\n• Rarement violence",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 184"
+    },
+    {
+     "id": "crimino-vf-ch5-08",
+     "q": "Vrai ou faux ?\n\nLa hausse de la part des femmes condamnées pendant la guerre reflète une augmentation de la criminalité féminine.",
+     "a": "❌ FAUX\n• Problème du dénominateur : hommes mobilisés (Code pénal militaire)\n• 10/90 → 10/40",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 183-184"
+    },
+    {
+     "id": "crimino-vf-ch5-21",
+     "q": "Vrai ou faux ?\n\nSelon le sondage saint-gallois, 42 % des jeunes estiment n'avoir rien à craindre de la police parce qu'ils sont mineurs.",
+     "a": "✅ VRAI\n• Walser & Killias 2009\n• Question de la prévention générale",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 194"
+    },
+    {
+     "id": "crimino-vf-ch5-25",
+     "q": "Vrai ou faux ?\n\nPour Cloward et Ohlin, la sous-culture de retraite se caractérise par le repli sur soi et la consommation de drogues et d'alcool.",
+     "a": "✅ VRAI\n• + criminelle (acquisitive), conflictuelle (violence)",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 198"
+    },
+    {
+     "id": "crimino-vf-ch5-05",
+     "q": "Vrai ou faux ?\n\nL'observation directe de Buckle et Farrington montre que les hommes commettent environ deux fois plus de vols à l'étalage que les femmes.",
+     "a": "✅ VRAI\n• 2,8 % vs 1,4 % des clients",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 183"
+    },
+    {
+     "id": "crimino-vf-ch5-22",
+     "q": "Vrai ou faux ?\n\nSelon Hirschi et Gottfredson, c'est le mariage qui explique le déclin de la criminalité après l'adolescence.",
+     "a": "❌ FAUX\n• Ni mariage ni force physique : l'âge seul",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 194"
+    },
+    {
+     "id": "crimino-vf-ch5-14",
+     "q": "Vrai ou faux ?\n\nEn Suisse, l'art. 172ter CP (1995) a entraîné une hausse des femmes mises en cause par la police.",
+     "a": "❌ FAUX\n• BAISSE : petits vols = contraventions sur plainte",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 187"
+    },
+    {
+     "id": "crimino-vf-ch5-16",
+     "q": "Vrai ou faux ?\n\nLes auteurs rejettent catégoriquement toute explication biologique de la sous-criminalité féminine.",
+     "a": "❌ FAUX\n• Également possible (Pinker)\n• Ils ne tranchent pas",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 189"
+    },
+    {
+     "id": "crimino-vf-ch5-07",
+     "q": "Vrai ou faux ?\n\nSelon la thèse de l'émancipation, les femmes se comporteraient comme les hommes si leur position socio-économique était égale.",
+     "a": "✅ VRAI\n• Adler 1975",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 183"
+    },
+    {
+     "id": "crimino-vf-ch5-20",
+     "q": "Vrai ou faux ?\n\nLe pic de la délinquance se situe aujourd'hui vers 25 ans, comme au temps de Quételet.",
+     "a": "❌ FAUX\n• Aujourd'hui 16–17 ans\n• Quételet : statistiques judiciaires",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 193"
+    },
+    {
+     "id": "crimino-vf-ch5-02",
+     "q": "Vrai ou faux ?\n\nSelon Hirschi et Gottfredson, la courbe de la criminalité selon l'âge a fortement changé en 150 ans.",
+     "a": "❌ FAUX\n• Quasi INCHANGÉE (R-U, USA)",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 180"
+    },
+    {
+     "id": "crimino-vf-ch5-03",
+     "q": "Vrai ou faux ?\n\nLes hommes ont un risque environ six fois plus élevé que les femmes d'être condamnés pour ivresse au volant.",
+     "a": "✅ VRAI\n• 18 % vs 3 %\n• Ensemble de la LCR : 5×",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 181"
+    },
+    {
+     "id": "crimino-vf-ch5-13",
+     "q": "Vrai ou faux ?\n\nUn système dominé par le principe de légalité entraîne une proportion plus élevée de femmes parmi les condamnés.",
+     "a": "✅ VRAI\n• Petits délits poursuivis aussi\n• Opportunité → − de femmes",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 186"
+    },
+    {
+     "id": "crimino-vf-ch5-18",
+     "q": "Vrai ou faux ?\n\nLes abus sexuels envers les enfants sont majoritairement commis au sein de la famille.",
+     "a": "❌ FAUX\n• Surtout adultes connus, autres enfants, inconnus\n• Parent biologique : rare",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 211"
+    },
+    {
+     "id": "crimino-vf-ch5-28",
+     "q": "Vrai ou faux ?\n\nSelon l'IVAWS, les femmes subissent plus souvent des violences de leur partenaire que d'inconnus.",
+     "a": "❌ FAUX\n• L'inverse ; majorité : amis/connaissances\n• Ex-partenaires > partenaires actuels",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 206"
+    },
+    {
+     "id": "crimino-vf-ch5-06",
+     "q": "Vrai ou faux ?\n\nLorsque les antécédents sont pris en compte, les femmes reçoivent des peines nettement plus clémentes que les hommes.",
+     "a": "❌ FAUX\n• Différences minimes (Suisse, USA, Allemagne)",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 182"
+    },
+    {
+     "id": "crimino-vf-ch5-23",
+     "q": "Vrai ou faux ?\n\nBlumstein attribue en partie la hausse de la criminalité des années 1960–1970 au baby-boom d'après-guerre.",
+     "a": "✅ VRAI\n• ~20 ans du baby-boom au « crimi-boom »",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 196"
+    },
+    {
+     "id": "crimino-vf-ch5-11",
+     "q": "Vrai ou faux ?\n\nÀ Lucerne et à Zurich, les femmes représentaient entre 25 et 50 % des personnes exécutées aux XVIIe et XVIIIe siècles.",
+     "a": "✅ VRAI\n• Vols, infanticides, prostitution, sorcellerie",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 185"
+    },
+    {
+     "id": "crimino-vf-ch5-27",
+     "q": "Vrai ou faux ?\n\nLes jeunes dont la formation ne leur permettra guère d'atteindre le statut de leurs parents admettent deux fois plus de violence et de délits de drogue.",
+     "a": "✅ VRAI\n• ISRD-1 : déclassement social",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 202"
+    },
+    {
+     "id": "crimino-vf-ch5-17",
+     "q": "Vrai ou faux ?\n\nSelon Tremblay, l'agressivité physique atteint un pic vers la fin de la deuxième année de vie.",
+     "a": "✅ VRAI\n• Puis ↓ jusqu'au début de l'adolescence\n• Patience + langage",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 190-191"
+    },
+    {
+     "id": "crimino-vf-ch5-10",
+     "q": "Vrai ou faux ?\n\nEn Angleterre, la part des femmes parmi les condamnés a augmenté entre le XVIIIe et le début du XXe siècle.",
+     "a": "❌ FAUX\n• Elle a BAISSÉ : > 40 % (1735) → 25 % (1815) → ~10 %",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 185"
+    },
+    {
+     "id": "crimino-vf-ch5-01",
+     "q": "Vrai ou faux ?\n\nQuételet a observé dès 1831 que la criminalité culmine vers l'âge de 25 ans.",
+     "a": "✅ VRAI\n• Puis baisse\n• Femmes : nettement moins de crimes",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 179"
+    },
+    {
+     "id": "crimino-vf-ch5-04",
+     "q": "Vrai ou faux ?\n\nLes sondages de délinquance autoreportée montrent que filles et garçons commettent autant de violences graves.",
+     "a": "❌ FAUX\n• Garçons 4–5× + (violence grave, cambriolages)\n• Égalité : resquille, vol à l'étalage",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 182"
+    },
+    {
+     "id": "crimino-vf-ch5-26",
+     "q": "Vrai ou faux ?\n\nTittle, Villemez et Smith concluent que le lien entre classe sociale et criminalité est solidement établi.",
+     "a": "❌ FAUX\n• Ils parlent d'un « mythe »\n• Critiqués par Braithwaite",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 200"
+    },
+    {
+     "id": "crimino-vf-ch5-30",
+     "q": "Vrai ou faux ?\n\nEn Europe occidentale, la majorité des homicides se produisent entre personnes qui ne se connaissent pas.",
+     "a": "❌ FAUX\n• > ½ entre personnes qui se connaissent\n• USA : surtout entre inconnus",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 209"
+    },
+    {
+     "id": "crimino-vf-ch5-12",
+     "q": "Vrai ou faux ?\n\nLes nombreuses condamnations de femmes sous l'Ancien Régime s'expliquent uniquement par les procès en sorcellerie.",
+     "a": "❌ FAUX\n• Aussi vols de nécessité, infanticides, prostitution\n• Sorcellerie : aussi des hommes (1 affaire sur 3)",
+     "tags": [
+      "vrai-faux 5",
+      "faux"
+     ],
+     "source": "p. 185"
+    },
+    {
+     "id": "crimino-vf-ch5-19",
+     "q": "Vrai ou faux ?\n\nEnviron 5 à 6 % de la population masculine serait responsable d'environ la moitié des délits.",
+     "a": "✅ VRAI\n• Agresseurs chroniques\n• Moffitt : délinquance persistante",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 192"
+    },
+    {
+     "id": "crimino-vf-ch5-29",
+     "q": "Vrai ou faux ?\n\nLe meilleur prédicteur de la violence domestique est le comportement violent du partenaire envers des tiers.",
+     "a": "✅ VRAI\n• Risque ×12 en Suisse\n• Séparation = solution la + efficace",
+     "tags": [
+      "vrai-faux 5",
+      "vrai"
+     ],
+     "source": "p. 207"
+    }
+   ]
+  }
+ ]
 }

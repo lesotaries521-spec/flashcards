@@ -226,8 +226,8 @@ export async function syncRemoteDecks(): Promise<number> {
   try {
     const res = await fetch('decks.json', { cache: 'no-store' });
     if (!res.ok) return 0;
-    const remote = (await res.json()) as { folders?: RemoteFolder[]; decks?: RemoteDeck[] };
-    if (!remote?.decks?.length && !remote?.folders?.length) return 0;
+    const remote = (await res.json()) as { folders?: RemoteFolder[]; decks?: RemoteDeck[]; removedDecks?: string[] };
+    if (!remote?.decks?.length && !remote?.folders?.length && !remote?.removedDecks?.length) return 0;
     let added = 0;
     update(d => {
       const subjectFor = (name: string) => {
@@ -258,7 +258,10 @@ export async function syncRemoteDecks(): Promise<number> {
         for (const rc of rd.cards) {
           if (!rc?.id || rc.q == null) continue;
           const c = d.cards.find(x => x.id === rc.id);
-          if (c) { c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; c.source = rc.source ? String(rc.source) : undefined; }
+          if (c) {
+            c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; c.source = rc.source ? String(rc.source) : undefined;
+            c.deckId = deck.id; // carte publiée déplacée vers un autre paquet : la progression suit
+          }
           else { d.cards.push(newCard(deck.id, String(rc.q), String(rc.a ?? ''), { id: rc.id, tags: rc.tags ?? [], source: rc.source ? String(rc.source) : undefined })); added++; }
         }
         // Retire les cartes publiées qui ne sont plus dans decks.json.
@@ -266,6 +269,10 @@ export async function syncRemoteDecks(): Promise<number> {
         const keep = new Set(rd.cards.map(rc => rc.id));
         const prefix = `${rd.id}-`;
         d.cards = d.cards.filter(c => !(c.id.startsWith(prefix) && !keep.has(c.id)));
+      }
+      // Paquets publiés retirés : supprimés seulement s'ils sont vides (tes propres cartes les gardent)
+      for (const id of remote.removedDecks ?? []) {
+        if (!d.cards.some(c => c.deckId === id)) d.decks = d.decks.filter(k => k.id !== id);
       }
     });
     return added;
