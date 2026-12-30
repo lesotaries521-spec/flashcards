@@ -219,6 +219,7 @@ export function parseImport(text: string): AppData {
 }
 
 /* ---------- Paquets publiés dans le dépôt GitHub (decks.json) ---------- */
+interface RemoteSubject { id: string; name: string; color?: string }
 interface RemoteFolder { id: string; name: string; subject: string; order?: number }
 interface RemoteDeck { id: string; name: string; subject?: string; folder?: string; category?: string; description?: string; cards: { id: string; q: string; a: string; tags?: string[]; source?: string }[] }
 
@@ -226,8 +227,8 @@ export async function syncRemoteDecks(): Promise<number> {
   try {
     const res = await fetch('decks.json', { cache: 'no-store' });
     if (!res.ok) return 0;
-    const remote = (await res.json()) as { folders?: RemoteFolder[]; decks?: RemoteDeck[]; removedDecks?: string[] };
-    if (!remote?.decks?.length && !remote?.folders?.length && !remote?.removedDecks?.length) return 0;
+    const remote = (await res.json()) as { subjects?: RemoteSubject[]; folders?: RemoteFolder[]; decks?: RemoteDeck[]; removedDecks?: string[] };
+    if (!remote?.decks?.length && !remote?.folders?.length && !remote?.subjects?.length && !remote?.removedDecks?.length) return 0;
     let added = 0;
     update(d => {
       const subjectFor = (name: string) => {
@@ -238,6 +239,14 @@ export async function syncRemoteDecks(): Promise<number> {
         }
         return s;
       };
+      // Matières publiées : créées une seule fois (une matière supprimée dans l'app ne revient pas)
+      for (const rs of remote.subjects ?? []) {
+        if (!rs?.id || !rs.name || d.remoteSeen.includes(rs.id)) continue;
+        const known = d.subjects.some(x => x.name.toLowerCase() === rs.name.toLowerCase());
+        const s = subjectFor(rs.name);
+        if (!known && rs.color) s.color = rs.color;
+        d.remoteSeen.push(rs.id);
+      }
       // Dossiers publiés : créés une seule fois (un dossier supprimé dans l'app ne revient pas)
       for (const rf of remote.folders ?? []) {
         if (!rf?.id || !rf.name || !rf.subject || d.remoteSeen.includes(rf.id)) continue;

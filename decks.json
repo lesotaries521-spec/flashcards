@@ -1,4 +1,11 @@
 {
+ "subjects": [
+  {
+   "id": "matiere-methodologie",
+   "name": "Méthodologie",
+   "color": "#e5b93a"
+  }
+ ],
  "folders": [
   {
    "id": "crimino-dossier-ch1",
