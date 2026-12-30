@@ -223,71 +223,93 @@ interface RemoteSubject { id: string; name: string; color?: string }
 interface RemoteFolder { id: string; name: string; subject: string; order?: number }
 interface RemoteDeck { id: string; name: string; subject?: string; folder?: string; category?: string; description?: string; cards: { id: string; q: string; a: string; tags?: string[]; source?: string }[] }
 
+export interface CardPack { subjects?: RemoteSubject[]; folders?: RemoteFolder[]; decks?: RemoteDeck[]; removedDecks?: string[] }
+
+/** Ajoute ou met à jour les matières, dossiers, paquets et cartes d'un fichier de cartes.
+ *  force = import manuel : recrée aussi les dossiers que tu avais supprimés. */
+function applyPack(d: AppData, remote: CardPack, force = false): number {
+  let added = 0;
+  const subjectFor = (name: string) => {
+    let s = d.subjects.find(x => x.name.toLowerCase() === name.toLowerCase());
+    if (!s) {
+      s = { id: uid(), name, color: SUBJECT_COLORS[d.subjects.length % SUBJECT_COLORS.length], createdAt: Date.now() };
+      d.subjects.push(s);
+    }
+    return s;
+  };
+  // Matières publiées : créées une seule fois (une matière supprimée dans l'app ne revient pas)
+  for (const rs of remote.subjects ?? []) {
+    if (!rs?.id || !rs.name || (!force && d.remoteSeen.includes(rs.id))) continue;
+    const known = d.subjects.some(x => x.name.toLowerCase() === rs.name.toLowerCase());
+    const s = subjectFor(rs.name);
+    if (!known && rs.color) s.color = rs.color;
+    if (!d.remoteSeen.includes(rs.id)) d.remoteSeen.push(rs.id);
+  }
+  // Dossiers publiés : créés une seule fois (un dossier supprimé dans l'app ne revient pas)
+  for (const rf of remote.folders ?? []) {
+    if (!rf?.id || !rf.name || !rf.subject || (!force && d.remoteSeen.includes(rf.id))) continue;
+    if (!d.folders.some(f => f.id === rf.id)) d.folders.push({ id: rf.id, name: rf.name, subjectId: subjectFor(rf.subject).id, order: rf.order ?? 0, createdAt: Date.now() });
+    if (!d.remoteSeen.includes(rf.id)) d.remoteSeen.push(rf.id);
+  }
+  for (const rd of remote.decks ?? []) {
+    if (!rd?.id || !Array.isArray(rd.cards)) continue;
+    const subjectId: string | null = rd.subject ? subjectFor(rd.subject).id : null;
+    const folderId = rd.folder && d.folders.some(f => f.id === rd.folder) ? rd.folder : null;
+    let deck = d.decks.find(x => x.id === rd.id);
+    if (!deck) {
+      deck = newDeck(rd.name, { id: rd.id, subjectId, folderId, category: rd.category ?? '', description: rd.description ?? '' });
+      d.decks.push(deck);
+    } else if (deck.folderId === undefined && folderId && deck.subjectId === subjectId) {
+      deck.folderId = folderId; // rangement initial ; si tu déplaces le paquet ensuite, il reste où tu l'as mis
+    }
+    for (const rc of rd.cards) {
+      if (!rc?.id || rc.q == null) continue;
+      const c = d.cards.find(x => x.id === rc.id);
+      if (c) {
+        c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; c.source = rc.source ? String(rc.source) : undefined;
+        c.deckId = deck.id; // carte publiée déplacée vers un autre paquet : la progression suit
+      }
+      else { d.cards.push(newCard(deck.id, String(rc.q), String(rc.a ?? ''), { id: rc.id, tags: rc.tags ?? [], source: rc.source ? String(rc.source) : undefined })); added++; }
+    }
+    // Retire les cartes publiées qui ne sont plus dans decks.json.
+    // Les cartes créées dans l'app n'ont pas ce préfixe : elles ne sont jamais supprimées.
+    const keep = new Set(rd.cards.map(rc => rc.id));
+    const prefix = `${rd.id}-`;
+    d.cards = d.cards.filter(c => !(c.id.startsWith(prefix) && !keep.has(c.id)));
+  }
+  // Paquets publiés retirés : supprimés seulement s'ils sont vides (tes propres cartes les gardent)
+  for (const id of remote.removedDecks ?? []) {
+    if (!d.cards.some(c => c.deckId === id)) d.decks = d.decks.filter(k => k.id !== id);
+  }
+  return added;
+}
+
 export async function syncRemoteDecks(): Promise<number> {
   try {
     const res = await fetch('decks.json', { cache: 'no-store' });
     if (!res.ok) return 0;
-    const remote = (await res.json()) as { subjects?: RemoteSubject[]; folders?: RemoteFolder[]; decks?: RemoteDeck[]; removedDecks?: string[] };
+    const remote = (await res.json()) as CardPack;
     if (!remote?.decks?.length && !remote?.folders?.length && !remote?.subjects?.length && !remote?.removedDecks?.length) return 0;
     let added = 0;
-    update(d => {
-      const subjectFor = (name: string) => {
-        let s = d.subjects.find(x => x.name.toLowerCase() === name.toLowerCase());
-        if (!s) {
-          s = { id: uid(), name, color: SUBJECT_COLORS[d.subjects.length % SUBJECT_COLORS.length], createdAt: Date.now() };
-          d.subjects.push(s);
-        }
-        return s;
-      };
-      // Matières publiées : créées une seule fois (une matière supprimée dans l'app ne revient pas)
-      for (const rs of remote.subjects ?? []) {
-        if (!rs?.id || !rs.name || d.remoteSeen.includes(rs.id)) continue;
-        const known = d.subjects.some(x => x.name.toLowerCase() === rs.name.toLowerCase());
-        const s = subjectFor(rs.name);
-        if (!known && rs.color) s.color = rs.color;
-        d.remoteSeen.push(rs.id);
-      }
-      // Dossiers publiés : créés une seule fois (un dossier supprimé dans l'app ne revient pas)
-      for (const rf of remote.folders ?? []) {
-        if (!rf?.id || !rf.name || !rf.subject || d.remoteSeen.includes(rf.id)) continue;
-        if (!d.folders.some(f => f.id === rf.id)) d.folders.push({ id: rf.id, name: rf.name, subjectId: subjectFor(rf.subject).id, order: rf.order ?? 0, createdAt: Date.now() });
-        d.remoteSeen.push(rf.id);
-      }
-      for (const rd of remote.decks ?? []) {
-        if (!rd?.id || !Array.isArray(rd.cards)) continue;
-        const subjectId: string | null = rd.subject ? subjectFor(rd.subject).id : null;
-        const folderId = rd.folder && d.folders.some(f => f.id === rd.folder) ? rd.folder : null;
-        let deck = d.decks.find(x => x.id === rd.id);
-        if (!deck) {
-          deck = newDeck(rd.name, { id: rd.id, subjectId, folderId, category: rd.category ?? '', description: rd.description ?? '' });
-          d.decks.push(deck);
-        } else if (deck.folderId === undefined && folderId && deck.subjectId === subjectId) {
-          deck.folderId = folderId; // rangement initial ; si tu déplaces le paquet ensuite, il reste où tu l'as mis
-        }
-        for (const rc of rd.cards) {
-          if (!rc?.id || rc.q == null) continue;
-          const c = d.cards.find(x => x.id === rc.id);
-          if (c) {
-            c.front = String(rc.q); c.back = String(rc.a ?? ''); if (rc.tags) c.tags = rc.tags; c.source = rc.source ? String(rc.source) : undefined;
-            c.deckId = deck.id; // carte publiée déplacée vers un autre paquet : la progression suit
-          }
-          else { d.cards.push(newCard(deck.id, String(rc.q), String(rc.a ?? ''), { id: rc.id, tags: rc.tags ?? [], source: rc.source ? String(rc.source) : undefined })); added++; }
-        }
-        // Retire les cartes publiées qui ne sont plus dans decks.json.
-        // Les cartes créées dans l'app n'ont pas ce préfixe : elles ne sont jamais supprimées.
-        const keep = new Set(rd.cards.map(rc => rc.id));
-        const prefix = `${rd.id}-`;
-        d.cards = d.cards.filter(c => !(c.id.startsWith(prefix) && !keep.has(c.id)));
-      }
-      // Paquets publiés retirés : supprimés seulement s'ils sont vides (tes propres cartes les gardent)
-      for (const id of remote.removedDecks ?? []) {
-        if (!d.cards.some(c => c.deckId === id)) d.decks = d.decks.filter(k => k.id !== id);
-      }
-    });
+    update(d => { added = applyPack(d, remote); });
     return added;
   } catch {
     return 0;
   }
+}
+
+/** Un fichier de cartes (même format que decks.json), à distinguer d'une sauvegarde complète. */
+export function isCardPack(x: unknown): x is CardPack {
+  const p = x as CardPack & { version?: number };
+  return !!p && typeof p === 'object' && p.version === undefined && Array.isArray(p.decks)
+    && p.decks.every(k => k && typeof k.id === 'string' && typeof k.name === 'string' && Array.isArray(k.cards));
+}
+
+/** Import manuel d'un fichier de cartes : ajoute sans rien remplacer. Renvoie le nombre de cartes ajoutées. */
+export function importCardPack(pack: CardPack): number {
+  let added = 0;
+  update(d => { added = applyPack(d, pack, true); });
+  return added;
 }
 
 /* ---------- Calculs ---------- */

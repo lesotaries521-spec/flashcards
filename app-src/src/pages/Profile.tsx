@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { Sun, Moon, Monitor, Bell, Download, Upload, RefreshCw, Trash2, CloudOff, UserRound } from 'lucide-react';
-import { actions, exportJson, parseImport, useData } from '../lib/store';
+import { actions, exportJson, importCardPack, isCardPack, parseImport, useData } from '../lib/store';
 import type { Theme } from '../lib/types';
 import { Button, Panel, inputCls, toast, confirmAction, cx } from '../components/ui';
 import { PageHeader } from '../components/Layout';
@@ -24,7 +24,17 @@ export function Profile() {
   async function importData(f?: File) {
     if (!f) return;
     try {
-      const next = parseImport(await f.text());
+      const raw = JSON.parse(await f.text());
+      if (isCardPack(raw)) {
+        const decks = raw.decks ?? [];
+        const nCards = decks.reduce((n, k) => n + k.cards.length, 0);
+        if (await confirmAction({ title: 'Ajouter ces cartes ?', message: `Le fichier contient ${decks.length} paquets et ${nCards} cartes. Ils seront ajoutés à ta bibliothèque ; tes paquets actuels sont conservés.`, confirmLabel: 'Ajouter' })) {
+          const added = importCardPack(raw);
+          toast(added ? `${added} cartes ajoutées` : 'Cartes mises à jour');
+        }
+        return;
+      }
+      const next = parseImport(JSON.stringify(raw));
       if (await confirmAction({ title: 'Remplacer tes données ?', message: `La sauvegarde contient ${next.decks.length} paquets et ${next.cards.length} cartes. Tes données actuelles sur cet appareil seront remplacées.`, confirmLabel: 'Importer' })) {
         actions.replaceAll(next); toast('Sauvegarde importée');
       }
@@ -90,7 +100,7 @@ export function Profile() {
 
       <Panel className="mb-4 animate-rise">
         <h2 className="mb-1 font-bold">Sauvegarde et synchronisation</h2>
-        <p className="mb-4 text-sm text-night-600/70 dark:text-lav-200/60">Sauvegarde automatique sur cet appareil ({sizeKb} Ko). Pour passer d'un appareil à l'autre, exporte ta sauvegarde puis importe-la sur l'autre appareil.</p>
+        <p className="mb-4 text-sm text-night-600/70 dark:text-lav-200/60">Sauvegarde automatique sur cet appareil ({sizeKb} Ko). Pour passer d'un appareil à l'autre, exporte ta sauvegarde puis importe-la sur l'autre appareil. « Importer » accepte aussi un fichier de cartes : ses paquets sont ajoutés sans rien effacer.</p>
         <div className="grid gap-2 sm:grid-cols-2">
           <Button variant="soft" onClick={exportData}><Download size={18} /> Exporter</Button>
           <Button variant="soft" onClick={() => fileRef.current?.click()}><Upload size={18} /> Importer</Button>
